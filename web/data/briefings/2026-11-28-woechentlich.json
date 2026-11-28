@@ -1,0 +1,442 @@
+{
+  "date": "2026-11-28",
+  "mode": "woechentlich",
+  "topics": [
+    {
+      "id": "data-ai",
+      "name": "Data & AI / Data Science",
+      "items": [
+        {
+          "title": "Cloudera: Mehr infrastrukturelle Unabhängigkeit für Daten und KI",
+          "link": "https://www.heise.de/news/Cloudera-Mehr-infrastrukturelle-Unabhaengigkeit-fuer-Daten-und-KI-11538779.html",
+          "summary": "Mit lokal ausführbaren KI-Modellen und neuen Infrastrukturpartnern erweitert Cloudera die Anwendungsbreite seiner KI- und Datenplattform.",
+          "published": "2026-11-26T10:42:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(1 Beitraege zu Data & AI / Data Science im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Cloudera: Mehr infrastrukturelle Unabhängigkeit für Daten und KI"
+      ]
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud-Architektur & Plattformen",
+      "items": [
+        {
+          "title": "Cleveres Timing: Warum Google seinen KI-Agenten für den Mac genau jetzt startet",
+          "link": "https://t3n.de/news/google-gemini-mac-1774609/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Google plant, seine KI auf Macs mit mehr Fertigkeiten auszustatten. Gemini kann künftig auch die Steuerung von macOS übernehmen. Warum das Unternehmen damit Apples Vorhaben zuvorkommt. weiterlesen auf t3n.de",
+          "published": "Sat, 28 Nov 2026 12:10:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts",
+          "link": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trust policies and ABAC configurations while improving individual identity attribution and auditability. By Renato Losio",
+          "published": "Sat, 28 Nov 2026 07:57:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
+          "link": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing access to AI models and MCP tools across providers. A free tier covers 10,000 requests per gateway per month; paid billing starts January 1, 2027; and private networking remains in preview. By Steef-Jan Wiggers",
+          "published": "Sat, 28 Nov 2026 06:47:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "AWS Nitro Sandboxes give AI agents a place to run",
+          "link": "https://thenewstack.io/aws-nitro-sandboxes-agents/",
+          "summary": "A coding agent has written a script and wants to run it. The script may do exactly what the developer The post AWS Nitro Sandboxes give AI agents a place to run appeared first on The New Stack .",
+          "published": "Fri, 27 Nov 2026 19:16:41 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Pariser Manifest: Promi-Wissenschaftler schlagen Alarm gegen die Oligarchie",
+          "link": "https://netzpolitik.org/2026/pariser-manifest-promi-wissenschaftler-schlagen-alarm-gegen-die-oligarchie/",
+          "summary": "Die Prominenten warnen: „Das Überleben der Demokratien und die Lebensfähigkeit unseres Planeten stehen auf dem Spiel.“ – Gemeinfrei-ähnlich freigegeben durch unsplash.com: fsefefs sefesfesfesf Mehrere Nobelpreisträger und zahlreiche angesehene Wissenschaftler:innen aus der ganzen Welt warnen, dass ein winziger Anteil der Menschheit Demokratien weltweit und das Überleben auf dem Planeten gefährdet. Sie fordern deswegen ein sofortiges Handeln gegen die Oligarchen.",
+          "published": "Fri, 27 Nov 2026 14:58:07 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance",
+          "link": "https://www.infoq.com/news/2026/11/microsoft-ignite-2026-recap/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "At Ignite 2026, Microsoft positioned Copilot as the operating system for work and extended agent identity, governance, and cost controls across Azure, Foundry, Entra, and Defender. Highlights include Cobalt 200 VMs, Azure HorizonDB, a continuous improvement loop in Foundry, Microsoft IQ, a standalone Azure AI Gateway, and Windows Server 2028. By Steef-Jan Wiggers",
+          "published": "Thu, 26 Nov 2026 06:45:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Trump und Huang: Die Tech-Oligarchie ist außer Kontrolle",
+          "link": "https://netzpolitik.org/2026/trump-und-huang-die-tech-oligarchie-ist-ausser-kontrolle/",
+          "summary": "Anfang November regnete es auf dem \"A New Golden Age\"-Treffen Auszeichnungen für die US-Techbranche, darunter für Nvidia-Chef Jensen Huang. – Alle Rechte vorbehalten: ZUMA Press Wire Im Skandal um die Rückkehr des Nvidia-Chefs Jensen Huang an die Spitze des Konzerns offenbart sich eine Kultur der Straflosigkeit. Diese Kultur spiegelt sich auch in den Produkten der Tech-Branche wider. Sie darf nicht auf Europa überschwappen.",
+          "published": "Wed, 25 Nov 2026 12:01:30 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Please don’t give the robot my SSH keys: How to keep AI out of trouble",
+          "link": "https://thenewstack.io/teleport-agent-delegated-identity/",
+          "summary": "Say a developer asks an AI agent to find out why a Kubernetes pod keeps crashing. The agent needs logs. The post Please don&#8217;t give the robot my SSH keys: How to keep AI out of trouble appeared first on The New Stack .",
+          "published": "Tue, 24 Nov 2026 21:57:58 +0000",
+          "source": "The New Stack"
+        }
+      ],
+      "summary": "(8 Beitraege zu Cloud-Architektur & Plattformen im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Cleveres Timing: Warum Google seinen KI-Agenten für den Mac genau jetzt startet",
+        "AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts",
+        "Azure AI Gateway Reaches General Availability as a Standalone Service"
+      ]
+    },
+    {
+      "id": "software-architektur",
+      "name": "Software-Architektur & Java",
+      "items": [
+        {
+          "title": "Confluent spent 3 months rewriting Kafka’s Java client in Rust with AI — and had to start over",
+          "link": "https://thenewstack.io/confluent-kafka-rust-agents/",
+          "summary": "Confluent spent nearly three months using AI coding agents to translate Apache Kafka&#8217;s Java client into Rust. The engineers discarded The post Confluent spent 3 months rewriting Kafka’s Java client in Rust with AI — and had to start over appeared first on The New Stack .",
+          "published": "Tue, 24 Nov 2026 19:26:18 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Zahlreiche Sicherheitslücken betreffen Komponenten des Java-Ökosystems Spring",
+          "link": "https://www.heise.de/news/Zahlreiche-Sicherheitsluecken-betreffen-Komponenten-des-Java-Oekosystems-Spring-11534890.html",
+          "summary": "Wichtige Sicherheitsupdates schließen unter anderem Lücken in Spring AI, Spring Framework und Spring Security.",
+          "published": "2026-11-23T16:07:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(2 Beitraege zu Software-Architektur & Java im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Confluent spent 3 months rewriting Kafka’s Java client in Rust with AI — and had to start over",
+        "Zahlreiche Sicherheitslücken betreffen Komponenten des Java-Ökosystems Spring"
+      ]
+    },
+    {
+      "id": "it-security",
+      "name": "IT-Sicherheit & Security by Design",
+      "items": [
+        {
+          "title": "heise-Angebot: iX-Workshop: IT-Sicherheit: Systeme härten und Angriffe erkennen",
+          "link": "https://www.heise.de/news/iX-Workshop-IT-Sicherheit-Systeme-haerten-und-Angriffe-erkennen-11526179.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Üben Sie in einer praxisnahen Laborumgebung, wie Sie Schwachstellen in Ihrer IT-Infrastruktur finden und Ihre Systeme gegen Angriffe effektiv absichern können.",
+          "published": "2026-11-28T10:00:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Diverse Schwachstellen in Apache Tomcat",
+          "link": "https://www.heise.de/news/Diverse-Schwachstellen-in-Apache-Tomcat-11540730.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Aktuelle Versionen von Tomcat beheben neun Schwachstellen, eine weitere muss per Konfigurationsänderung umgangen werden und für eine elfte fehlen noch Updates.",
+          "published": "2026-11-27T13:47:00+01:00",
+          "source": "heise online News"
+        }
+      ],
+      "summary": "(2 Beitraege zu IT-Sicherheit & Security by Design im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "heise-Angebot: iX-Workshop: IT-Sicherheit: Systeme härten und Angriffe erkennen",
+        "Diverse Schwachstellen in Apache Tomcat"
+      ]
+    },
+    {
+      "id": "devops-test",
+      "name": "DevOps & Test-Automatisierung",
+      "items": [
+        {
+          "title": "Staatliche Werbung: Transparenz am unteren Limit",
+          "link": "https://netzpolitik.org/2026/staatliche-werbung-transparenz-am-unteren-limit/",
+          "summary": "Immer wieder schalten staatliche Stellen Werbung in Zeitungen und anderen Medien, wie hier die Bundesregierung in der Bild-Zeitung. Durch ein EU-Gesetz kann man jetzt recherchieren, wie viel Geld an wen fließt. – Alle Rechte vorbehalten: Imago / MiS Die EU verpflichtet staatliche Stellen dazu, ihre Werbeausgaben zu veröffentlichen. Doch statt dem österreichischen Vorbild einer zentralen Veröffentlichung zu folgen, droht in Deutschland die Transparenz zwischen föderaler Medienpolitik und AfD-Einfluss zerrieben zu werden.",
+          "published": "Fri, 27 Nov 2026 12:32:12 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Building a Production-Ready Culture and Skills through SRE-Based Training",
+          "link": "https://www.infoq.com/news/2026/11/SRE-based-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Training can act as a confidence engine, turning repeated behaviors into habits and culture. We can tailor training programs that equip developers and operators with the skills to run their services in line with the organization’s maturity and growth, and apply SRE principles to the training itself. By Ben Linders",
+          "published": "Thu, 26 Nov 2026 11:09:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Verbraucherzentrale: Rechtmäßiger Einsatz der Meta-Brille im Alltag „kaum möglich“",
+          "link": "https://netzpolitik.org/2026/verbraucherzentrale-rechtmaessiger-einsatz-der-meta-brille-im-alltag-kaum-moeglich/",
+          "summary": "Überwachungsbrillen wie die von Meta sehen mittlerweile recht normal aus, aber haben eine hochauflösende Kamera und gute Mikrofone verbaut. – Alle Rechte vorbehalten: IMAGO / MiS Meta und Ray-Ban informieren die Käufer:innen nicht ausreichend darüber, dass die Nutzung von Smart Glasses in der Öffentlichkeit schnell zu Datenschutzverstößen führt. Weil die Unternehmen nicht auf eine Unterlassung reagierten, gehen die Verbraucherschützer jetzt vor Gericht.",
+          "published": "Tue, 24 Nov 2026 16:30:46 +0000",
+          "source": "netzpolitik.org"
+        }
+      ],
+      "summary": "(3 Beitraege zu DevOps & Test-Automatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Staatliche Werbung: Transparenz am unteren Limit",
+        "Building a Production-Ready Culture and Skills through SRE-Based Training",
+        "Verbraucherzentrale: Rechtmäßiger Einsatz der Meta-Brille im Alltag „kaum möglich“"
+      ]
+    },
+    {
+      "id": "agile-ux",
+      "name": "Agile Methoden & UX/UI",
+      "items": [
+        {
+          "title": "Flipper One: Warum dieses Linux-Multitool auf Kickstarter durch die Decke geht",
+          "link": "https://t3n.de/news/flipper-one-linux-multitool-kickstarter-erfolg-1774489/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Der kleine Linux-Computer Flipper One von Flipper Devices übertrifft sein Kickstarter-Ziel nach zwei Tagen um das 46-Fache. Was die kompakte Netzwerk-Bastler-Station kann und was sie im Crowdfunding kostet. weiterlesen auf t3n.de",
+          "published": "Sat, 28 Nov 2026 09:05:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Ladybird browser's first downloadable alpha is surprisingly capable",
+          "link": "https://arstechnica.com/gadgets/2026/11/ladybirds-new-alpha-shows-theres-life-beyond-chromium/",
+          "summary": "An independent browser engine arrives on Linux and macOS, and we've tried it.",
+          "published": "Wed, 25 Nov 2026 17:33:30 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Kürzungen bei \"Demokratie leben\": „Antifeminismus kann eine Radikalisierungspipeline sein“",
+          "link": "https://netzpolitik.org/2026/kuerzungen-bei-demokratie-leben-antifeminismus-kann-eine-radikalisierungspipeline-sein/",
+          "summary": "Ein Umbau des Programms \"Demokratie leben\" sei nötig, findet Bundesfamilienministerin Karin Prien. – Alle Rechte vorbehalten: IMAGO / dts Nachrichtenagentur Das Familienministerium streicht die Förderung für die Zentrale Anlaufstelle bei organisierter Frauenfeindlichkeit und Antifeminismus. Im Interview spricht Ans Hartmann vom Verein Lola für Demokratie über antifeministische Angriffe, die Unterstützung von Betroffenen und die Folgen des drohenden Endes.",
+          "published": "Wed, 25 Nov 2026 10:27:15 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Überwachung von Sea-Watch-Sprecherin: „Der Angriff auf uns ist Teil eines Angriffs auf die Demokratie“",
+          "link": "https://netzpolitik.org/2026/ueberwachung-von-sea-watch-sprecherin-der-angriff-auf-uns-ist-teil-eines-angriffs-auf-die-demokratie/",
+          "summary": "Unter Beobachtung: die Sea-Watch 3 nach einem Rettungseinsatz im Oktober 2021. – Alle Rechte vorbehalten: IMAGO / Independent Photo Agency Int. IT-forensische Analysen haben auf dem Handy der Sea-Watch-Sprecherin Giorgia Linardi eine hochentwickelte Spionage-Software entdeckt. Es handelt sich offenbar um eine andere Software als bei bislang bekannten Staatstrojaner-Einsätzen gegen Seenotrettungsaktivist:innen. Sea-Watch reicht nun Strafanzeige ein und hofft auf Aufklärung.",
+          "published": "Wed, 25 Nov 2026 06:53:42 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Peugeot und Citroën: Stellantis drosselt Produktion, Leiharbeiter verlieren Jobs",
+          "link": "https://www.heise.de/news/Peugeot-und-Citroen-Stellantis-drosselt-Produktion-Leiharbeiter-verlieren-Jobs-11540542.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "In Mulhouse, Sochaux und Rennes stehen ab Dezember die Bänder still. Stellantis verweist auf den schwachen Markt, Gewerkschaften klagen über Lohnverluste.",
+          "published": "2026-11-27T13:27:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Von Grund auf neu: Ladybird fordert das Browser-Trio heraus",
+          "link": "https://www.heise.de/news/Von-Grund-auf-neu-Ladybird-fordert-das-Browser-Trio-heraus-11535808.html",
+          "summary": "Einfach installieren statt selbst kompilieren: Der Browser Ladybird mit eigener Engine startet in die Alpha und liefert fertige Pakete für Linux und macOS.",
+          "published": "2026-11-24T11:14:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Anzeige: 50 Prozent Rabatt auf alle E-Learning-Kurse",
+          "link": "https://www.golem.de/news/anzeige-50-prozent-rabatt-auf-alle-e-learning-kurse-2611-215773.html",
+          "summary": "Netzwerkfehler finden, Linux im Terminal bedienen oder Daten auswerten. In der Black Week gibt es 50 Prozent Rabatt auf alle E-Learning-Kurse der Golem Karrierewelt. ( Golem Karrierewelt , Python )",
+          "published": "2026-11-28T08:30:05+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "(g+) Datensicherheit unter Linux: Cloudspeicher nutzen, ohne dem Anbieter vertrauen zu müssen",
+          "link": "https://www.golem.de/news/datensicherheit-unter-linux-cloudspeicher-nutzen-ohne-dem-anbieter-vertrauen-zu-muessen-2611-215699.html",
+          "summary": "Vier freie Verschlüsselungstools schützen vertrauliche Dateien mit digitalen Tresoren. Wir zeigen, welche Lösung sich für wen eignet. Ein Ratgebertext von Erik Bärwaldt ( Linux , Verschlüsselung )",
+          "published": "2026-11-27T13:30:10+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(8 Beitraege zu Agile Methoden & UX/UI im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Flipper One: Warum dieses Linux-Multitool auf Kickstarter durch die Decke geht",
+        "Ladybird browser's first downloadable alpha is surprisingly capable",
+        "Kürzungen bei \"Demokratie leben\": „Antifeminismus kann eine Radikalisierungspipeline sein“"
+      ]
+    },
+    {
+      "id": "gen-ai",
+      "name": "Generative KI & LLMs",
+      "items": [
+        {
+          "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
+          "link": "https://thenewstack.io/karpathy-claude-code-map/",
+          "summary": "Andrej Karpathy asked Claude Code to populate a Civilization-style game map with real U.S. data. Seven hours and approximately 45,000 The post Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states. appeared first on The New Stack .",
+          "published": "Sat, 28 Nov 2026 15:30:00 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
+          "link": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans. By Daniel Dominguez",
+          "published": "Sat, 28 Nov 2026 10:08:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "250.000 Seiten, die niemand ganz versteht: Anthropic-Mitarbeiter will mit Claude die Riemannsche Vermutung bewiesen haben",
+          "link": "https://t3n.de/news/riemannsche-vermutung-claude-beweis-250000-seite-1774754/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Der &#8222;Heilige Gral&#8220; der Mathematik könnte gefunden sein. Das Problem: Der Beweis wäre für Menschen mehr als 250.000 Seiten lang – und selbst ihr Urheber versteht ihn noch nicht ganz. weiterlesen auf t3n.de",
+          "published": "Sat, 28 Nov 2026 11:00:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "KI-Kritik für Imbiss-Flyer: Im Auge des Betrachters",
+          "link": "https://netzpolitik.org/2026/ki-kritik-imbissbude-im-auge-des-betrachters/",
+          "summary": "Breites Angebot: Ein Kiosk wirbt mit KI generierter Schaufensterwerbung in Bremen-Neustadt. – : Lucas Fiola Sich über ästhetisch fragwürdige, KI-generierte Imbissbuden-Flyer zu echauffieren, ist leicht. Doch der Spott und die Häme treffen die Falschen. Ein Kommentar.",
+          "published": "Sat, 28 Nov 2026 07:17:57 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight",
+          "link": "https://www.infoq.com/news/2026/11/uber-agent-spend-steady/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "PyTorch now lets an AI reviewer approve pull requests from its own maintainers. GreenLight is an open-source take on RADAR, the system Meta uses to auto-land low-risk diffs after safety checks, a risk score and an LLM review. OpenAI, Anthropic and Sonar describe similar ways to automate approval while keeping humans on risky changes. By Andrew Hoblitzell",
+          "published": "Fri, 27 Nov 2026 14:36:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Netflix Builds Quasar to Measure the Blast Radius of Library API Changes",
+          "link": "https://www.infoq.com/news/2026/11/netflix-quasar-api-impact/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Netflix developed Quasar, an internal tool that combines semantic code indexing and API comparisons to identify downstream consumers affected by library changes. Using SCIP, Amazon S3, and Athena, it traces API references across repositories, helping maintainers assess migration impact and make informed release decisions. Netflix is also exploring agent-assisted consumer migrations. By Leela Kumili",
+          "published": "Fri, 27 Nov 2026 14:35:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Mozilla Partners with Mistral to Bring Open-Weight AI Models to Firefox Smart Window",
+          "link": "https://www.infoq.com/news/2026/11/mozilla-mistral-ai-smart-window/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Mozilla has partnered with Mistral AI to offer Mistral Small 4, an open-weight model, in Firefox's Smart Window AI assistant, now in beta. It is recommended for users in France, the US and Canada. Users can choose among several models, and Mistral agreed to zero data retention. Beta feedback is mixed. By Daniel Curtis",
+          "published": "Fri, 27 Nov 2026 06:58:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Cloudflare now lets websites add search for AI agents with a single toggle. Site owners foot the query bill.",
+          "link": "https://thenewstack.io/cloudflare-agent-search-endpoint/",
+          "summary": "Cloudflare has announced a new feature that makes it easier for AI agents to find and retrieve relevant information from The post Cloudflare now lets websites add search for AI agents with a single toggle. Site owners foot the query bill. appeared first on The New Stack .",
+          "published": "Thu, 26 Nov 2026 18:46:47 +0000",
+          "source": "The New Stack"
+        }
+      ],
+      "summary": "(8 Beitraege zu Generative KI & LLMs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
+        "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
+        "250.000 Seiten, die niemand ganz versteht: Anthropic-Mitarbeiter will mit Claude die Riemannsche Vermutung bewiesen haben"
+      ]
+    },
+    {
+      "id": "regulierung",
+      "name": "EU-Tech-Regulierung",
+      "items": [
+        {
+          "title": "Grafana Begins Its Biggest UI Refresh Since Version 7",
+          "link": "https://www.infoq.com/news/2026/11/grfana-ui-refresh/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Grafana Labs has introduced the first phase of its biggest visual refresh since Grafana 7, bringing updated themes, more consistent interface components, and improved visual hierarchy to its observability platform. By Craig Risi",
+          "published": "Fri, 27 Nov 2026 12:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "European spacecraft finds chaotic scene after asteroid deflection experiment",
+          "link": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
+          "summary": "\"DART made a really, really large mess. However, we didn’t really know what kind of mess.\"",
+          "published": "Wed, 25 Nov 2026 22:36:45 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Große KI-Modelle auf mehreren Windows-11-PCs: Microsoft bringt USB4-Vernetzung",
+          "link": "https://www.heise.de/news/Grosse-KI-Modelle-auf-mehreren-Windows-11-PCs-Microsoft-bringt-USB4-Vernetzung-11534674.html",
+          "summary": "Eine RDMA-Erweiterung für die USB4-Vernetzungsfunktion P2P ermöglicht es, KI-Modelle auf mehrere Windows-Rechner zu verteilen. Apple-Macs können das per TB5.",
+          "published": "2026-11-23T14:45:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "World of Warcraft: Wenn mich die Sehnsucht nach dem alten WoW packt, starte ich Forever",
+          "link": "https://www.golem.de/news/world-of-warcraft-fuer-mich-ist-forever-das-bessere-classic-2611-215323.html",
+          "summary": "Seit mehr als 20 Jahren kehre ich nach Azeroth zurück - und finde mit Forever das bessere Classic. Ein Erfahrungsbericht von Benedikt Plass-Fleßenkämper ( World of Warcraft , MMORPG )",
+          "published": "2026-11-28T07:30:05+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "The Alexa Photo Frame is the Echo Show without the bits you hate",
+          "link": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
+          "summary": "I have to face facts: I'm a digital hoarder. My son graduated high school this year, and to mark the occasion, I made him a scrapbook of his 12 years of school. He loved it, but one reaction surprised me: He said he'd never seen most of these photos. Unlike my childhood - documented in [&#8230;]",
+          "published": "2026-11-28T09:00:00-05:00",
+          "source": "The Verge"
+        }
+      ],
+      "summary": "(5 Beitraege zu EU-Tech-Regulierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Grafana Begins Its Biggest UI Refresh Since Version 7",
+        "European spacecraft finds chaotic scene after asteroid deflection experiment",
+        "Große KI-Modelle auf mehreren Windows-11-PCs: Microsoft bringt USB4-Vernetzung"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "name": "Open Source & Software Supply Chain",
+      "items": [
+        {
+          "title": "James-Webb-Weltraumteleskop: Wichtiger Eichstern entpuppt sich als verstecktes Sternenpaar",
+          "link": "https://t3n.de/news/james-webb-teleskop-eichstern-doppelstern-1775862/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Weltraumteleskope benötigen verlässliche Vergleichspunkte im All, um schwache Wärmestrahlung aus fernen Regionen richtig zu messen. Doch selbst lange beobachtete Sterne zeigen in Archivdaten mitunter Merkmale, die bisherigen Modellen widersprechen. weiterlesen auf t3n.de",
+          "published": "Sat, 28 Nov 2026 16:36:03 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Mit Datum und Uhrzeit: Windows protokolliert jeden deiner Programmstarts – selbst wenn du die App längst gelöscht hast",
+          "link": "https://t3n.de/news/windows-datum-uhrzeit-app-1774173/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Wusstest du, dass Windows all deine Aktivitäten rund um installierte und genutzte Apps tracken kann? Das besagte &#8222;Feature&#8220; ist dabei schon seit mehreren Jahrzehnten im Betriebssystem vorhanden. Wie du es abschalten kannst. weiterlesen auf t3n.de",
+          "published": "Sat, 28 Nov 2026 15:30:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Studio-Sound für unter 100 Euro: 6 kleine Podcast-Tools mit großer Wirkung",
+          "link": "https://t3n.de/news/podcast-tools-studio-sound-1727936/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Von der Podcast-Idee zur fertigen Audiodatei ist es ein langer Weg – und manchmal ein teurer. Wir zeigen euch für jeden der wichtigsten Schritte Tool-Alternativ weiterlesen auf t3n.de",
+          "published": "Sat, 28 Nov 2026 14:05:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Einstöpseln und Ruhe haben: Warum mich Boses neue Kabel-Kopfhörer im Büro überzeugen – und unterwegs manchmal nerven",
+          "link": "https://t3n.de/news/bose-kopfhoerer-kabel-1773306/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Kabelgebundene In-Ears sind wieder im Trend. Aber wie ist das so, die Airpods beiseite zu legen und wieder über die Strippe Musik und Podcasts zu hören? Unser Autor hat es mit Boses kabelgebundenen Noise-Cancelling-Earbuds ausprobiert. weiterlesen auf t3n.de",
+          "published": "Sat, 28 Nov 2026 13:05:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Warum du für einen smarten Weihnachtsbaum keine 170-Euro-Lichterkette brauchst – sondern nur dieses 8-Euro-Bauteil",
+          "link": "https://t3n.de/news/smarter-weihnachtsbaum-ratgeber-1661855/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Ein schön geschmückter Tannenbaum gehört zu Weihnachten dazu. Damit er auch im Dunkeln gut aussieht, ist eine Lichterkette Pflicht. Doch wer will die schon immer wieder ein- und ausstecken? Mit diesen smarten Gadgets sparst du dir die Mühe. weiterlesen auf t3n.de",
+          "published": "Sat, 28 Nov 2026 11:35:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Smart Lock nachrüsten: So öffnest du deine Haustür sicher per Smartphone",
+          "link": "https://t3n.de/news/smart-lock-nachruesten-haustuer-oeffnen-1774377/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Die eigene Haustür mit dem Smartphone oder per Fingerabdruck öffnen und das Schloss von unterwegs kontrollieren: Smarte Türschlösser bieten Möglichkeiten, die k weiterlesen auf t3n.de",
+          "published": "Sat, 28 Nov 2026 10:10:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "KW 48: Die Woche, in der zivilgesellschaftliche Projekte um ihre Existenz ringen",
+          "link": "https://netzpolitik.org/2026/kw-48-die-woche-in-der-zivilgesellschaftliche-projekte-um-ihre-existenz-ringen/",
+          "summary": "– : Fraktal, generiert mit MandelBrowser von Tomasz Śmigielski Die 48. Kalenderwoche geht zu Ende. Wir haben 19 neue Texte mit insgesamt 170.252 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
+          "published": "Sat, 28 Nov 2026 07:21:53 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Excel SUMMEWENNS: So sparst du laut Weltmeister Stunden im Job",
+          "link": "https://t3n.de/news/excel-summewenns-zeit-sparen-1723962/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Diarmuid Early beschäftigt sich seit 20 Jahren professionell mit Tabellenkalkulationen. Seiner Meinung nach könnten Angestellte viel Zeit sparen, wenn sie die Funktionen von Excel richtig anwenden würden. weiterlesen auf t3n.de",
+          "published": "Sat, 28 Nov 2026 07:25:00 +0100",
+          "source": "t3n.de - News"
+        }
+      ],
+      "summary": "(8 Beitraege zu Open Source & Software Supply Chain im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "James-Webb-Weltraumteleskop: Wichtiger Eichstern entpuppt sich als verstecktes Sternenpaar",
+        "Mit Datum und Uhrzeit: Windows protokolliert jeden deiner Programmstarts – selbst wenn du die App längst gelöscht hast",
+        "Studio-Sound für unter 100 Euro: 6 kleine Podcast-Tools mit großer Wirkung"
+      ]
+    },
+    {
+      "id": "green-it",
+      "name": "Green IT / Nachhaltigkeit",
+      "items": [
+        {
+          "title": "Klimakrise: 55 Ideen, den CO2-Preis zu etablieren - eine funktioniert besonders gut",
+          "link": "https://www.golem.de/news/klimakrise-55-ideen-den-co2-preis-zu-etablieren-eine-funktioniert-besonders-gut-2611-215741.html",
+          "summary": "Ein Crowd-Science-Projekt hat Maßnahmen untersucht, die die Unterstützung für eine CO2-Bepreisung verbessern sollen. Eine erweist sich als besonders wirksam. ( Klimakrise , Energiewende )",
+          "published": "2026-11-27T14:57:03+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(1 Beitraege zu Green IT / Nachhaltigkeit im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Klimakrise: 55 Ideen, den CO2-Preis zu etablieren - eine funktioniert besonders gut"
+      ]
+    }
+  ]
+}
