@@ -1,0 +1,288 @@
+{
+  "date": "2026-11-30",
+  "mode": "taeglich",
+  "topics": [
+    {
+      "id": "data-ai",
+      "name": "Data & AI / Data Science",
+      "items": [
+        {
+          "title": "Cloudera: Mehr infrastrukturelle Unabhängigkeit für Daten und KI",
+          "link": "https://www.heise.de/news/Cloudera-Mehr-infrastrukturelle-Unabhaengigkeit-fuer-Daten-und-KI-11538779.html",
+          "summary": "Mit lokal ausführbaren KI-Modellen und neuen Infrastrukturpartnern erweitert Cloudera die Anwendungsbreite seiner KI- und Datenplattform.",
+          "published": "2026-11-26T10:42:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(1 Beitraege zu Data & AI / Data Science im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Cloudera: Mehr infrastrukturelle Unabhängigkeit für Daten und KI"
+      ]
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud-Architektur & Plattformen",
+      "items": [
+        {
+          "title": "Three AI agents share one IAM role. Which one ran up the bill?",
+          "link": "https://thenewstack.io/attribute-aws-ai-spend/",
+          "summary": "Since April, AWS has been able to charge Bedrock inference to an IAM user or role, so Cost Explorer can The post Three AI agents share one IAM role. Which one ran up the bill? appeared first on The New Stack .",
+          "published": "Sun, 29 Nov 2026 16:00:00 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Amazon will Nvidias KI-Beschleunigern Konkurrenz machen",
+          "link": "https://www.heise.de/news/Amazon-will-Nvidias-KI-Beschleunigern-Konkurrenz-machen-11543261.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "AWS verkauft ab Ende 2027 eigene KI-Chips an externe Kunden. Um attraktiver zu werden, will das Unternehmen bei Software aufholen.",
+          "published": "2026-11-30T16:42:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "AWS baut eigene Office-Apps für KI-Agenten",
+          "link": "https://www.heise.de/news/AWS-baut-eigene-Office-Apps-fuer-KI-Agenten-11542936.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "AWS erweitert Quick um Docs, Sheets und Slides. KI-Agenten arbeiten künftig direkt in Dokumenten mit und reagieren auf Datenänderungen.",
+          "published": "2026-11-30T14:46:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "heise+ | Wie KI-Agenten die Entwicklungsumgebung neu verteilen",
+          "link": "https://www.heise.de/hintergrund/Wie-KI-Agenten-die-Entwicklungsumgebung-neu-verteilen-11538811.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+          "summary": "Mit ACP, MCP und Co. verteilen sich die Fähigkeiten der IDE auf viele Werkzeuge – eine Kolumne über die Zukunft des Entwickleralltags.",
+          "published": "2026-11-30T13:30:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Developer-Häppchen: Twig sortiert sprachgerecht, Qt Creator steuert KI-Agenten",
+          "link": "https://www.heise.de/news/Developer-Haeppchen-Twig-sortiert-sprachgerecht-Qt-Creator-steuert-KI-Agenten-11538863.html",
+          "summary": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu MantisBT, Fastbelt, Twig, Qt Creator, W3C, IPFire, Kubernetes, Vim Classic und Kotlin.",
+          "published": "2026-11-28T07:17:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Cloud-Architektur & Plattformen im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Three AI agents share one IAM role. Which one ran up the bill?",
+        "Amazon will Nvidias KI-Beschleunigern Konkurrenz machen",
+        "AWS baut eigene Office-Apps für KI-Agenten"
+      ]
+    },
+    {
+      "id": "software-architektur",
+      "name": "Software-Architektur & Java",
+      "items": [
+        {
+          "title": "Zahlreiche Sicherheitslücken betreffen Komponenten des Java-Ökosystems Spring",
+          "link": "https://www.heise.de/news/Zahlreiche-Sicherheitsluecken-betreffen-Komponenten-des-Java-Oekosystems-Spring-11534890.html",
+          "summary": "Wichtige Sicherheitsupdates schließen unter anderem Lücken in Spring AI, Spring Framework und Spring Security.",
+          "published": "2026-11-23T16:07:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(1 Beitraege zu Software-Architektur & Java im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Zahlreiche Sicherheitslücken betreffen Komponenten des Java-Ökosystems Spring"
+      ]
+    },
+    {
+      "id": "it-security",
+      "name": "IT-Sicherheit & Security by Design",
+      "items": [
+        {
+          "title": "Dutzende Sicherheitsprobleme in Wireshark 4.6.10 gelöst",
+          "link": "https://www.heise.de/news/Dutzende-Sicherheitsprobleme-in-Wireshark-4-6-10-geloest-11542058.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Angreifer können an mehreren Schwachstellen im Netzwerkanalysetool Wireshark ansetzen. Die Brotli-Lücke wird andernorts bereits ausgenutzt.",
+          "published": "2026-11-30T09:35:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Cyberangriff auf Dienstleister: DM informiert Kundschaft über Datenpanne",
+          "link": "https://www.golem.de/news/cyberangriff-auf-dienstleister-dm-informiert-kundschaft-ueber-datenpanne-2611-215805.html",
+          "summary": "Bei einem Dienstleister für Kundenbewertungen sind im Oktober Daten der Kundschaft von DM abgeflossen. Betroffene werden erst jetzt informiert. ( Datenleck , Cyberwar )",
+          "published": "2026-11-30T12:13:07+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(2 Beitraege zu IT-Sicherheit & Security by Design im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Dutzende Sicherheitsprobleme in Wireshark 4.6.10 gelöst",
+        "Cyberangriff auf Dienstleister: DM informiert Kundschaft über Datenpanne"
+      ]
+    },
+    {
+      "id": "devops-test",
+      "name": "DevOps & Test-Automatisierung",
+      "items": [
+        {
+          "title": "Arbeitsrechtler zu Entlassungswellen: Wer Mitarbeiter entlässt, darf sich nicht verstecken",
+          "link": "https://www.golem.de/news/arbeitsrechtler-zu-entlassungswellen-wer-mitarbeiter-entlaesst-darf-sich-nicht-verstecken-2611-215655.html",
+          "summary": "Wie fair Firmen beim Stellenabbau vorgehen, kann über ihr Image entscheiden. Ein Freshfields-Arbeitsrechtler erklärt, was Führungskräfte ihren Mitarbeitern schuldig sind. Ein Interview von Torsten Landsberg ( Arbeit , KI )",
+          "published": "2026-11-30T10:40:07+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(1 Beitraege zu DevOps & Test-Automatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Arbeitsrechtler zu Entlassungswellen: Wer Mitarbeiter entlässt, darf sich nicht verstecken"
+      ]
+    },
+    {
+      "id": "agile-ux",
+      "name": "Agile Methoden & UX/UI",
+      "items": [
+        {
+          "title": "Windows nervt? Dieser Entwickler will Android auf deinen PC bringen",
+          "link": "https://t3n.de/news/windows-nervt-dieser-entwickler-will-android-auf-deinen-pc-bringen-1776037/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Ein brasilianischer Entwickler portiert LineageOS 24 auf x86-Computer. CapivaOS bringt Fenster, Taskleiste und sogar Linux-Programme auf den Android-Desktop. Perfekt ist das Ganze aber noch nicht. weiterlesen auf t3n.de",
+          "published": "Mon, 30 Nov 2026 16:30:42 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Von Grund auf neu: Ladybird fordert das Browser-Trio heraus",
+          "link": "https://www.heise.de/news/Von-Grund-auf-neu-Ladybird-fordert-das-Browser-Trio-heraus-11535808.html",
+          "summary": "Einfach installieren statt selbst kompilieren: Der Browser Ladybird mit eigener Engine startet in die Alpha und liefert fertige Pakete für Linux und macOS.",
+          "published": "2026-11-24T11:14:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "(g+) Linux für Kinder: So wird aus einem alten PC ein guter Kindercomputer",
+          "link": "https://www.golem.de/news/linux-fuer-kinder-so-wird-aus-einem-alten-pc-ein-guter-kindercomputer-2611-215804.html",
+          "summary": "Ob ausrangierter PC oder Raspberry Pi: Wir zeigen, wie Eltern mit freier Software eine kindgerechte Lern- und Experimentierumgebung schaffen. Ein Ratgebertext von Fabian Deitelhoff ( Linux , Ubuntu )",
+          "published": "2026-11-30T13:30:05+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "Linux-Kernel 7.4: Wegen KI werden 9.000 Codezeilen aus Linux-Kernel entfernt",
+          "link": "https://www.golem.de/news/linux-kernel-7-4-wegen-ki-werden-9-000-codezeilen-aus-linux-kernel-entfernt-2611-215806.html",
+          "summary": "Ein Treiber aus der Anfangszeit von Linux wird nicht mehr genutzt. Viele LLMs sehen das als Sicherheitsrisiko an. ( Linux , KI )",
+          "published": "2026-11-30T12:26:07+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(4 Beitraege zu Agile Methoden & UX/UI im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Windows nervt? Dieser Entwickler will Android auf deinen PC bringen",
+        "Von Grund auf neu: Ladybird fordert das Browser-Trio heraus",
+        "(g+) Linux für Kinder: So wird aus einem alten PC ein guter Kindercomputer"
+      ]
+    },
+    {
+      "id": "gen-ai",
+      "name": "Generative KI & LLMs",
+      "items": [
+        {
+          "title": "LLM-Readability: Wie du deine Inhalte für Sprachmodelle aufbaust",
+          "link": "https://t3n.de/news/llm-readability-inhalte-aufbau-sprachmodelle-1758412/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Gute Texte allein reichen nicht. Wer in KI-Antworten vorkommen will, muss anders gliedern. Was du an deinen Absätzen ändern musst, mit Vorher-Nachher-Beispiel. weiterlesen auf t3n.de",
+          "published": "Mon, 30 Nov 2026 15:55:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning",
+          "link": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "DoorDash introduced Decoupled Search Grounding, an MCP-compatible gateway that separates web retrieval from LLM reasoning. It supports interchangeable search providers, exact and semantic caching, configurable retrieval depth, and provider fallbacks. In production query-intent evaluations, it reduced search costs by more than 98% while maintaining accuracy comparable to native search grounding. By Leela Kumili",
+          "published": "Mon, 30 Nov 2026 14:55:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+          "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+          "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+          "published": "Mon, 30 Nov 2026 14:40:03 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "GLM-5.4 vs. Claude Sonnet 5.5: Similar results on small jobs, paid for in time and tokens",
+          "link": "https://thenewstack.io/glm54-vs-sonnet55-coding/",
+          "summary": "Z.ai makes a family of AI models called GLM, and it released the newest one, GLM-5.4, on November 23. Built The post GLM-5.4 vs. Claude Sonnet 5.5: Similar results on small jobs, paid for in time and tokens appeared first on The New Stack .",
+          "published": "Mon, 30 Nov 2026 14:00:00 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Moralisch fragwürdig: Hedgefonds-Manager lässt seine Dates heimlich von Claude auswerten",
+          "link": "https://t3n.de/news/moralisch-fragwuerdig-hedgefonds-manager-laesst-seine-dates-heimlich-von-claude-auswerten-1776025/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Im Leben eines Hedgefonds-Managers spielt KI eine wichtige Rolle – das gilt auch für seine romantischen Beziehungen. Chatbots nutzt er heimlich beim Dating. Nachahmen sollte man das nicht. weiterlesen auf t3n.de",
+          "published": "Mon, 30 Nov 2026 14:30:49 +0100",
+          "source": "t3n.de - News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Generative KI & LLMs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "LLM-Readability: Wie du deine Inhalte für Sprachmodelle aufbaust",
+        "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning",
+        "OpenAI says Apple is trying to crush its hardware ambitions"
+      ]
+    },
+    {
+      "id": "regulierung",
+      "name": "EU-Tech-Regulierung",
+      "items": [
+        {
+          "title": "Große KI-Modelle auf mehreren Windows-11-PCs: Microsoft bringt USB4-Vernetzung",
+          "link": "https://www.heise.de/news/Grosse-KI-Modelle-auf-mehreren-Windows-11-PCs-Microsoft-bringt-USB4-Vernetzung-11534674.html",
+          "summary": "Eine RDMA-Erweiterung für die USB4-Vernetzungsfunktion P2P ermöglicht es, KI-Modelle auf mehrere Windows-Rechner zu verteilen. Apple-Macs können das per TB5.",
+          "published": "2026-11-23T14:45:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Instagram und Facebook: Nur noch 2 statt 20 Klicks für eine Beschwerde",
+          "link": "https://www.golem.de/news/instagram-und-facebook-nur-noch-2-statt-20-klicks-fuer-eine-beschwerde-2611-215821.html",
+          "summary": "Auf Druck der EU hat Meta das Beschwerdeverfahren auf seinen Plattformen vereinfacht. ( Digital Services Act , Soziales Netz )",
+          "published": "2026-11-30T15:49:03+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(2 Beitraege zu EU-Tech-Regulierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Große KI-Modelle auf mehreren Windows-11-PCs: Microsoft bringt USB4-Vernetzung",
+        "Instagram und Facebook: Nur noch 2 statt 20 Klicks für eine Beschwerde"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "name": "Open Source & Software Supply Chain",
+      "items": [
+        {
+          "title": "Your SBOM lists the crypto library. Where does your app actually use RSA?",
+          "link": "https://thenewstack.io/cbom-post-quantum-cryptography/",
+          "summary": "Suppose you own a payments service and your security team asks where it still uses RSA for encryption. You pull The post Your SBOM lists the crypto library. Where does your app actually use RSA? appeared first on The New Stack .",
+          "published": "Mon, 30 Nov 2026 16:00:00 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "„Digitalisierung ist nie ein IT-Projekt”: Wie eine Ledermanufaktur KI einsetzt",
+          "link": "https://t3n.de/news/digitalisierung-ist-nie-ein-it-projekt-wie-eine-ledermanufaktur-ki-einsetzt-1776009/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Artur Wagner digitalisiert die Ledermanufaktur Braun Büffel. Bei t3n Arbeit in Progress teilt er, warum er im mittelständischen Unternehmen zunächst Tools reduziert hat, aber bei Künstlicher Intelligenz einen anderen Weg geht. weiterlesen auf t3n.de",
+          "published": "Mon, 30 Nov 2026 15:05:24 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Zum ersten Mal spürbar: Wie eine bionische Prothese neue Lebensqualität verleiht",
+          "link": "https://t3n.de/news/zum-ersten-mal-spuerbar-wie-eine-bionische-prothese-neue-lebensqualitaet-verleiht-1775664/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Avi Davidson ist der erste Nutzer einer experimentellen Handprothese, mit der er die Hand seiner Frau in seiner eigenen spüren kann. Die Hardware kann noch eini weiterlesen auf t3n.de",
+          "published": "Mon, 30 Nov 2026 14:00:09 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Bezahlkarte für Geflüchtete: „Es fühlt sich an wie eine Kollektivstrafe“",
+          "link": "https://netzpolitik.org/2026/bezahlkarte-fuer-gefluechtete-es-fuehlt-sich-an-wie-eine-kollektivstrafe/",
+          "summary": "50 Euro Bargeld im Monat – mehr erlaubt die Bezahlkarte in den meisten Kommunen nicht. – Alle Rechte vorbehalten: epd Flohmarkt, Friseur, Waschsalon: Vieles im Alltag läuft noch immer über Bargeld. Wie kommen Geflüchtete mit 50 Euro im Monat aus? Ein Besuch bei einer Gutschein-Tauschstelle in Potsdam.",
+          "published": "Mon, 30 Nov 2026 09:48:28 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "„Unsichtbare“ Schiffe aufspüren: Wie Basstölpel mit Mikrofonen illegale Fischerei entdecken",
+          "link": "https://t3n.de/news/schiffe-basstoelpel-illegale-fischerei-1775590/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Mit Mikrofonen ausgestattete Seevögel identifizieren Schiffe, die ihre Ortungstechnologie abgeschaltet haben, um möglicherweise illegale Fischerei zu verschleiern. weiterlesen auf t3n.de",
+          "published": "Mon, 30 Nov 2026 08:55:00 +0100",
+          "source": "t3n.de - News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Open Source & Software Supply Chain im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Your SBOM lists the crypto library. Where does your app actually use RSA?",
+        "„Digitalisierung ist nie ein IT-Projekt”: Wie eine Ledermanufaktur KI einsetzt",
+        "Zum ersten Mal spürbar: Wie eine bionische Prothese neue Lebensqualität verleiht"
+      ]
+    }
+  ]
+}
