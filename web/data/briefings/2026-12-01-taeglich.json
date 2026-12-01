@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-01",
+  "mode": "taeglich",
+  "topics": [
+    {
+      "id": "data-ai",
+      "name": "Data & AI / Data Science",
+      "items": [
+        {
+          "title": "Cloudera: Mehr infrastrukturelle Unabhängigkeit für Daten und KI",
+          "link": "https://www.heise.de/news/Cloudera-Mehr-infrastrukturelle-Unabhaengigkeit-fuer-Daten-und-KI-11538779.html",
+          "summary": "Mit lokal ausführbaren KI-Modellen und neuen Infrastrukturpartnern erweitert Cloudera die Anwendungsbreite seiner KI- und Datenplattform.",
+          "published": "2026-11-26T10:42:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(1 Beitraege zu Data & AI / Data Science im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Cloudera: Mehr infrastrukturelle Unabhängigkeit für Daten und KI"
+      ]
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud-Architektur & Plattformen",
+      "items": [
+        {
+          "title": "“There is no scalable way to find them all”: AWS Continuum wants to illuminate agent security blind spots",
+          "link": "https://thenewstack.io/aws-continuum-agent-security-blindspots/",
+          "summary": "In mathematics, a continuum is a theory or model that defines and guarantees a gradual transition from one condition to The post “There is no scalable way to find them all”: AWS Continuum wants to illuminate agent security blind spots appeared first on The New Stack .",
+          "published": "Tue, 01 Dec 2026 21:27:12 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work",
+          "link": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "AWS’s Strands team has open-sourced Strands Factory, a reference architecture for a software factory built on the Strands Harness and Harness SDK. Arron Bailiss and Murat Kaan Meral describe it as an autonomous agent system for day-to-day engineering work such as triaging issues, reproducing bugs, writing fixes, reviewing pull requests and scheduled codebase hygiene. By Robert Krzaczyński",
+          "published": "Tue, 01 Dec 2026 19:50:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Bridging the hybrid gap: How Broadcom and Kubernetes are tackling workload portability",
+          "link": "https://thenewstack.io/kubernetes-workload-portability-vmware/",
+          "summary": "A major airline wanted developers to have the same experience deploying to Amazon EKS in the cloud and to VMware&#8217;s The post Bridging the hybrid gap: How Broadcom and Kubernetes are tackling workload portability appeared first on The New Stack .",
+          "published": "Tue, 01 Dec 2026 18:15:52 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "AWS launches Ergo, a 1.1T open-weights model built to take on Kimi and DeepSeek",
+          "link": "https://thenewstack.io/aws-ergo-model/",
+          "summary": "At its annual re:Invent conference on Tuesday, AWS launched Ergo, a new 1.1-trillion-parameter frontier-level open-weights model that, at least in The post AWS launches Ergo, a 1.1T open-weights model built to take on Kimi and DeepSeek appeared first on The New Stack .",
+          "published": "Tue, 01 Dec 2026 17:45:00 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "AWS is rebuilding its analytics stack for AI agents. DuckDB is at the center of it.",
+          "link": "https://thenewstack.io/aws-duckdb-athena-redshift-emr/",
+          "summary": "Amazon&#8217;s cloud computing subsidiary has announced a major overhaul of its analytics portfolio, betting that the rise of AI agents The post AWS is rebuilding its analytics stack for AI agents. DuckDB is at the center of it. appeared first on The New Stack .",
+          "published": "Tue, 01 Dec 2026 16:30:00 +0000",
+          "source": "The New Stack"
+        }
+      ],
+      "summary": "(5 Beitraege zu Cloud-Architektur & Plattformen im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "“There is no scalable way to find them all”: AWS Continuum wants to illuminate agent security blind spots",
+        "AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work",
+        "Bridging the hybrid gap: How Broadcom and Kubernetes are tackling workload portability"
+      ]
+    },
+    {
+      "id": "software-architektur",
+      "name": "Software-Architektur & Java",
+      "items": [
+        {
+          "title": "Optimizely Supply-Chain Attack Delivers Malware Through Websites of Major Global Brands",
+          "link": "https://www.infoq.com/news/2026/12/optimizely-malware-attack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Some of the world's largest organisations have unknowingly been distributing malware to their website visitors after attackers compromised JavaScript delivered through Optimizely's Web Experimentation platform. By Craig Risi",
+          "published": "Tue, 01 Dec 2026 12:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Zahlreiche Sicherheitslücken betreffen Komponenten des Java-Ökosystems Spring",
+          "link": "https://www.heise.de/news/Zahlreiche-Sicherheitsluecken-betreffen-Komponenten-des-Java-Oekosystems-Spring-11534890.html",
+          "summary": "Wichtige Sicherheitsupdates schließen unter anderem Lücken in Spring AI, Spring Framework und Spring Security.",
+          "published": "2026-11-23T16:07:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(2 Beitraege zu Software-Architektur & Java im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Optimizely Supply-Chain Attack Delivers Malware Through Websites of Major Global Brands",
+        "Zahlreiche Sicherheitslücken betreffen Komponenten des Java-Ökosystems Spring"
+      ]
+    },
+    {
+      "id": "it-security",
+      "name": "IT-Sicherheit & Security by Design",
+      "items": [
+        {
+          "title": "Drogerie dm: Datenleck gibt Kundendaten bei Dienstleister preis",
+          "link": "https://www.heise.de/news/Datenleck-bei-dm-Dienstleister-fuer-Produktbewertungen-11544556.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Die Drogerie dm hat einen Cyberangriff bei einem Dienstleister eingeräumt. Die Angreifer haben auf Kundendaten zugegriffen.",
+          "published": "2026-12-01T14:11:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "IT-Sicherheitsfirmen weisen Angriffsopfer ab: KI-Angriffe überlasten die Branche",
+          "link": "https://www.heise.de/news/KI-gestuetzte-Cyberangriffe-Engpaesse-bei-Sicherheitsfirmen-und-Kriminellen-11544001.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Viele Cybersicherheitsfirmen haben wegen der stark gewachsenen Zahl erfolgreicher Cyberangriffe viel mehr zu tun. Der Anstieg ist teils enorm.",
+          "published": "2026-12-01T11:42:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "KI-Hacking: IT-Sicherheitsfirmen schicken Angriffsopfer weg",
+          "link": "https://www.golem.de/news/ki-hacking-it-sicherheitsfirmen-schicken-angriffsopfer-weg-2612-215844.html",
+          "summary": "KI-Agenten treiben offenbar die Angriffszahlen hoch. Manche Notfallteams sind so ausgelastet, dass sie weitere Fälle nicht mehr annehmen. ( Security , Malware )",
+          "published": "2026-12-01T09:33:06+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(3 Beitraege zu IT-Sicherheit & Security by Design im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Drogerie dm: Datenleck gibt Kundendaten bei Dienstleister preis",
+        "IT-Sicherheitsfirmen weisen Angriffsopfer ab: KI-Angriffe überlasten die Branche",
+        "KI-Hacking: IT-Sicherheitsfirmen schicken Angriffsopfer weg"
+      ]
+    },
+    {
+      "id": "devops-test",
+      "name": "DevOps & Test-Automatisierung",
+      "items": [
+        {
+          "title": "Cyber Resilience Act: Bundesregierung zieht erste Bilanz zu neuen Meldepflichten",
+          "link": "https://www.heise.de/news/Cyber-Resilience-Act-Bundesregierung-zieht-erste-Bilanz-zu-neuen-Meldepflichten-11544400.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Die Bundesregierung zieht eine erste Bilanz zu den neuen CRA-Meldepflichten: Meldeprozesse laufen, doch bei Prüfstellen und Kapazitäten gibt es Baustellen.",
+          "published": "2026-12-01T13:01:00+01:00",
+          "source": "heise online News"
+        }
+      ],
+      "summary": "(1 Beitraege zu DevOps & Test-Automatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Cyber Resilience Act: Bundesregierung zieht erste Bilanz zu neuen Meldepflichten"
+      ]
+    },
+    {
+      "id": "agile-ux",
+      "name": "Agile Methoden & UX/UI",
+      "items": [
+        {
+          "title": "Flipper One: Das neue Linux-Hype-Gadget im Kickstarter-Check",
+          "link": "https://t3n.de/news/flipper-one-linux-multitool-kickstarter-1774489/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Der kleine Linux-Computer Flipper One von Flipper Devices übertrifft sein Kickstarter-Ziel nach zwei Tagen um das 46-Fache. Was die kompakte Netzwerk-Bastler-Station kann und was sie im Crowdfunding kostet. weiterlesen auf t3n.de",
+          "published": "Tue, 1 Dec 2026 11:55:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Von Grund auf neu: Ladybird fordert das Browser-Trio heraus",
+          "link": "https://www.heise.de/news/Von-Grund-auf-neu-Ladybird-fordert-das-Browser-Trio-heraus-11535808.html",
+          "summary": "Einfach installieren statt selbst kompilieren: Der Browser Ladybird mit eigener Engine startet in die Alpha und liefert fertige Pakete für Linux und macOS.",
+          "published": "2026-11-24T11:14:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "(g+) App-Entwicklung mit React Native: Vom Design zur App - was generierter Code wirklich taugt",
+          "link": "https://www.golem.de/news/app-entwicklung-mit-react-native-vom-design-zur-app-was-generierter-code-wirklich-taugt-2612-215823.html",
+          "summary": "Nicht jeder generierte App-Code ist funktional und wartbar. Wir zeigen mit einer React-Native-App, wie Entwickler die Qualität systematisch prüfen. Eine Anleitung von Fabian Deitelhoff ( Softwareentwicklung , Barrierefreiheit )",
+          "published": "2026-12-01T13:30:04+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "Kernel-Lücke USB2Shell: Linux-Systeme per USB-Stick kompromittierbar",
+          "link": "https://www.golem.de/news/usb2shell-ueber-kernel-luecke-lassen-sich-linux-systeme-per-usb-stick-kapern-2612-215852.html",
+          "summary": "Das bloße Anschließen eines USB-Sticks reicht aus, um Root-Zugriff auf Linux-Systeme zu erhalten. Eine vorherige Anmeldung ist nicht erforderlich. ( Sicherheitslücke , Speichermedien )",
+          "published": "2026-12-01T11:22:03+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(4 Beitraege zu Agile Methoden & UX/UI im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Flipper One: Das neue Linux-Hype-Gadget im Kickstarter-Check",
+        "Von Grund auf neu: Ladybird fordert das Browser-Trio heraus",
+        "(g+) App-Entwicklung mit React Native: Vom Design zur App - was generierter Code wirklich taugt"
+      ]
+    },
+    {
+      "id": "gen-ai",
+      "name": "Generative KI & LLMs",
+      "items": [
+        {
+          "title": "Google tried to wall off its coding agent, Antigravity. Developers had other plans.",
+          "link": "https://thenewstack.io/google-antigravity-orchestration-terms/",
+          "summary": "Google has revised its Antigravity terms of service after developers pushed back against restrictions on third-party agent orchestration. Developers can The post Google tried to wall off its coding agent, Antigravity. Developers had other plans. appeared first on The New Stack .",
+          "published": "Tue, 01 Dec 2026 20:58:30 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "SpaceX folds Cursor into Grok Build, touting speed and model choice. Where OpenAI fits remains unclear.",
+          "link": "https://thenewstack.io/spacex-cursor-grok-build/",
+          "summary": "Cursor, one of the most prominent players in AI coding, is no more &#8212; in name, at least. After mounting The post SpaceX folds Cursor into Grok Build, touting speed and model choice. Where OpenAI fits remains unclear. appeared first on The New Stack .",
+          "published": "Tue, 01 Dec 2026 20:32:47 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+          "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+          "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+          "published": "Tue, 01 Dec 2026 19:17:08 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "GitHub now has 1.4 million AGENTS.md files — and AI agents are rewriting their own rules",
+          "link": "https://thenewstack.io/agents-md-instruction-files/",
+          "summary": "Coding agents are helping rewrite the repository instructions that govern their behavior, raising concerns about how developers review and enforce The post GitHub now has 1.4 million AGENTS.md files — and AI agents are rewriting their own rules appeared first on The New Stack .",
+          "published": "Tue, 01 Dec 2026 19:12:16 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Context is the new schema: Why shared meaning is an engineering problem now.",
+          "link": "https://thenewstack.io/context-is-new-schema/",
+          "summary": "AI agents rarely fail because the data is malformed. They fail because the same word means different things in different The post Context is the new schema: Why shared meaning is an engineering problem now. appeared first on The New Stack .",
+          "published": "Tue, 01 Dec 2026 16:00:00 +0000",
+          "source": "The New Stack"
+        }
+      ],
+      "summary": "(5 Beitraege zu Generative KI & LLMs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Google tried to wall off its coding agent, Antigravity. Developers had other plans.",
+        "SpaceX folds Cursor into Grok Build, touting speed and model choice. Where OpenAI fits remains unclear.",
+        "Forget the hyperbole. Here's what Anthropic's encryption paper really means."
+      ]
+    },
+    {
+      "id": "regulierung",
+      "name": "EU-Tech-Regulierung",
+      "items": [
+        {
+          "title": "iPhone-Duo-„Crackgate“: Konflikt um Supplier-Statement und Neues zur Reparatur",
+          "link": "https://www.heise.de/news/iPhone-Duo-Crackgate-Konflikt-um-Supplier-Statement-und-Neues-zur-Reparatur-11539887.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Einzelne Käufer des iPhone Duo klagten über schnelle Hardwaredefekte. Ein Apple-Zulieferer nahm dazu Stellung. Doch die Informationen wurden schnell gestrichen.",
+          "published": "2026-12-01T12:33:00+01:00",
+          "source": "heise online News"
+        }
+      ],
+      "summary": "(1 Beitraege zu EU-Tech-Regulierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "iPhone-Duo-„Crackgate“: Konflikt um Supplier-Statement und Neues zur Reparatur"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "name": "Open Source & Software Supply Chain",
+      "items": [
+        {
+          "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+          "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
+          "summary": "The FAA head flagged a tech issue without committing to a better process.",
+          "published": "Tue, 01 Dec 2026 22:51:08 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Ergo: Amazon präsentiert erstes eigenes Open-Weights-Modell und KI-Chip Trainium3SR",
+          "link": "https://t3n.de/news/amazon-open-weights-modell-ergo-1776417/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Amazon hat auf seiner Hausmesse Re-Invent mit Ergo 1.0 sein erstes eigenes Open-Weights-Modell sowie einen neuen Trainium-KI-Chip vorgestellt. Das offene KI-Modell soll eine US-Alternative zu chinesischen Modellen wie Deepseek sein. weiterlesen auf t3n.de",
+          "published": "Tue, 1 Dec 2026 21:16:42 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Erste Sterne oder Schwarzes Loch? James-Webb-Teleskop untersucht kleine Galaxie Amore6",
+          "link": "https://t3n.de/news/james-webb-teleskop-zwerggalaxie-amore6-1776373/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Schon wenige Hundert Millionen Jahre nach dem Urknall besaßen viele Galaxien reichlich Elemente aus älteren Sternen. Über 45 Stunden Messzeit im tiefen All richten den Blick nun auf einen späten Nachzügler mit seltenen Merkmalen. weiterlesen auf t3n.de",
+          "published": "Tue, 1 Dec 2026 17:35:17 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Is accountability coming for Trump administration's war on science?",
+          "link": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
+          "summary": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee.",
+          "published": "Tue, 01 Dec 2026 15:14:44 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Valve: Steam Next Fest abgesagt– weil es zu viele Spiele gibt",
+          "link": "https://t3n.de/news/valve-steam-next-fest-abgesagt-weil-es-zu-viele-spiele-gibt-1776272/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Der Spielevertreiber Valve kommt mit den Checks neuer Spiele und Demos nicht mehr hinterher und streicht deshalb die Februar-Ausgabe seines Steam-Festivals. KI wird dabei zum Elefanten im Raum. weiterlesen auf t3n.de",
+          "published": "Tue, 1 Dec 2026 16:00:25 +0100",
+          "source": "t3n.de - News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Open Source & Software Supply Chain im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+        "Ergo: Amazon präsentiert erstes eigenes Open-Weights-Modell und KI-Chip Trainium3SR",
+        "Erste Sterne oder Schwarzes Loch? James-Webb-Teleskop untersucht kleine Galaxie Amore6"
+      ]
+    }
+  ]
+}
