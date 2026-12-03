@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-03",
+  "mode": "taeglich",
+  "topics": [
+    {
+      "id": "data-ai",
+      "name": "Data & AI / Data Science",
+      "items": [
+        {
+          "title": "Cloudera: Mehr infrastrukturelle Unabhängigkeit für Daten und KI",
+          "link": "https://www.heise.de/news/Cloudera-Mehr-infrastrukturelle-Unabhaengigkeit-fuer-Daten-und-KI-11538779.html",
+          "summary": "Mit lokal ausführbaren KI-Modellen und neuen Infrastrukturpartnern erweitert Cloudera die Anwendungsbreite seiner KI- und Datenplattform.",
+          "published": "2026-11-26T10:42:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(1 Beitraege zu Data & AI / Data Science im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Cloudera: Mehr infrastrukturelle Unabhängigkeit für Daten und KI"
+      ]
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud-Architektur & Plattformen",
+      "items": [
+        {
+          "title": "AWS Context Goes Generally Available With Free Shared Graphs for Business Agents",
+          "link": "https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "AWS has made AWS Context generally available, a service that builds a shared context graph of how an organization’s data, terms, and rules relate so agents can query that map instead of relying only on hand-written prompts and skills. According to AWS, creating and storing those graphs for eligible first-party database and analytics services carries no additional charge. By Robert Krzaczyński",
+          "published": "Wed, 02 Dec 2026 18:14:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Professor says West Point fired him for challenging climate science censorship",
+          "link": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
+          "summary": "His lawsuit claims the academy censored climate science and violated his speech rights.",
+          "published": "Wed, 02 Dec 2026 14:01:21 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Anthropic’s Claude goes on-prem for the first time, locked in an AWS cage",
+          "link": "https://thenewstack.io/claude-aws-on-prem/",
+          "summary": "At AWS re:Invent on Wednesday, AWS and Anthropic announced that enterprises and governments can now run Anthropic&#8217;s Claude models inside The post Anthropic&#8217;s Claude goes on-prem for the first time, locked in an AWS cage appeared first on The New Stack .",
+          "published": "Wed, 02 Dec 2026 14:00:00 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Bauen, programmieren, steuern: Diese Robotik-Baukästen für Kinder lohnen sich als Weihnachtsgeschenk",
+          "link": "https://t3n.de/news/bauen-programmieren-steuern-diese-robotik-baukaesten-fuer-kinder-lohnen-sich-als-weihnachtsgeschenk-1776509/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Die Sets sollen nicht nur Spielspaß beim Bauen eines eigenen kleinen Roboters liefern, sondern auch Konzentration und lösungsorientiertes Denken fördern. Je nach Alter variiert der Schwierigkeitsgrad. weiterlesen auf t3n.de",
+          "published": "Wed, 2 Dec 2026 12:34:27 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents",
+          "link": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Cloudflare has published Kitesurf, its Rust-and-WebAssembly browser engine for AI agents, on GitHub under Apache 2.0, three months after promising to. The engine speaks the Chrome DevTools Protocol, runs locally with Wrangler, and deploys to a Workers Paid plan with no authentication of its own. Agent builders on Reddit ask whether a bot-blocking company's browser will get past bot detection. By Steef-Jan Wiggers",
+          "published": "Wed, 02 Dec 2026 09:25:00 GMT",
+          "source": "InfoQ"
+        }
+      ],
+      "summary": "(5 Beitraege zu Cloud-Architektur & Plattformen im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "AWS Context Goes Generally Available With Free Shared Graphs for Business Agents",
+        "Professor says West Point fired him for challenging climate science censorship",
+        "Anthropic’s Claude goes on-prem for the first time, locked in an AWS cage"
+      ]
+    },
+    {
+      "id": "software-architektur",
+      "name": "Software-Architektur & Java",
+      "items": [
+        {
+          "title": "Datadog State of Java Report",
+          "link": "https://www.infoq.com/news/2026/12/datadog-java-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Datadog, a leading observability company, have released a detailed report on the state of the Java ecosystem. The report is based on directly observed data about how Java is actually being used. This makes it far more accurate than self-reported data, and allows us to have higher confidence in some very interesting trends. By Ben Evans",
+          "published": "Wed, 02 Dec 2026 16:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "DDD an seinen eigenen Ansprüchen gemessen: Warum die Kernbegriffe durchfallen",
+          "link": "https://www.heise.de/blog/DDD-an-seinen-eigenen-Anspruechen-gemessen-Warum-die-Kernbegriffe-durchfallen-11541960.html",
+          "summary": "Domain-driven Design verlangt, die Sprache der Menschen zu sprechen, die eine Software nutzen. Ausgerechnet seine bekanntesten Begriffe halten dem nicht stand.",
+          "published": "2026-12-02T07:03:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(2 Beitraege zu Software-Architektur & Java im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Datadog State of Java Report",
+        "DDD an seinen eigenen Ansprüchen gemessen: Warum die Kernbegriffe durchfallen"
+      ]
+    },
+    {
+      "id": "it-security",
+      "name": "IT-Sicherheit & Security by Design",
+      "items": [
+        {
+          "title": "heise+ | Ransomware-sicheres Backup: Langzeitarchivierung per Laser auf Glasscheiben",
+          "link": "https://www.heise.de/hintergrund/Ransomware-sicheres-Backup-Langzeitarchivierung-per-Laser-auf-Glasscheiben-11448642.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+          "summary": "Mit einem radikal vereinfachten Ansatz will das Münchener Start-up Ewigbyte Daten für viele Jahre sicher speichern: Einfaches Glas und ein Laser reichen aus.",
+          "published": "2026-12-02T17:30:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Anzeige: Ein eigenes KI-Labor für IT und Cybersecurity aufbauen",
+          "link": "https://www.golem.de/news/anzeige-ein-eigenes-ki-labor-fuer-it-und-cybersecurity-aufbauen-2612-215883.html",
+          "summary": "Ein lokales KI-Labor ermöglicht Experimente mit KI-Modellen auf eigener Hardware. Ein Online-Workshop vermittelt die Einrichtung und Anwendung in der IT-Sicherheit. ( Golem Karrierewelt , Server-Applikationen )",
+          "published": "2026-12-02T18:45:05+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "Mittels KI-Analyse: 5.000 potenzielle Schwachstellen in der Fritzbox entdeckt",
+          "link": "https://www.golem.de/news/mittels-ki-analyse-5-000-potenzielle-schwachstellen-in-der-fritzbox-entdeckt-2612-215912.html",
+          "summary": "Fritz hat KI auf die Router-Firmware der Fritzbox angesetzt. Die Bearbeitung der Ergebnisse dauert Monate. ( Sicherheitslücke , Netzwerk )",
+          "published": "2026-12-02T12:46:03+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(3 Beitraege zu IT-Sicherheit & Security by Design im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "heise+ | Ransomware-sicheres Backup: Langzeitarchivierung per Laser auf Glasscheiben",
+        "Anzeige: Ein eigenes KI-Labor für IT und Cybersecurity aufbauen",
+        "Mittels KI-Analyse: 5.000 potenzielle Schwachstellen in der Fritzbox entdeckt"
+      ]
+    },
+    {
+      "id": "devops-test",
+      "name": "DevOps & Test-Automatisierung",
+      "items": [
+        {
+          "title": "Verpackungsverordnung: EU entbindet kleine Versandhändler von Vertreter-Pflicht",
+          "link": "https://www.heise.de/news/Verpackungsverordnung-EU-entbindet-kleine-Versandhaendler-von-Vertreter-Pflicht-11546477.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Die Verhandler von Europäischem Parlament und Rat haben sich auf eine Änderung am Verpackungsregime geeinigt. Vor allem kleine Händler profitieren.",
+          "published": "2026-12-02T15:10:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Bundesregierung konkretisiert Datenschutz-Reformpläne",
+          "link": "https://www.heise.de/news/Bundesregierung-konkretisiert-Datenschutz-Reformplaene-11545961.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Im Bundeskabinett sind „Eckpunkte“ für die geplante Reform der Datenschutzstruktur in Deutschland verabschiedet worden. Weitere Diskussionen sind garantiert.",
+          "published": "2026-12-02T12:12:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Ab 1. Januar: Bundesregierung beschließt Spritpreisdeckel auch für Autobahntankstellen",
+          "link": "https://www.golem.de/news/ab-1-januar-bundesregierung-beschliesst-spritpreisdeckel-2612-215930.html",
+          "summary": "Die Bundesregierung wird einen Höchstpreis für Benzin und Diesel festlegen - mit regionalen Abstufungen. Das Gesetz ist bis Ende 2027 befristet. ( Bundesregierung , Politik )",
+          "published": "2026-12-02T16:18:02+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(3 Beitraege zu DevOps & Test-Automatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Verpackungsverordnung: EU entbindet kleine Versandhändler von Vertreter-Pflicht",
+        "Bundesregierung konkretisiert Datenschutz-Reformpläne",
+        "Ab 1. Januar: Bundesregierung beschließt Spritpreisdeckel auch für Autobahntankstellen"
+      ]
+    },
+    {
+      "id": "agile-ux",
+      "name": "Agile Methoden & UX/UI",
+      "items": [
+        {
+          "title": "Weniger Bürokratie: EU lockert Verpackungspflicht für kleine Händler",
+          "link": "https://t3n.de/news/weniger-buerokratie-eu-lockert-verpackungspflicht-fuer-kleine-haendler-1776435/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Schon eine einzelne Bestellung ins Ausland stellt kleine Händler seit kurzem vor neue Pflichten. Das sorgt für viel Frust. Sie sollen entlastet werden. weiterlesen auf t3n.de",
+          "published": "Wed, 2 Dec 2026 08:00:05 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "„USB2SHELL“: Manipulierter USB-Stick führt zu Root-Rechten in Linux",
+          "link": "https://www.heise.de/news/USB2SHELL-Manipulierter-USB-Stick-fuehrt-zu-Root-Rechten-in-Linux-11545801.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Eine Sicherheitslücke im Linux-Kernel können Angreifer mit manipulierter USB-Hardware missbrauchen, um Root-Rechte zu erlangen.",
+          "published": "2026-12-02T13:10:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "(g+) Linux für junge Gamer: Rechnen, rätseln und Roboter programmieren",
+          "link": "https://www.golem.de/news/linux-fuer-junge-gamer-rechnen-raetseln-und-roboter-programmieren-2612-215904.html",
+          "summary": "Mit Mathe-Shootern rechnen lernen und Roboter programmieren: Unter Linux gibt es zahlreiche kostenlose Spiele, die Kinder fördern und Spaß machen. Ein Ratgebertext von Fabian Deitelhoff ( Linux , Server )",
+          "published": "2026-12-02T13:30:05+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "Laufzeitumgebung: Wine bringt native Arm64-Unterstützung für Apple Silicon",
+          "link": "https://www.golem.de/news/laufzeitumgebung-wine-bringt-native-arm64-unterstuetzung-fuer-apple-silicon-2612-215900.html",
+          "summary": "Mit dem Update auf Version 11.23 wird Wine auf Arm64 MacOS-kompatibel und aktualisiert die Grafikschnittstelle. ( Linux , Apple )",
+          "published": "2026-12-02T11:03:02+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(4 Beitraege zu Agile Methoden & UX/UI im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Weniger Bürokratie: EU lockert Verpackungspflicht für kleine Händler",
+        "„USB2SHELL“: Manipulierter USB-Stick führt zu Root-Rechten in Linux",
+        "(g+) Linux für junge Gamer: Rechnen, rätseln und Roboter programmieren"
+      ]
+    },
+    {
+      "id": "gen-ai",
+      "name": "Generative KI & LLMs",
+      "items": [
+        {
+          "title": "4 million tokens for 40 cents — the economics of RAG just changed",
+          "link": "https://thenewstack.io/subquadratic-savant-context-window/",
+          "summary": "The economics of long-context inference have shaped how developers architect AI agents. Cheaper multimillion-token inference could reduce context management outside The post 4 million tokens for 40 cents — the economics of RAG just changed appeared first on The New Stack .",
+          "published": "Wed, 02 Dec 2026 21:31:38 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Proaktive und persönliche KI-Agenten: OpenAI bringt Dots nach Deutschland",
+          "link": "https://t3n.de/news/ki-agenten-openai-dots-deutschland-1776630/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Nach dem Start in den USA bringt OpenAI seine Dots genannten KI-Agenten auch nach Deutschland. Zunächst ist ihr Einsatz auf Nutzer:innen ab 18 Jahren beschränkt, die über ein ChatGPT-Plus- oder -Pro-Abo verfügen. weiterlesen auf t3n.de",
+          "published": "Wed, 2 Dec 2026 21:38:40 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
+          "link": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
+          "summary": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
+          "published": "Wed, 02 Dec 2026 20:35:19 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+          "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+          "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+          "published": "Wed, 02 Dec 2026 19:21:36 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "The CNCF’s Tech Radar report explores why a boring tool can be a developer’s first recommendation",
+          "link": "https://thenewstack.io/cncf-tech-radar-2026/",
+          "summary": "A tool can be thoroughly unexciting and still be the first thing a developer recommends. Liam Bollmann-Dodd of SlashData hears The post The CNCF&#8217;s Tech Radar report explores why a boring tool can be a developer’s first recommendation appeared first on The New Stack .",
+          "published": "Wed, 02 Dec 2026 18:57:05 +0000",
+          "source": "The New Stack"
+        }
+      ],
+      "summary": "(5 Beitraege zu Generative KI & LLMs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "4 million tokens for 40 cents — the economics of RAG just changed",
+        "Proaktive und persönliche KI-Agenten: OpenAI bringt Dots nach Deutschland",
+        "Court forces Kalshi to stop offering underage sports gambling in New York"
+      ]
+    },
+    {
+      "id": "regulierung",
+      "name": "EU-Tech-Regulierung",
+      "items": [
+        {
+          "title": "Blick in den Erdkern: Wie ein Vulkan auf Hawaii die Entstehung der Erde verrät",
+          "link": "https://t3n.de/news/vulkan-hawaii-erdkern-material-entdeckung-1774738/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Rund 2.900 Kilometer Gestein trennen die Erdoberfläche vom metallischen Kern des Planeten, in dem der Großteil des irdischen Kohlenstoffs lagert. Keine Bohrung erreicht diese Tiefe, doch vulkanische Kristalle zeigen nun Werte, die nicht zum Erdmantel passen. weiterlesen auf t3n.de",
+          "published": "Wed, 2 Dec 2026 06:00:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "(g+) Wirtschaft: Wie KI zur größten Bedrohung für das globale Finanzsystem wurde",
+          "link": "https://www.golem.de/news/wirtschaft-wie-ki-zur-groessten-bedrohung-fuer-das-globale-finanzsystem-wurde-2612-215934.html",
+          "summary": "Von Bank-Runs bis zu Börsencrashs: Die Financial Times hat mit Zentralbankern und anderen Experten über die Gefahren durch KI gesprochen. Unsere Leseempfehlung. Von Martin Arnold ( Wirtschaft , KI )",
+          "published": "2026-12-02T18:00:06+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "The iPhone Duo might have more hinge issues",
+          "link": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+          "summary": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable phone. But users have run into other potential problems with the [&#8230;]",
+          "published": "2026-12-02T18:04:30-05:00",
+          "source": "The Verge"
+        },
+        {
+          "title": "Xbox is cracking down on achievement stacking",
+          "link": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
+          "summary": "Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game. \"Achievements are a record of what players have accomplished, and that record should mean something,\" Xbox CTO Scott Van Vliet [&#8230;]",
+          "published": "2026-12-02T14:00:00-05:00",
+          "source": "The Verge"
+        },
+        {
+          "title": "Jensen Huang&#8217;s 11-hour crash course on how to lose friends and alienate Congress",
+          "link": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
+          "summary": "Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling. But 11 hours in a room on Capitol Hill produced unsatisfying results for four of his sharpest critics investigating Nvidia's compliance with US export controls and other national security concerns. House Foreign Affairs Committee Chair Brian Mast (R-FL), [&#8230;]",
+          "published": "2026-12-02T13:23:07-05:00",
+          "source": "The Verge"
+        }
+      ],
+      "summary": "(5 Beitraege zu EU-Tech-Regulierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Blick in den Erdkern: Wie ein Vulkan auf Hawaii die Entstehung der Erde verrät",
+        "(g+) Wirtschaft: Wie KI zur größten Bedrohung für das globale Finanzsystem wurde",
+        "The iPhone Duo might have more hinge issues"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "name": "Open Source & Software Supply Chain",
+      "items": [
+        {
+          "title": "Cloudflare’s open source shopping spree has netted Astro, VoidZero, and Deno. Now it’s going for secrets management.",
+          "link": "https://thenewstack.io/cloudflare-acquires-varlock-secrets/",
+          "summary": "Cloudflare&#8217;s collection of open source developer tools is getting bigger, with news that it has snapped up the team behind The post Cloudflare&#8217;s open source shopping spree has netted Astro, VoidZero, and Deno. Now it&#8217;s going for secrets management. appeared first on The New Stack .",
+          "published": "Wed, 02 Dec 2026 17:51:20 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Chatkontrolle-Verhandlungen: Zivilgesellschaft warnt vor Ausweitung der Überwachung",
+          "link": "https://netzpolitik.org/2026/chatkontrolle-verhandlungen-zivilgesellschaft-warnt-vor-ausweitung-der-ueberwachung/",
+          "summary": "Die Mitgliedstaaten der EU wollen bei der freiwilligen Chatkontrolle anlasslos überwachen. – Gemeinfrei-ähnlich freigegeben durch unsplash.com: Volodymyr Hryshchenko Am 8. Dezember sollen die Verhandlungen zur Chatkontrolle eigentlich abgeschlossen sein. Doch über wichtige Punkte gibt es bislang keine Einigung. Zivilgesellschaftliche Organisationen warnen, dass jetzt wieder mehr Überwachung reinverhandelt würde.",
+          "published": "Wed, 02 Dec 2026 16:03:16 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Uber Redesigns Ads Marketplace with Modular Architecture and Isolated Fleets",
+          "link": "https://www.infoq.com/news/2026/12/uber-generalized-ads-marketplace/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Uber has redesigned its ads marketplace for formats, supply sources, and buying models across Eats, Rider, and offsite channels. The architecture separates supply, orchestration, and demand providers, using AdSpec and request extensions to keep product context out of the core marketplace. Uber adds provider failure isolation and separate production fleets while retaining a shared codebase. By Leela Kumili",
+          "published": "Wed, 02 Dec 2026 14:53:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Werben, Tricksen, Abkassieren: Fünf Gründe, warum der Digital Fairness Act ein Schluffi-Gesetz ist",
+          "link": "https://netzpolitik.org/2026/werben-tricksen-abkassieren-fuenf-gruende-warum-der-digital-fairness-act-ein-schluffi-gesetz-ist/",
+          "summary": "Nichts gegen Faultiere. Anders als Verbraucherschutz-Gesetze können die sich ruhig hängen lassen. – Alle Rechte vorbehalten: IMAGO / Steffen Schellhorn; Bearbeitung: netzpolitik.org Suchtfördernde Mechanismen, personalisierte Werbung, unerwünschte E‑Mails – das und mehr fasst der Digital Fairness Act nur mit Samthandschuhen an. Was soll das? Eine Analyse.",
+          "published": "Wed, 02 Dec 2026 14:10:13 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Kontaktloses Zahlen jetzt auch für Android-Nutzer: So richtest du deine Sparkassenkarte in Google Pay ein",
+          "link": "https://t3n.de/news/kontaktloses-zahlen-jetzt-auch-fuer-android-nutzer-so-richtest-du-deine-sparkassenkarte-in-google-pay-ein-1776470/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Für viele ist die kontaktlose Zahlung mit Google Pay längst Standard. Sparkassen-Kund:innen mussten bisher noch immer einen umständlichen Umweg gehen, um im Laden damit zu bezahlen. Das soll sich jetzt ändern. weiterlesen auf t3n.de",
+          "published": "Wed, 2 Dec 2026 11:30:01 +0100",
+          "source": "t3n.de - News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Open Source & Software Supply Chain im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Cloudflare’s open source shopping spree has netted Astro, VoidZero, and Deno. Now it’s going for secrets management.",
+        "Chatkontrolle-Verhandlungen: Zivilgesellschaft warnt vor Ausweitung der Überwachung",
+        "Uber Redesigns Ads Marketplace with Modular Architecture and Isolated Fleets"
+      ]
+    }
+  ]
+}
