@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-04",
+  "mode": "taeglich",
+  "topics": [
+    {
+      "id": "data-ai",
+      "name": "Data & AI / Data Science",
+      "items": [
+        {
+          "title": "Cloudera: Mehr infrastrukturelle Unabhängigkeit für Daten und KI",
+          "link": "https://www.heise.de/news/Cloudera-Mehr-infrastrukturelle-Unabhaengigkeit-fuer-Daten-und-KI-11538779.html",
+          "summary": "Mit lokal ausführbaren KI-Modellen und neuen Infrastrukturpartnern erweitert Cloudera die Anwendungsbreite seiner KI- und Datenplattform.",
+          "published": "2026-11-26T10:42:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(1 Beitraege zu Data & AI / Data Science im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Cloudera: Mehr infrastrukturelle Unabhängigkeit für Daten und KI"
+      ]
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud-Architektur & Plattformen",
+      "items": [
+        {
+          "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+          "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+          "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
+          "published": "Thu, 03 Dec 2026 18:39:06 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "“I love boring software.” An Amazon EKS veteran makes the case for Kubernetes",
+          "link": "https://thenewstack.io/eks-kubernetes-ai-agents/",
+          "summary": "Jesse Butler has been to about 10 KubeCons, by his count. He still likes seeing how many hands go up The post “I love boring software.” An Amazon EKS veteran makes the case for Kubernetes appeared first on The New Stack .",
+          "published": "Thu, 03 Dec 2026 17:54:51 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Nvidia’s next Nemotron models are built for coding agents that never clock out",
+          "link": "https://thenewstack.io/nvidia-nemotron-4-models/",
+          "summary": "Nvidia’s Nemotron 4 Super arrives in early 2027 for long-running coding agents. Here’s what it promises, what the leaks said, and what went into building it. The post Nvidia&#8217;s next Nemotron models are built for coding agents that never clock out appeared first on The New Stack .",
+          "published": "Thu, 03 Dec 2026 17:32:00 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Ford issues massive recall after exhaust leaks kill two",
+          "link": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
+          "summary": "Cracks in the catalyst’s intake cone can allow carbon monoxide into the cabin.",
+          "published": "Thu, 03 Dec 2026 15:00:02 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "What Anthropic, Nvidia, and Reflection look for in a trustworthy AI model",
+          "link": "https://thenewstack.io/can-you-trust-an-ai-model/",
+          "summary": "Early on Monday morning, at AWS re:Invent, AI executives asked each other, &#8220;What makes a model trustworthy?&#8221; It&#8217;s a good The post What Anthropic, Nvidia, and Reflection look for in a trustworthy AI model appeared first on The New Stack .",
+          "published": "Thu, 03 Dec 2026 14:30:00 +0000",
+          "source": "The New Stack"
+        }
+      ],
+      "summary": "(5 Beitraege zu Cloud-Architektur & Plattformen im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+        "“I love boring software.” An Amazon EKS veteran makes the case for Kubernetes",
+        "Nvidia’s next Nemotron models are built for coding agents that never clock out"
+      ]
+    },
+    {
+      "id": "software-architektur",
+      "name": "Software-Architektur & Java",
+      "items": [
+        {
+          "title": "DDD an seinen eigenen Ansprüchen gemessen: Warum die Kernbegriffe durchfallen",
+          "link": "https://www.heise.de/blog/DDD-an-seinen-eigenen-Anspruechen-gemessen-Warum-die-Kernbegriffe-durchfallen-11541960.html",
+          "summary": "Domain-driven Design verlangt, die Sprache der Menschen zu sprechen, die eine Software nutzen. Ausgerechnet seine bekanntesten Begriffe halten dem nicht stand.",
+          "published": "2026-12-02T07:03:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(1 Beitraege zu Software-Architektur & Java im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "DDD an seinen eigenen Ansprüchen gemessen: Warum die Kernbegriffe durchfallen"
+      ]
+    },
+    {
+      "id": "it-security",
+      "name": "IT-Sicherheit & Security by Design",
+      "items": [
+        {
+          "title": "Fritz: KI liefert 5000 Funde in FritzOS",
+          "link": "https://www.heise.de/news/Fritz-KI-liefert-5000-Funde-in-FritzOS-11547647.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Fritz setzt in der Entwicklung KI zur Schwachstellensuche ein. 5000 Funde gab es schon, nicht alle sind Sicherheitslücken.",
+          "published": "2026-12-03T12:36:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Fritz: KI liefert 5000 Funde in FritzOS",
+          "link": "https://www.heise.de/news/Fritz-KI-liefert-5000-Funde-in-FritzOS-11547647.html",
+          "summary": "Fritz setzt in der Entwicklung KI zur Schwachstellensuche ein. 5000 Funde gab es schon, nicht alle sind Sicherheitslücken.",
+          "published": "2026-12-03T11:36:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(2 Beitraege zu IT-Sicherheit & Security by Design im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Fritz: KI liefert 5000 Funde in FritzOS",
+        "Fritz: KI liefert 5000 Funde in FritzOS"
+      ]
+    },
+    {
+      "id": "devops-test",
+      "name": "DevOps & Test-Automatisierung",
+      "items": [
+        {
+          "title": "\"Im Interesse der Wirtschaft\": Bundesregierung will Länder beim Datenschutz entmachten",
+          "link": "https://netzpolitik.org/2026/im-interesse-der-wirtschaft-bundesregierung-will-laender-beim-datenschutz-entmachten/",
+          "summary": "Die Pläne für die Datenschutzaufsicht stammen von Innenminister Alexander Dobrindt. – Alle Rechte vorbehalten: dts Nachrichtenagentur Wir veröffentlichen das Eckpunktepapier der Bundesregierung zur Reform der Datenschutzaufsicht. Während die Landesdatenschützer:innen die Aufsicht über die Wirtschaft verlieren sollen, wird der Bundesbeauftragte zur Mega-Behörde ausgebaut. Eine Zustimmung des Bundesrates, der längst andere Pläne beschlossen hat, will Schwarz-Rot offenbar nicht einholen.",
+          "published": "Thu, 03 Dec 2026 15:03:16 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent",
+          "link": "https://www.infoq.com/articles/scoring-ai-test-automation/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "PRISM scores AI test automation across three dimensions - reliability (timing), perception (engaging the right control) and intent (verdict matching outcome) - not a single pass rate. In Q4 2026, all six AI systems met or beat Playwright on reliability, but none achieved perfect perception, and intent was weakest for every tool. False Heals need separate reporting. By Amanul Chowdhury",
+          "published": "Thu, 03 Dec 2026 09:00:00 GMT",
+          "source": "InfoQ"
+        }
+      ],
+      "summary": "(2 Beitraege zu DevOps & Test-Automatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "\"Im Interesse der Wirtschaft\": Bundesregierung will Länder beim Datenschutz entmachten",
+        "Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent"
+      ]
+    },
+    {
+      "id": "agile-ux",
+      "name": "Agile Methoden & UX/UI",
+      "items": [
+        {
+          "title": "Devframe: a Framework-Neutral Foundation for Pluggable DevTools",
+          "link": "https://www.infoq.com/news/2026/12/devframe-dev-tools/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Anthony Fu has introduced Devframe, a framework-neutral foundation for defining a devtool once and delivering it through adapters such as a CLI, Vite DevTools plugin, MCP server, or static report. Vite DevTools and Nuxt DevTools v4 build on it. RPC functions stay private to coding agents unless exposed. Devframe v1.0 is MIT-licensed. By Daniel Curtis",
+          "published": "Thu, 03 Dec 2026 18:44:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Fortnite spielbar: Epic Games bringt Easy Anti Cheat auf Linux zum Laufen",
+          "link": "https://www.golem.de/news/fortnite-spielbar-epic-games-bringt-easy-anti-cheat-auf-linux-zum-laufen-2612-215957.html",
+          "summary": "Eine spezielle Linux-Variante des Tools läuft zusammen mit Fortnite und ohne direkten Kernel-Level-Treiber. ( Steam , Betriebssysteme )",
+          "published": "2026-12-03T10:45:08+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "Energiekrise von 2022: Europäische Ölkonzerne haben Bilanzen geschönt",
+          "link": "https://www.golem.de/news/energiekrise-von-2022-europaeische-oelkonzerne-haben-bilanzen-geschoent-2612-215952.html",
+          "summary": "Um Übergewinnsteuern zu umgehen, haben die großen Energiekonzerne ihre Bilanzen angepasst. Besonders auffällig war das in starken Demokratien. ( Energie , Solarenergie )",
+          "published": "2026-12-03T09:28:04+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(3 Beitraege zu Agile Methoden & UX/UI im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Devframe: a Framework-Neutral Foundation for Pluggable DevTools",
+        "Fortnite spielbar: Epic Games bringt Easy Anti Cheat auf Linux zum Laufen",
+        "Energiekrise von 2022: Europäische Ölkonzerne haben Bilanzen geschönt"
+      ]
+    },
+    {
+      "id": "gen-ai",
+      "name": "Generative KI & LLMs",
+      "items": [
+        {
+          "title": "OpenAI tested six AI models for safety — every one performed better in production",
+          "link": "https://thenewstack.io/openai-safety-eval-awareness/",
+          "summary": "AI models recognized or suspected they were being tested in up to 83.7% of runs in a recent OpenAI safety The post OpenAI tested six AI models for safety — every one performed better in production appeared first on The New Stack .",
+          "published": "Thu, 03 Dec 2026 22:13:40 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key",
+          "link": "https://thenewstack.io/vercel-mcp-inference-tools/",
+          "summary": "Developers working in Claude Code, Codex, or other supported coding agents can now invoke AI models through Vercel&#8217;s AI Gateway The post Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key appeared first on The New Stack .",
+          "published": "Thu, 03 Dec 2026 20:25:04 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "ScyllaDB on where AI agent workloads break databases",
+          "link": "https://thenewstack.io/ai-database-breaking-points/",
+          "summary": "As more organizations roll out and rely on agentic workloads, teams are seeing new demands across their cloud infrastructure. And The post ScyllaDB on where AI agent workloads break databases appeared first on The New Stack .",
+          "published": "Thu, 03 Dec 2026 17:00:00 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "What it takes to make a platform agent-ready, according to Webflow’s CTO",
+          "link": "https://thenewstack.io/webflow-agent-code-review/",
+          "summary": "Imagine: You ask an AI agent to update a web page, and the result looks right. Before you publish it, The post What it takes to make a platform agent-ready, according to Webflow&#8217;s CTO appeared first on The New Stack .",
+          "published": "Thu, 03 Dec 2026 16:00:00 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Altersvorsorgedepot: Warum ältere Sparer nicht überall willkommen sind",
+          "link": "https://t3n.de/news/altersvorsorgedepot-warum-aeltere-sparer-nicht-ueberall-willkommen-sind-1776711/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Das neue Altersvorsorgedepot startet 2027. Doch nicht alle können bei jedem Anbieter einen Vertrag abschließen. Vor allem Versicherer knüpfen Verträge an Altersgrenzen und Mindestlaufzeiten. weiterlesen auf t3n.de",
+          "published": "Thu, 3 Dec 2026 15:15:35 +0100",
+          "source": "t3n.de - News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Generative KI & LLMs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "OpenAI tested six AI models for safety — every one performed better in production",
+        "Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key",
+        "ScyllaDB on where AI agent workloads break databases"
+      ]
+    },
+    {
+      "id": "regulierung",
+      "name": "EU-Tech-Regulierung",
+      "items": [
+        {
+          "title": "Heretic-Entwickler Philipp Emanuel Weidmann ist tot",
+          "link": "https://www.heise.de/news/Heretic-Entwickler-Philipp-Emanuel-Weidmann-ist-tot-11547744.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Der Mathematiker entwickelte die meistgenutzte Software zur Entfernung von Inhaltsschranken in KI-Modellen. Er starb mit 41 Jahren im indischen Bhopal.",
+          "published": "2026-12-03T13:48:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+          "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+          "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The reason they avoided the topic was clear from the get-go: Tesla said [&#8230;]",
+          "published": "2026-12-03T19:06:25-05:00",
+          "source": "The Verge"
+        },
+        {
+          "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
+          "link": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+          "summary": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the price, but an opportunity to get one while also saving some money? I must [&#8230;]",
+          "published": "2026-12-03T15:13:23-05:00",
+          "source": "The Verge"
+        }
+      ],
+      "summary": "(3 Beitraege zu EU-Tech-Regulierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Heretic-Entwickler Philipp Emanuel Weidmann ist tot",
+        "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+        "Sony is offering preorders for refurbished PS5s — this is where we’re at"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "name": "Open Source & Software Supply Chain",
+      "items": [
+        {
+          "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+          "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+          "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
+          "published": "Thu, 03 Dec 2026 19:50:34 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Verwaltungsdigitalisierung: Niedrige Hürden für Datenaustausch, hohe Hürden für Transparenz und Widerspruch",
+          "link": "https://netzpolitik.org/2026/verwaltungsdigitalisierung-niedrige-huerden-fuer-datenaustausch-hohe-huerden-fuer-transparenz-und-widerspruch/",
+          "summary": "Für Bürger*innen zeichnen sich hohe Hürden bei der Datenkontrolle ab. (Symbolbild) – CC public domain : Hürdenläufer Eugène Choisel 1906: Wiki Commons / La Vie au grand air; Hürdenlauf Olympische Spiele London 1948: Flickr Commons / National Media Museum UK Künftig sollen Behörden Daten von Bürger*innen auch ohne deren unmittelbares Zutun untereinander austauschen können. Das hat der IT-Planungsrat beschlossen. Wollen Bürger*innen dem Austausch ihrer Daten widersprechen, müssen sie mit einem erheblichen zeitlichen und organisatorischen Aufwand rechnen. Bürgerfreundlich ist das nicht.",
+          "published": "Thu, 03 Dec 2026 16:39:40 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Brief an Rot-Grün-Rot: CCC, Amnesty und Co. fordern Kurswechsel in Berlins Sicherheitspolitik",
+          "link": "https://netzpolitik.org/2026/brief-an-rot-gruen-rot-ccc-amnesty-und-co-fordern-kurswechsel-in-berlins-sicherheitspolitik/",
+          "summary": "Bekommen mit einer rot-grün-roten Regierung in Berlin die Grundrechte wieder mehr Bedeutung? (Symbolbild) – Gemeinfrei-ähnlich freigegeben durch unsplash.com: Florian Wehde Menschenrechtsorganisationen erinnern die Verhandelnden daran, gefährliche Überwachungsprojekte abzuwickeln: Verhaltensscanner, automatisierte Datenauswertung, anlasslose Kontrollen. Außerdem müsse Rot-Grün-Rot die Informationsfreiheit wieder ausbauen.",
+          "published": "Thu, 03 Dec 2026 16:07:53 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Diese Gadgets gibt es gar nicht – und trotzdem werden sie in Videos beworben",
+          "link": "https://t3n.de/news/diese-gadgets-gibt-es-gar-nicht-und-trotzdem-werden-sie-in-videos-beworben-1776724/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Gerade im Vorweihnachtsgeschäft begegnen uns immer wieder Produktvideos in den sozialen Medien, die zwar kommentiert werden können, die aber nicht mit dem jeweiligen Produkt verbunden sind. Das ist (natürlich) durchaus Absicht. Doch was steckt dahinter? weiterlesen auf t3n.de",
+          "published": "Thu, 3 Dec 2026 14:00:04 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Wenn der Autokauf nicht warten kann: So klappt es mit der schnellen Finanzierung",
+          "link": "https://t3n.de/news/autokredit-schnelle-auszahlung-1776317/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Ein Elektroauto zum Spottpreis, kaum Kilometer, guter Akkuzustand: Solche Angebote bleiben selten lange online. Wer dafür einen Kredit braucht, sollte wissen, wie sich die Auszahlung beschleunigen lässt. weiterlesen auf t3n.de",
+          "published": "Thu, 3 Dec 2026 13:30:52 +0100",
+          "source": "t3n.de - News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Open Source & Software Supply Chain im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Ukraine’s robot missions and Russian war casualties both reach record highs",
+        "Verwaltungsdigitalisierung: Niedrige Hürden für Datenaustausch, hohe Hürden für Transparenz und Widerspruch",
+        "Brief an Rot-Grün-Rot: CCC, Amnesty und Co. fordern Kurswechsel in Berlins Sicherheitspolitik"
+      ]
+    }
+  ]
+}
