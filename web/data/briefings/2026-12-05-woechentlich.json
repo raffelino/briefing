@@ -1,0 +1,432 @@
+{
+  "date": "2026-12-05",
+  "mode": "woechentlich",
+  "topics": [
+    {
+      "id": "bpm",
+      "name": "BPM & Prozessautomatisierung",
+      "items": [
+        {
+          "title": "(g+) Container statt Cron-Jobs: Wie Argo Workflows Kubernetes zur Workflow-Engine macht",
+          "link": "https://www.golem.de/news/container-statt-cron-jobs-wie-argo-workflows-kubernetes-zur-workflow-engine-macht-2612-216008.html",
+          "summary": "Schluss mit Cron-Jobs und Skript-Chaos: Wir zeigen Entwicklern anhand eines Beispielprojekts, wie sie mit Argo Workflows Container-Pipelines orchestrieren. Ein Ratgebertext von Marco Dahms ( Kubernetes , API )",
+          "published": "2026-12-05T10:00:10+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(1 Beitraege zu BPM & Prozessautomatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "(g+) Container statt Cron-Jobs: Wie Argo Workflows Kubernetes zur Workflow-Engine macht"
+      ]
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud-Architektur & Plattformen",
+      "items": [
+        {
+          "title": "Your coffee breaks could be driving up your Claude API bill — Anthropic explains why",
+          "link": "https://thenewstack.io/claude-prompt-cache-costs/",
+          "summary": "During a Claude Opus 5.5 coding session carrying 210,000 tokens of context, an eight-minute coffee break can turn a $0.04 The post Your coffee breaks could be driving up your Claude API bill — Anthropic explains why appeared first on The New Stack .",
+          "published": "Sat, 05 Dec 2026 15:30:00 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "MINT spielend lernen: Diese Roboter-Baukästen machen Kinder fit für die Zukunft",
+          "link": "https://t3n.de/news/robotik-baukaesten-kinder-mint-lernen-1776509/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Die Sets sollen nicht nur Spielspaß beim Bauen eines eigenen kleinen Roboters liefern, sondern auch Konzentration und lösungsorientiertes Denken fördern. Je nach Alter variiert der Schwierigkeitsgrad. weiterlesen auf t3n.de",
+          "published": "Sat, 5 Dec 2026 06:55:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "What keeps CTOs up at night? An AI agent’s next move.",
+          "link": "https://thenewstack.io/kubernetes-ai-agent-approvals/",
+          "summary": "The Kubernetes dashboard is green. The customer record is gone. For a CTO running AI agents in production, the question The post What keeps CTOs up at night? An AI agent’s next move. appeared first on The New Stack .",
+          "published": "Fri, 04 Dec 2026 21:36:13 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+          "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+          "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+          "published": "Fri, 04 Dec 2026 20:37:49 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single folder",
+          "link": "https://thenewstack.io/aws-strands-stash-context/",
+          "summary": "An AI agent might need just a handful of lines from a document or database to complete a task, yet The post AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single folder appeared first on The New Stack .",
+          "published": "Fri, 04 Dec 2026 10:49:08 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents",
+          "link": "https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "AWS has put Greenlight into preview, a service that drafts agent rules from documents and traces, checks them with automated reasoning, and enforces approved policies outside the agent. By Daniel Dominguez",
+          "published": "Fri, 04 Dec 2026 10:33:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
+          "link": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Microsoft has made Azure HorizonDB, its PostgreSQL-compatible database with disaggregated compute and storage, generally available in 13 regions, a year after its Ignite 2025 preview. The release adds in-database AI functions and hybrid search, while a serverless Fabric HorizonDB enters preview and several operational features remain missing. By Steef-Jan Wiggers",
+          "published": "Fri, 04 Dec 2026 08:13:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "“I love boring software.” An Amazon EKS veteran makes the case for Kubernetes",
+          "link": "https://thenewstack.io/eks-kubernetes-ai-agents/",
+          "summary": "Jesse Butler has been to about 10 KubeCons, by his count. He still likes seeing how many hands go up The post “I love boring software.” An Amazon EKS veteran makes the case for Kubernetes appeared first on The New Stack .",
+          "published": "Thu, 03 Dec 2026 17:54:51 +0000",
+          "source": "The New Stack"
+        }
+      ],
+      "summary": "(8 Beitraege zu Cloud-Architektur & Plattformen im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Your coffee breaks could be driving up your Claude API bill — Anthropic explains why",
+        "MINT spielend lernen: Diese Roboter-Baukästen machen Kinder fit für die Zukunft",
+        "What keeps CTOs up at night? An AI agent’s next move."
+      ]
+    },
+    {
+      "id": "software-architektur",
+      "name": "Software-Architektur & Java",
+      "items": [
+        {
+          "title": "Firefox 159 Enables CSS Scroll-Driven Animations, Completing Baseline Support Across Major Browsers",
+          "link": "https://www.infoq.com/news/2026/12/firefox-159-scroll-animations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Firefox 159, released 27 October 2026, enables CSS scroll-driven animations by default. The feature is now supported in all major browsers and has reached Baseline. It ties animations to scroll position or element visibility without JavaScript. Firefox requires a non-zero animation-duration, and native animations do not cover advanced uses such as pinning. By Daniel Curtis",
+          "published": "Fri, 04 Dec 2026 15:41:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Datadog State of Java Report",
+          "link": "https://www.infoq.com/news/2026/12/datadog-java-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Datadog, a leading observability company, has released a detailed report on the state of the Java ecosystem. The report is based on directly observed data about how Java is actually being used. This makes it far more accurate than self-reported data, and allows us to have higher confidence in some very interesting trends. By Ben Evans",
+          "published": "Wed, 02 Dec 2026 16:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Developer-Häppchen: Laravel wagt Rust, Next.js legt beim Build-Tempo zu",
+          "link": "https://www.heise.de/news/Developer-Haeppchen-Laravel-wagt-Rust-Next-js-legt-beim-Build-Tempo-zu-11548021.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Quarkus, Bio7, Next.js, Python Software Foundation, Rancher, Laravel, CMake, PyPy und Routebase.",
+          "published": "2026-12-05T08:17:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Developer-Häppchen: Laravel wagt Rust, Next.js legt beim Build-Tempo zu",
+          "link": "https://www.heise.de/news/Developer-Haeppchen-Laravel-wagt-Rust-Next-js-legt-beim-Build-Tempo-zu-11548021.html",
+          "summary": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Quarkus, Bio7, Next.js, Python Software Foundation, Rancher, Laravel, CMake, PyPy und Routebase.",
+          "published": "2026-12-05T07:17:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "DDD an seinen eigenen Ansprüchen gemessen: Warum die Kernbegriffe durchfallen",
+          "link": "https://www.heise.de/blog/DDD-an-seinen-eigenen-Anspruechen-gemessen-Warum-die-Kernbegriffe-durchfallen-11541960.html",
+          "summary": "Domain-driven Design verlangt, die Sprache der Menschen zu sprechen, die eine Software nutzen. Ausgerechnet seine bekanntesten Begriffe halten dem nicht stand.",
+          "published": "2026-12-02T07:03:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Software-Architektur & Java im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Firefox 159 Enables CSS Scroll-Driven Animations, Completing Baseline Support Across Major Browsers",
+        "Datadog State of Java Report",
+        "Developer-Häppchen: Laravel wagt Rust, Next.js legt beim Build-Tempo zu"
+      ]
+    },
+    {
+      "id": "it-security",
+      "name": "IT-Sicherheit & Security by Design",
+      "items": [
+        {
+          "title": "Zimbra: Kritische Lücke bleibt offen, Nginx-Lücken mit Update geschlossen",
+          "link": "https://www.heise.de/news/Zimbra-Update-stopft-Nginx-Sicherheitslecks-laesst-kritische-Luecke-offen-11549549.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "In der Zimbra Collaboration Suite klaffen teils kritische Sicherheitslücken. Ein Update schließt zumindest Nginx-Schwachstellen.",
+          "published": "2026-12-04T12:28:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Fritz: KI liefert 5000 Funde in FritzOS",
+          "link": "https://www.heise.de/news/Fritz-KI-liefert-5000-Funde-in-FritzOS-11547647.html",
+          "summary": "Fritz setzt in der Entwicklung KI zur Schwachstellensuche ein. 5000 Funde gab es schon, nicht alle sind Sicherheitslücken.",
+          "published": "2026-12-03T11:36:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "IT-Sicherheit: 600 Millionen falsche Datensätze sollen Cyberkriminelle ausbremsen",
+          "link": "https://www.golem.de/news/it-sicherheit-600-millionen-falsche-datensaetze-sollen-cyberkriminelle-ausbremsen-2612-216043.html",
+          "summary": "Ein japanischer Aktivist will Datendiebe mit einer absichtlich schlecht geschützten Webseite anlocken. ( Datensicherheit , Wordpress )",
+          "published": "2026-12-05T11:57:04+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "225.000 Personen betroffen: Riesiger Patientendatenklau in Bayern",
+          "link": "https://www.golem.de/news/225-000-personen-betroffen-riesiger-patientendatenklau-in-bayern-2612-216023.html",
+          "summary": "Ein Cyberangriff auf das Münchener Sonnen-Gesundheitszentrum betrifft fast eine Viertelmillion Menschen. Medizinische Unterlagen sind abgeflossen. ( Datenleck , Cyberwar )",
+          "published": "2026-12-04T12:20:05+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(4 Beitraege zu IT-Sicherheit & Security by Design im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Zimbra: Kritische Lücke bleibt offen, Nginx-Lücken mit Update geschlossen",
+        "Fritz: KI liefert 5000 Funde in FritzOS",
+        "IT-Sicherheit: 600 Millionen falsche Datensätze sollen Cyberkriminelle ausbremsen"
+      ]
+    },
+    {
+      "id": "devops-test",
+      "name": "DevOps & Test-Automatisierung",
+      "items": [
+        {
+          "title": "CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development",
+          "link": "https://www.infoq.com/news/2026/12/circleci-ai-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "CircleCI is expanding its Smarter Testing capabilities to help engineering teams reduce CI/CD pipeline times and compute costs as AI coding agents increase the volume of code being produced. By Craig Risi",
+          "published": "Fri, 04 Dec 2026 12:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "\"Im Interesse der Wirtschaft\": Bundesregierung will Länder beim Datenschutz entmachten",
+          "link": "https://netzpolitik.org/2026/im-interesse-der-wirtschaft-bundesregierung-will-laender-beim-datenschutz-entmachten/",
+          "summary": "Die Pläne für die Datenschutzaufsicht stammen von Innenminister Alexander Dobrindt. – Alle Rechte vorbehalten: dts Nachrichtenagentur Wir veröffentlichen das Eckpunktepapier der Bundesregierung zur Reform der Datenschutzaufsicht. Während die Landesdatenschützer:innen die Aufsicht über die Wirtschaft verlieren sollen, wird der Bundesbeauftragte zur Mega-Behörde ausgebaut. Eine Zustimmung des Bundesrates, der längst andere Pläne beschlossen hat, will Schwarz-Rot offenbar nicht einholen.",
+          "published": "Thu, 03 Dec 2026 15:03:16 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent",
+          "link": "https://www.infoq.com/articles/scoring-ai-test-automation/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "PRISM scores AI test automation across three dimensions - reliability (timing), perception (engaging the right control) and intent (verdict matching outcome) - not a single pass rate. In Q4 2026, all six AI systems met or beat Playwright on reliability, but none achieved perfect perception, and intent was weakest for every tool. False Heals need separate reporting. By Amanul Chowdhury",
+          "published": "Thu, 03 Dec 2026 09:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "19.830 Euro Schaden: DSGVO-Urteil zu E-Mail-Verschlüsselung bei Rechnungen",
+          "link": "https://www.heise.de/news/19-830-Euro-Schadenersatz-wegen-reiner-TLS-Verschluesselung-bei-Rechnungs-E-Mail-11550243.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Das Landgericht Frankenthal hat entschieden, dass TLS-Verschlüsselung bei fünfstelligen Rechnungsbeträgen nicht ausreicht. Das Unternehmen haftet.",
+          "published": "2026-12-04T17:34:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Bundeswirtschaftsministerin: SPD greift Reiche wegen Energiereformen an",
+          "link": "https://www.golem.de/news/bundeswirtschaftsministerin-spd-greift-reiche-wegen-energiereformen-an-2612-216050.html",
+          "summary": "Geplante Energiereformen hätten eigentlich in der kommenden Woche auf der Tagesordnung des Bundestags stehen sollen. Der Zeitplan wackelt. ( Energiewende , Bundesregierung )",
+          "published": "2026-12-05T14:07:02+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "(g+) KI: Die \"Intelligenzexplosion\" muss eingedämmt werden",
+          "link": "https://www.golem.de/news/ki-die-intelligenzexplosion-muss-eingedaemmt-werden-2612-216026.html",
+          "summary": "KI könnte sich bald ohne menschliches Zutun weiterentwickeln. Die Meinungsredaktion der Financial Times erklärt, warum die Selbstregulierung der KI-Konzerne nicht ausreicht. Von The Editorial Board ( KI , Software )",
+          "published": "2026-12-04T18:00:08+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(6 Beitraege zu DevOps & Test-Automatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development",
+        "\"Im Interesse der Wirtschaft\": Bundesregierung will Länder beim Datenschutz entmachten",
+        "Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent"
+      ]
+    },
+    {
+      "id": "agile-ux",
+      "name": "Agile Methoden & UX/UI",
+      "items": [
+        {
+          "title": "111 Thesen: So könnte die digitale soziale Marktwirtschaft aussehen",
+          "link": "https://netzpolitik.org/2026/111-thesen-so-koennte-die-digitale-soziale-marktwirtschaft-aussehen/",
+          "summary": "SPD-Generalsekretär Tim Klüssendorf soll das neue Grundsatzprogramm der Sozialdemokraten verantworten – und muss dabei auf viele Stimmen hören. – Alle Rechte vorbehalten: Metodi Popow In mehr als einhundert Thesen versucht sich die SPD daran, der nach cyberlibertären Vorstellungen geordneten digitalen Welt einen sozialdemokratischen Ansatz entgegenzustellen. Münden soll der in einen ordnungspolitischen Neuanfang für das KI-Zeitalter.",
+          "published": "Fri, 04 Dec 2026 13:55:30 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Devframe: a Framework-Neutral Foundation for Pluggable DevTools",
+          "link": "https://www.infoq.com/news/2026/12/devframe-dev-tools/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Anthony Fu has introduced Devframe, a framework-neutral foundation for defining a devtool once and delivering it through adapters such as a CLI, Vite DevTools plugin, MCP server, or static report. Vite DevTools and Nuxt DevTools v4 build on it. RPC functions stay private to coding agents unless exposed. Devframe v1.0 is MIT-licensed. By Daniel Curtis",
+          "published": "Thu, 03 Dec 2026 18:44:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "unkernel: Linux-Kernel als WebAssembly bootet im Browser in unter einer Sekunde",
+          "link": "https://www.heise.de/news/unkernel-Linux-Kernel-als-WebAssembly-bootet-im-Browser-in-unter-einer-Sekunde-11548239.html",
+          "summary": "Ein Link genügt für ein komplettes Linux samt Paketmanager im Browser-Tab. In Chromium-Browsern darf es auch auf USB und Bluetooth zugreifen.",
+          "published": "2026-12-04T08:00:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Open Source in der Golem-Community: Ein Treffpunkt für Menschen, die freie Software voranbringen",
+          "link": "https://www.golem.de/news/open-source-in-der-golem-community-ein-treffpunkt-fuer-menschen-die-freie-software-voranbringen-2612-216012.html",
+          "summary": "Wie sieht die Zukunft freier Software aus? Diskutiere mit anderen Entwicklern, IT-Profis und Open-Source-Begeisterten in unserer Community. ( In eigener Sache , Linux )",
+          "published": "2026-12-04T15:00:03+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "(g+) Zentralisiertes Logging: Mit Loki und SeaweedFS Logs ressourcenschonend verwalten",
+          "link": "https://www.golem.de/news/zentralisiertes-logging-mit-loki-und-seaweedfs-logs-ressourcenschonend-verwalten-2612-216016.html",
+          "summary": "Mit Loki lassen sich Logs großer Plattformen zentral verwalten. Wir zeigen, wie der Aufbau mit SeaweedFS und Grafana gelingt. Eine Anleitung von Martin Loschwitz ( Linux , POSIX )",
+          "published": "2026-12-04T13:30:08+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(5 Beitraege zu Agile Methoden & UX/UI im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "111 Thesen: So könnte die digitale soziale Marktwirtschaft aussehen",
+        "Devframe: a Framework-Neutral Foundation for Pluggable DevTools",
+        "unkernel: Linux-Kernel als WebAssembly bootet im Browser in unter einer Sekunde"
+      ]
+    },
+    {
+      "id": "gen-ai",
+      "name": "Generative KI & LLMs",
+      "items": [
+        {
+          "title": "Anthropic packaged the software factory. Verification is the piece you need to build.",
+          "link": "https://thenewstack.io/claude-ship-verification-bottleneck/",
+          "summary": "Anthropic has introduced Claude Ship, a set of agents that take a pull request (PR) from opened to approved. Code The post Anthropic packaged the software factory. Verification is the piece you need to build. appeared first on The New Stack .",
+          "published": "Sat, 05 Dec 2026 15:30:00 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Dating mit Transkript: Hedgefonds-Manager lässt Claude seine Verabredungen sezieren",
+          "link": "https://t3n.de/news/dating-ki-transkript-hedgefonds-manager-1776025/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Im Leben eines Hedgefonds-Managers spielt KI eine wichtige Rolle – das gilt auch für seine romantischen Beziehungen. Chatbots nutzt er heimlich beim Dating. Nachahmen sollte man das nicht. weiterlesen auf t3n.de",
+          "published": "Sat, 5 Dec 2026 15:15:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "MIT-Experiment: KI-Agenten vertreiben sich auf einer Insel die Zeit mit selbst erfundenen Spielen",
+          "link": "https://t3n.de/news/mit-experiment-ki-agenten-insel-1769624/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Im Experiment wurden die KI-Agenten 30 Stunden sich selbst überlassen. Um sich die Zeit zu vertreiben, fingen sie an, sich Spiele auszudenken. Laut der Forschungsgruppe gibt das auch einen Einblick in ihr Lernverhalten. weiterlesen auf t3n.de",
+          "published": "Sat, 5 Dec 2026 13:45:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Sicherheitsprüfung bei OpenAI: Verwehrt das KI-Labor externen Gutachtern den Zugriff?",
+          "link": "https://t3n.de/news/sicherheitspruefung-bei-openai-verwehrt-das-ki-labor-externen-gutachtern-den-zugriff-1777120/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "OpenAI hat Apollo Research selbst engagiert, um die eigenen KI-Modelle durch Dritte überprüfen zu lassen. Der Forschungsleiter deutet allerdings an, dass der „mitarbeiterähnliche Zugang“ nicht gewährt wurde. weiterlesen auf t3n.de",
+          "published": "Sat, 5 Dec 2026 10:19:24 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "„Ich bin objektiv besser“: Klavier-Roboter mit 53 Fingern spricht dank Gemini-KI",
+          "link": "https://t3n.de/news/klavier-roboter-teotronico-gemini-ki-1775980/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Der Roboter Teotronico kann Klavier spielen und tritt zusammen mit dem Pianisten Roberto Prosseda auf der Bühne auf. Inzwischen kann er dank KI auch sprechen – und ist dabei ziemlich selbstsicher. weiterlesen auf t3n.de",
+          "published": "Sat, 5 Dec 2026 09:25:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "CrowdGPT: 17-Jähriger trainiert KI-Modell mit privaten GPUs",
+          "link": "https://t3n.de/news/crowdgpt-ki-training-private-gpus-1776439/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Ein 17-jähriger Franzose arbeitet an einem KI-Modell, das komplett ohne Rechenzentren auskommen soll. Stattdessen sollen Freiwillige für das Training von CrowdGPT freie GPU-Kapazitäten bereitstellen. Eine erste Version ist schon verfügbar. weiterlesen auf t3n.de",
+          "published": "Sat, 5 Dec 2026 08:30:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Vier DSPs, kein Überblick? So bündeln Agenturen ihr Media Buying",
+          "link": "https://t3n.de/news/dsp-agenturen-media-buying-buendeln-1763444/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Wer international skalieren will, kennt das Problem: zu viele DSPs, zu viele Partner, zu viele Berichte, die sich widersprechen. WP Ads, die europäische Growth-Marketing-Plattform aus Polen, bietet einen anderen Ansatz und expandiert mit einem ungewöhnlich transparenten Modell in den DACH-Markt. weiterlesen auf t3n.de",
+          "published": "Sat, 5 Dec 2026 07:00:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+          "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+          "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+          "published": "Fri, 04 Dec 2026 22:52:03 +0000",
+          "source": "Ars Technica"
+        }
+      ],
+      "summary": "(8 Beitraege zu Generative KI & LLMs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Anthropic packaged the software factory. Verification is the piece you need to build.",
+        "Dating mit Transkript: Hedgefonds-Manager lässt Claude seine Verabredungen sezieren",
+        "MIT-Experiment: KI-Agenten vertreiben sich auf einer Insel die Zeit mit selbst erfundenen Spielen"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "name": "Open Source & Software Supply Chain",
+      "items": [
+        {
+          "title": "Datenschutz statt Big Tech: 5 E-Mail-Anbieter aus Europa im Check",
+          "link": "https://t3n.de/news/5-mail-anbieter-eu-1738872/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Willst du möglichst privat mit anderen per Mail kommunizieren? Dann solltest du eher auf Provider wie Gmail und Outlook verzichten und stattdessen eine dieser e weiterlesen auf t3n.de",
+          "published": "Sat, 5 Dec 2026 14:30:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "&quot;Habit Hugging&quot;: Warum 42 Prozent der Beschäftigten heimlich bei alten Tools bleiben",
+          "link": "https://t3n.de/news/habit-hugging-ki-tools-1775867/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "KI soll die Produktivität massiv steigern. Aber die Einführung neuer Tools und Prozesse reicht allein nicht aus – denn oft halten Mitarbeiter:innen an ihren alten Gewohnheiten fest. Was steckt dahinter? weiterlesen auf t3n.de",
+          "published": "Sat, 5 Dec 2026 13:00:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "KW 49: Die Woche, in der Solidarität noch wichtiger wird",
+          "link": "https://netzpolitik.org/2026/kw-49-die-woche-in-der-solidaritaet-noch-wichtiger-wird/",
+          "summary": "– : Fraktal, generiert mit MandelBrowser von Tomasz Śmigielski Die 49. Kalenderwoche geht zu Ende. Wir haben 21 neue Texte mit insgesamt 188.002 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
+          "published": "Sat, 05 Dec 2026 08:09:32 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "#315 Off The Record: „Hey Leute, wie brauchen übrigens noch fast 500.000 Euro“",
+          "link": "https://netzpolitik.org/podcast/315-off-the-record-hey-leute-wie-brauchen-uebrigens-noch-fast-500-000-euro/",
+          "summary": "Das nächste Dreier-Selfie wieder ohne Portrait-Modus: Ole, Ingo und Daniel – CC-BY-NC-ND 4.0 : netzpolitik.org Woher kommt eigentlich unser Spendenziel? Wie wollen wir das erreichen? Und was passiert, wenn es nicht gelingt? Das bespricht Ingo in der neuen Folge unseres Hintergrund-Podcasts mit den Kampagnen-Profis Ole und Daniel.",
+          "published": "Sat, 05 Dec 2026 07:44:51 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Sparkasse bei Google Pay: So zahlst du jetzt mit Android",
+          "link": "https://t3n.de/news/sparkasse-google-pay-android-einrichten-1776470/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Für viele ist die kontaktlose Zahlung mit Google Pay längst Standard. Sparkassen-Kund:innen mussten bisher noch immer einen umständlichen Umweg gehen, um im Laden damit zu bezahlen. Das soll sich jetzt ändern. weiterlesen auf t3n.de",
+          "published": "Sat, 5 Dec 2026 07:40:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Mars-Nordpol: Warum das Eis dort viel reiner ist als gedacht",
+          "link": "https://t3n.de/news/mars-nordpol-eis-sauberkeit-studie-1775892/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Kameras im Orbit und Radarmessungen aus der Tiefe lieferten über die Eiskappe am Mars-Nordpol jahrelang gegensätzliche Werte. Ein Rechenverfahren aus der irdischen Polarforschung löst diesen Widerspruch mit archivierten Sondendaten auf. weiterlesen auf t3n.de",
+          "published": "Sat, 5 Dec 2026 07:15:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Melde-Mechanismen: Meta bessert oberflächlich nach",
+          "link": "https://netzpolitik.org/2026/melde-mechanismen-meta-bessert-oberflaechlich-nach/",
+          "summary": "Ein dünner Anstrich reicht nicht aus. – Gemeinfrei-ähnlich freigegeben durch unsplash.com: Beca Pérez Mit ihrem Gesetz über digitale Dienste hat die EU-Kommission bewirkt, dass sich Inhalte auf Facebook und Instagram bald besser melden lassen. Es bleiben jedoch ungelöste Probleme wie etwa unberechtigte Account-Sperren.",
+          "published": "Fri, 04 Dec 2026 15:54:24 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Pegasus-Skandal in Polen: Ehemalige Minister für Überwachung verantwortlich",
+          "link": "https://netzpolitik.org/2026/pegasus-skandal-in-polen-ehemalige-minister-fuer-ueberwachung-verantwortlich/",
+          "summary": "Hat sich in die USA abgesetzt: Der ehemalige polnische Justizminister Zbigniew Ziobro. – Alle Rechte vorbehalten: newspix Der polnische Premierminister Donald Tusk beschuldigt die rechte Vorgänger-Regierung, ihn mit dem Spionagetool Pegasus überwacht zu haben. Laut der parlamentarischen Untersuchungskommission stecken ehemalige Regierungsmitglieder der PiS-Partei hinter der breitangelegten Überwachung ihrer Opposition.",
+          "published": "Fri, 04 Dec 2026 09:56:27 +0000",
+          "source": "netzpolitik.org"
+        }
+      ],
+      "summary": "(8 Beitraege zu Open Source & Software Supply Chain im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Datenschutz statt Big Tech: 5 E-Mail-Anbieter aus Europa im Check",
+        "&quot;Habit Hugging&quot;: Warum 42 Prozent der Beschäftigten heimlich bei alten Tools bleiben",
+        "KW 49: Die Woche, in der Solidarität noch wichtiger wird"
+      ]
+    },
+    {
+      "id": "green-it",
+      "name": "Green IT / Nachhaltigkeit",
+      "items": [
+        {
+          "title": "Aufschub beim CO2-Faktor für PHEV könnte Marken aus Deutschland und China nützen",
+          "link": "https://www.heise.de/news/Aufschub-beim-CO2-Faktor-fuer-PHEV-koennte-Marken-aus-Deutschland-und-China-nuetzen-11549928.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Dass für PHEV ab 80 km E-Reichweite der Utility-Factor bis 2030 gelten soll, könnte vor allem deutschen Premiummarken und chinesischen Autoherstellern nützen.",
+          "published": "2026-12-04T16:00:00+01:00",
+          "source": "heise online News"
+        }
+      ],
+      "summary": "(1 Beitraege zu Green IT / Nachhaltigkeit im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Aufschub beim CO2-Faktor für PHEV könnte Marken aus Deutschland und China nützen"
+      ]
+    }
+  ]
+}
