@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-07",
+  "mode": "taeglich",
+  "topics": [
+    {
+      "id": "cloud",
+      "name": "Cloud-Architektur & Plattformen",
+      "items": [
+        {
+          "title": "ISS: Nasa-Astronaut will Marathon im Weltall laufen – so funktioniert das",
+          "link": "https://t3n.de/news/iss-nasa-astronaut-will-marathon-im-weltall-laufen-so-funktioniert-das-1777218/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Anil Menon will an Bord der Internationalen Raumstation einen Marathon laufen. Doch wie genau soll das in der Schwerelosigkeit des Alls funktionieren? weiterlesen auf t3n.de",
+          "published": "Mon, 7 Dec 2026 14:30:53 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Die nächste Stufe der digitalen Transformation: Energie- und Industrieintelligenz",
+          "link": "https://t3n.de/news/daten-kontext-ki-energie-industrie-1776669/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Den wachsenden Erwartungen an Leistung, Geschwindigkeit, Ausfallsicherheit und Nachhaltigkeit können Unternehmen aller Branchen durch leistungsstarke, digitale Systeme begegnen. weiterlesen auf t3n.de",
+          "published": "Mon, 7 Dec 2026 13:30:22 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes",
+          "link": "https://www.infoq.com/podcasts/preventing-credential-leaks-agentic-runtimes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "In this podcast episode, Ariadne Conill and Kavitha Daula from Edera detail how object capability-based bounded authority (OCAP) simplifies isolation by attaching authority directly to transferable capability objects rather than granting broad ambient permissions. For AI agentic workloads, this mechanism prevents credential leaking (such as OAuth 2 tokens) caused by prompt injection. By Ariadne Conill, Kavitha Daula",
+          "published": "Mon, 07 Dec 2026 11:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys",
+          "link": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "AWS has relaunched Amplify as one service bundling web hosting, managed PostgreSQL, authentication, and a PostgREST-compatible Data API on flat monthly plans. Built for developers and coding agents, it adds per-branch databases, local backends, and rollback to any of the last 50 deployments, while practitioners question its pause-at-limit model and lock-in. By Steef-Jan Wiggers",
+          "published": "Mon, 07 Dec 2026 07:51:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
+          "link": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models, previewing services to build and manage AI agents, and launching new infrastructure for AI workloads. By Renato Losio",
+          "published": "Sun, 06 Dec 2026 20:07:00 GMT",
+          "source": "InfoQ"
+        }
+      ],
+      "summary": "(5 Beitraege zu Cloud-Architektur & Plattformen im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "ISS: Nasa-Astronaut will Marathon im Weltall laufen – so funktioniert das",
+        "Die nächste Stufe der digitalen Transformation: Energie- und Industrieintelligenz",
+        "Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes"
+      ]
+    },
+    {
+      "id": "software-architektur",
+      "name": "Software-Architektur & Java",
+      "items": [
+        {
+          "title": "Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster",
+          "link": "https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "This week's Java roundup for November 30th, 2026, features news highlighting: JDK 28 in Rampdown Phase One; the formation of the JDK 29 Expert Group; point releases of MicroProfile, JobRunr, JHipster, JBang and Apache Camel; and the beta release of Open Liberty 26.0.0.12. By Michael Redlich",
+          "published": "Mon, 07 Dec 2026 15:30:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Developer-Häppchen: Laravel wagt Rust, Next.js legt beim Build-Tempo zu",
+          "link": "https://www.heise.de/news/Developer-Haeppchen-Laravel-wagt-Rust-Next-js-legt-beim-Build-Tempo-zu-11548021.html",
+          "summary": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Quarkus, Bio7, Next.js, Python Software Foundation, Rancher, Laravel, CMake, PyPy und Routebase.",
+          "published": "2026-12-05T07:17:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "DDD an seinen eigenen Ansprüchen gemessen: Warum die Kernbegriffe durchfallen",
+          "link": "https://www.heise.de/blog/DDD-an-seinen-eigenen-Anspruechen-gemessen-Warum-die-Kernbegriffe-durchfallen-11541960.html",
+          "summary": "Domain-driven Design verlangt, die Sprache der Menschen zu sprechen, die eine Software nutzen. Ausgerechnet seine bekanntesten Begriffe halten dem nicht stand.",
+          "published": "2026-12-02T07:03:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(3 Beitraege zu Software-Architektur & Java im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster",
+        "Developer-Häppchen: Laravel wagt Rust, Next.js legt beim Build-Tempo zu",
+        "DDD an seinen eigenen Ansprüchen gemessen: Warum die Kernbegriffe durchfallen"
+      ]
+    },
+    {
+      "id": "it-security",
+      "name": "IT-Sicherheit & Security by Design",
+      "items": [
+        {
+          "title": "KI-Angriffstool: So brachten Forscher Artex dazu, sich selbst zu hacken",
+          "link": "https://t3n.de/news/ki-angriffstool-artex-selbst-hacken-1777226/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Behörden und IT-Konzerne machen das KI-Tool Artex für eine Welle von Angriffen auf Institutionen in den USA und Westeuropa verantwortlich. Doch das Pentesting-Tool ist vor Angriffen auf sich selbst nicht gefeit, wie dänische Forscher:innen zeigen. weiterlesen auf t3n.de",
+          "published": "Mon, 7 Dec 2026 10:20:02 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "TeamViewer: Kritische Schwachstellenkette erlaubt Codeausführung ohne Anmeldung",
+          "link": "https://www.heise.de/news/TeamViewer-Kritische-Schwachstellenkette-erlaubt-Codeausfuehrung-ohne-Anmeldung-11551723.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Aufgrund einer kritischen Schwachstellenkette mit Höchstwertung raten die TeamViewer-Entwickler zu einem zügigen Update.",
+          "published": "2026-12-07T12:43:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "heise-Angebot: secIT 2027: „Pay or Pray – Live-Verhandlung mit einer Ransomware-Gang“",
+          "link": "https://www.heise.de/news/secIT-2027-Pay-or-Pray-Live-Verhandlung-mit-einer-Ransomware-Gang-11549174.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Das Programm der IT-Security-Konferenzmesse secIT 2027 ist größtenteils online. Redaktionell ausgewählte Inhalte helfen etwa gegen Attacken von KI-Agenten.",
+          "published": "2026-12-07T10:00:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Fritz: KI liefert 5000 Funde in FritzOS",
+          "link": "https://www.heise.de/news/Fritz-KI-liefert-5000-Funde-in-FritzOS-11547647.html",
+          "summary": "Fritz setzt in der Entwicklung KI zur Schwachstellensuche ein. 5000 Funde gab es schon, nicht alle sind Sicherheitslücken.",
+          "published": "2026-12-03T11:36:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China",
+          "link": "https://www.golem.de/news/cyberangriffe-auf-us-behoerden-verwendetes-ki-tool-fuehrt-nach-china-2612-216070.html",
+          "summary": "Der Einsatz eines agentischen Pentesting-Werkzeugs bei den Cyberangriffen auf US&#8209;Behörden deutet eine Verbindung der Hacker nach China an. ( KI , Sicherheitslücke )",
+          "published": "2026-12-07T10:22:02+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(5 Beitraege zu IT-Sicherheit & Security by Design im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "KI-Angriffstool: So brachten Forscher Artex dazu, sich selbst zu hacken",
+        "TeamViewer: Kritische Schwachstellenkette erlaubt Codeausführung ohne Anmeldung",
+        "heise-Angebot: secIT 2027: „Pay or Pray – Live-Verhandlung mit einer Ransomware-Gang“"
+      ]
+    },
+    {
+      "id": "devops-test",
+      "name": "DevOps & Test-Automatisierung",
+      "items": [
+        {
+          "title": "Anzeige: Geschäftsreise planen: Praktische Tipps für mehr Effizienz",
+          "link": "https://www.golem.de/news/anzeige-geschaeftsreise-planen-praktische-tipps-fuer-mehr-effizienz-2612-215968.html",
+          "summary": "Von der Buchung über Versicherung und Lounge bis zu Mobilität und Reisekosten: So holst du aus einer Geschäftsreise das Beste für dein Business raus. ( Reisen , Wirtschaft )",
+          "published": "2026-12-07T09:00:10+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(1 Beitraege zu DevOps & Test-Automatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Anzeige: Geschäftsreise planen: Praktische Tipps für mehr Effizienz"
+      ]
+    },
+    {
+      "id": "agile-ux",
+      "name": "Agile Methoden & UX/UI",
+      "items": [
+        {
+          "title": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
+          "link": "https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Google released version 1.0 of A2UI, an open protocol that lets AI agents return interactive interfaces instead of text. It adds bidirectional function calls, mixed component catalogs, and built-in accessibility. Renderers exist for React, Angular, Lit, Flutter and SwiftUI. Critics raise security concerns, and the Python SDK lacks helpers for the new calls. By Daniel Curtis",
+          "published": "Mon, 07 Dec 2026 06:39:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "heise+ | Interview: Ubuntu-Chef erklärt das Comeback von Ubuntu Core Desktop",
+          "link": "https://www.heise.de/hintergrund/Interview-Ubuntu-Chef-erklaert-das-Comeback-von-Ubuntu-Core-Desktop-11538295.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+          "summary": "Die Achterbahnfahrt um Ubuntu Core Desktop, Canonicals robustes Linux, und was sich damit für die Nutzer ändert, erklärt Ubuntu-Chef Jon Seager im Interview.",
+          "published": "2026-12-07T17:30:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "unkernel: Linux-Kernel als WebAssembly bootet im Browser in unter einer Sekunde",
+          "link": "https://www.heise.de/news/unkernel-Linux-Kernel-als-WebAssembly-bootet-im-Browser-in-unter-einer-Sekunde-11548239.html",
+          "summary": "Ein Link genügt für ein komplettes Linux samt Paketmanager im Browser-Tab. In Chromium-Browsern darf es auch auf USB und Bluetooth zugreifen.",
+          "published": "2026-12-04T08:00:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Anzeige: 4K-Webcam für Windows, Mac und Linux zum Sparpreis bei Amazon",
+          "link": "https://www.golem.de/news/anzeige-4k-webcam-fuer-windows-mac-und-linux-zum-sparpreis-bei-amazon-2612-216101.html",
+          "summary": "Die Webcam Ugreen Fine Cam Lite 4K mit automatischer Lichtkorrektur, Autofokus und Dual-Mikrofon gibt es zum Sparpreis bei Amazon. ( Webcam , Technik/Hardware )",
+          "published": "2026-12-07T16:58:02+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "Patentstreit um Displaylink: Vino-Entwickler droht Synaptics-Patente anzufechten",
+          "link": "https://www.golem.de/news/patentstreit-um-displaylink-vino-entwickler-droht-synaptics-patente-anzufechten-2612-216098.html",
+          "summary": "Nach rechtlichen Drohungen gegen seinen quelloffenen Linux-Treiber fordert der Entwickler Mike Lothian Synaptics zu einer Verzichtserklärung auf. ( Open Source , Treiber )",
+          "published": "2026-12-07T16:36:09+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(5 Beitraege zu Agile Methoden & UX/UI im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
+        "heise+ | Interview: Ubuntu-Chef erklärt das Comeback von Ubuntu Core Desktop",
+        "unkernel: Linux-Kernel als WebAssembly bootet im Browser in unter einer Sekunde"
+      ]
+    },
+    {
+      "id": "gen-ai",
+      "name": "Generative KI & LLMs",
+      "items": [
+        {
+          "title": "Freelancer-Kompass 2027: Warum Selbstständige jetzt auch KI-Agenten als Zielgruppe mitbedenken müssen",
+          "link": "https://t3n.de/news/freelancer-kompass-2027-warum-selbststaendige-jetzt-auch-ki-agenten-als-zielgruppe-mitbedenken-muessen-1777292/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "KI verändert nicht nur die Art und Weise, wie Freelancer:innen arbeiten – sondern auch, wie sie neue Aufträge gewinnen. Das geht aus dem Freelancer-Kompass 2027 hervor. weiterlesen auf t3n.de",
+          "published": "Mon, 7 Dec 2026 16:30:57 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate",
+          "link": "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "OpenAI details ChatGPT Ads, combining a custom LLM orchestrator, semantic retrieval, and a separate auction service to select ads based on conversational context. The architecture separates advertising from response generation, letting ChatGPT deliver answers independently when ad serving is unavailable or slow. The platform reached a $1 billion annualized revenue run rate in under 200 days. By Leela Kumili",
+          "published": "Mon, 07 Dec 2026 14:31:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "KI & Kryptografie: Mögliche Verschlüsselungskrise – was Nutzer jetzt tun sollten",
+          "link": "https://netzpolitik.org/2026/ki-kryptografie-moegliche-verschluesselungskrise-was-nutzer-jetzt-tun-sollten/",
+          "summary": "Die Gefahr für Verschlüsselung ist derzeit groß, aber es gibt Werkzeuge. (Symbolbild) – Gemeinfrei-ähnlich freigegeben durch unsplash.com: Anton Savinov Seit Tagen ist davon die Rede, dass Verschlüsselung bald unsicher wird. Zwei Kryptografie-Expert:innen von der US-Bürgerrechtsorganisation EFF haben aufgeschrieben, was das für Nutzer:innen bedeutet und was die jetzt tun können. Wir haben den Beitrag für Euch übersetzt.",
+          "published": "Mon, 07 Dec 2026 12:09:19 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "„Kontext ist King”: Wie eine COO mit Claude ihren Arbeitsalltag automatisiert",
+          "link": "https://t3n.de/news/kontext-ist-king-wie-eine-coo-mit-claude-ihren-arbeitsalltag-automatisiert-1776953/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Dorothea Gotthardt arbeitet als COO bei Quantpi. Das Startup testet KI-Systeme für Unternehmen. Im Interview erklärt sie, wie sie mit Claude ihre Wettbewerbsanalyse automatisiert und wie sie in die Tech-Zukunft blickt. weiterlesen auf t3n.de",
+          "published": "Mon, 7 Dec 2026 11:00:26 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Try again, please: Why coding agents should go back and check their work.",
+          "link": "https://thenewstack.io/coding-agents-try-again/",
+          "summary": "If at first you don&#8217;t succeed, try, try again. It&#8217;s a saying so old that nobody is quite sure who The post Try again, please: Why coding agents should go back and check their work. appeared first on The New Stack .",
+          "published": "Sun, 06 Dec 2026 16:00:00 +0000",
+          "source": "The New Stack"
+        }
+      ],
+      "summary": "(5 Beitraege zu Generative KI & LLMs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Freelancer-Kompass 2027: Warum Selbstständige jetzt auch KI-Agenten als Zielgruppe mitbedenken müssen",
+        "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate",
+        "KI & Kryptografie: Mögliche Verschlüsselungskrise – was Nutzer jetzt tun sollten"
+      ]
+    },
+    {
+      "id": "regulierung",
+      "name": "EU-Tech-Regulierung",
+      "items": [
+        {
+          "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+          "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+          "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+          "published": "Sun, 06 Dec 2026 12:15:42 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "heise+ | Datenprodukte als Fundament der Data Democracy",
+          "link": "https://www.heise.de/hintergrund/Datenprodukte-als-Fundament-der-Data-Democracy-11546021.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+          "summary": "Datenprodukte schaffen Vertrauen, Zugriff und Wert und sind damit ein zentraler Baustein auf dem Weg zur Data Democracy im Unternehmen.",
+          "published": "2026-12-07T13:30:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "iPhone Duo: Reparatur bei „Crackgate“ kann dauern",
+          "link": "https://www.heise.de/news/iPhone-Duo-Reparatur-bei-Crackgate-kann-dauern-11549539.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Das iPhone Duo ist über einen Monat auf dem Markt. Die meisten Kunden sind zufrieden, doch bei Displayproblemen heißt es: Warten. Apple repariert oft selbst.",
+          "published": "2026-12-07T11:39:00+01:00",
+          "source": "heise online News"
+        }
+      ],
+      "summary": "(3 Beitraege zu EU-Tech-Regulierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+        "heise+ | Datenprodukte als Fundament der Data Democracy",
+        "iPhone Duo: Reparatur bei „Crackgate“ kann dauern"
+      ]
+    },
+    {
+      "id": "platform-eng",
+      "name": "Platform Engineering / IDPs",
+      "items": [
+        {
+          "title": "Camille Fournier on the context that engineers overlook",
+          "link": "https://thenewstack.io/camille-fournier-system-context/",
+          "summary": "Camille Fournier, author of The Manager&#8217;s Path and Platform Engineering, opened her Monster Scale Summit keynote earlier this year with The post Camille Fournier on the context that engineers overlook appeared first on The New Stack .",
+          "published": "Sun, 06 Dec 2026 15:30:00 +0000",
+          "source": "The New Stack"
+        }
+      ],
+      "summary": "(1 Beitraege zu Platform Engineering / IDPs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Camille Fournier on the context that engineers overlook"
+      ]
+    },
+    {
+      "id": "observability",
+      "name": "Observability",
+      "items": [
+        {
+          "title": "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing",
+          "link": "https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Datadog has open-sourced PG Proxy, a PostgreSQL proxy and transaction-level connection pooler in Go. This tool enables platform teams to manage connection pooling, routing, and destinations in one unified solution, rather than relying on separate tools. PG Proxy operates in front of thousands of PostgreSQL hosts and hundreds of logical clusters. By Robert Krzaczyński",
+          "published": "Sun, 06 Dec 2026 18:10:00 GMT",
+          "source": "InfoQ"
+        }
+      ],
+      "summary": "(1 Beitraege zu Observability im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "name": "Open Source & Software Supply Chain",
+      "items": [
+        {
+          "title": "Mac Mini mit M6 weiter unter 1.000 Euro: Wo der Black-Friday-Deal noch gilt",
+          "link": "https://t3n.de/news/mac-mini-m6-black-friday-deal-apple-1774760/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Mit der Vorstellung des neuen Mac Mini M6 hat Apple den Preis seines kleinsten Computers auf über 1.000 Euro angehoben. Zwei Händler bieten den Desktop-Rechner auch nach dem Black Friday noch mehr als 200 Euro günstiger an. Sollte man zugreifen? weiterlesen auf t3n.de",
+          "published": "Mon, 7 Dec 2026 15:30:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Erste Beta zu Android 18: Was sie bringt und warum du sie nicht installieren solltest",
+          "link": "https://t3n.de/news/erste-beta-zu-android-18-was-sie-bringt-und-warum-du-sie-nicht-installieren-solltest-1777302/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Google überrascht mit der ersten Beta-Version von Android 18. Was die interessantesten Neuerungen sind, wer sie installieren kann – und wer es lassen sollte. weiterlesen auf t3n.de",
+          "published": "Mon, 7 Dec 2026 14:10:53 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Windows 11: Dieses Update löst ein Problem, das Nutzer schon seit Jahrzehnten nervt",
+          "link": "https://t3n.de/news/windows-11-dieses-update-loest-ein-problem-das-nutzer-schon-seit-jahrzehnten-nervt-1777241/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Wer in Windows 11 einen Ordner bearbeiten wollte, scheiterte oft an der Fehlermeldung, dass dieser aktuell von einer App verwendet wird. Welche das war, blieb offen. Das soll sich mit einem Update endlich ändern. weiterlesen auf t3n.de",
+          "published": "Mon, 7 Dec 2026 11:30:21 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Fast Tech: Warum elektrische Handwärmer wenig kosten und trotzdem einen hohen Preis haben",
+          "link": "https://t3n.de/news/fast-tech-gadgets-preis-lebensdauer-ressourcen-1777213/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Kleine LED-Leselampen, elektrische Handwärmer oder blinkende Leuchtdeko: Auch in diesem Jahr dürften sich viele solcher Gadgets unter dem Baum finden – mit einem unsichtbaren Preis. weiterlesen auf t3n.de",
+          "published": "Mon, 7 Dec 2026 08:45:22 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "5 Dinge, die du diese Woche wissen musst: Ein CEO mit Second Brain",
+          "link": "https://t3n.de/news/5-dinge-die-du-diese-woche-wissen-musst-ein-ceo-mit-second-brain-1776911/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Jeden Montagmorgen berichten wir über fünf Dinge, die zum Wochenstart wichtig sind. Diesmal geht es um das Second Brain eines CEO, Fritzbox mit Sicherheitslücken, Ladegeräte von Anker, Seevögel mit GPS-Empfängern und einfache Dokumentenverwaltung für Freelancer und Privatpersonen. weiterlesen auf t3n.de",
+          "published": "Mon, 7 Dec 2026 08:00:03 +0100",
+          "source": "t3n.de - News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Open Source & Software Supply Chain im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Mac Mini mit M6 weiter unter 1.000 Euro: Wo der Black-Friday-Deal noch gilt",
+        "Erste Beta zu Android 18: Was sie bringt und warum du sie nicht installieren solltest",
+        "Windows 11: Dieses Update löst ein Problem, das Nutzer schon seit Jahrzehnten nervt"
+      ]
+    },
+    {
+      "id": "green-it",
+      "name": "Green IT / Nachhaltigkeit",
+      "items": [
+        {
+          "title": "Die Hupe: Renaissance der Supersportwagen",
+          "link": "https://www.heise.de/meinung/Die-Hupe-Renaissance-der-Supersportwagen-11547824.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Bei Sport- und Supersportwagen geht es nicht um Energie- oder Kosteneffizienz, sondern um Erlebnisintensität. Es lebe der Supersport!",
+          "published": "2026-12-07T06:30:00+01:00",
+          "source": "heise online News"
+        }
+      ],
+      "summary": "(1 Beitraege zu Green IT / Nachhaltigkeit im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Die Hupe: Renaissance der Supersportwagen"
+      ]
+    }
+  ]
+}
