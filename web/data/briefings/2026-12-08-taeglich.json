@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-08",
+  "mode": "taeglich",
+  "topics": [
+    {
+      "id": "cloud",
+      "name": "Cloud-Architektur & Plattformen",
+      "items": [
+        {
+          "title": "Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints",
+          "link": "https://www.infoq.com/news/2026/12/aws-api-gateway-api-portal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "AWS has launched the API Portal in Amazon API Gateway, which builds an organization-wide inventory of APIs behind API Gateway, Application Load Balancer, and CloudFront and flags MCP, A2A, and LLM endpoints among them. New AWS WAF API Security and AI Security rule groups add protection for the endpoints it finds. By Steef-Jan Wiggers",
+          "published": "Tue, 08 Dec 2026 09:14:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes",
+          "link": "https://www.infoq.com/podcasts/preventing-credential-leaks-agentic-runtimes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "In this podcast episode, Ariadne Conill and Kavitha Daula from Edera detail how object capability-based bounded authority (OCAP) simplifies isolation by attaching authority directly to transferable capability objects rather than granting broad ambient permissions. For AI agentic workloads, this mechanism prevents credential leaking (such as OAuth 2 tokens) caused by prompt injection. By Ariadne Conill, Kavitha Daula",
+          "published": "Mon, 07 Dec 2026 11:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "AWS erweitert Tools für agentische Entwicklung: Kiro Crew, Project C2, Amplify",
+          "link": "https://www.heise.de/news/AWS-erweitert-Tools-fuer-agentische-Entwicklung-Kiro-Crew-Project-C2-Amplify-11547276.html",
+          "summary": "Geteilte Agenten-Crews, Fehlersuche per Beweisverfahren und ein neues Amplify: Mit drei Werkzeugen zielt AWS auf Entwickler, die mit KI-Agenten arbeiten.",
+          "published": "2026-12-03T11:04:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Amazon Ergo: MoE-Modell mit 1 Million Tokens Kontext und offenen Gewichten",
+          "link": "https://www.heise.de/news/Amazon-Ergo-Open-Weights-Modell-mit-1-1-Billionen-Parametern-11536078.html",
+          "summary": "Amazons Ergo ist ein Open-Weights-Modell für Software und Agenten. Beim Betrieb über Amazons Cloud-Infrastrucktur Bedrock bietet AWS Zero Data Retention an.",
+          "published": "2026-12-02T17:57:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Amazon Ergo: AWS veröffentlicht KI-Modell mit offenen Gewichten für Agenten",
+          "link": "https://www.heise.de/news/Amazon-Ergo-AWS-veroeffentlicht-KI-Modell-mit-offenen-Gewichten-fuer-Agenten-11546849.html",
+          "summary": "Mit Ergo stellt Amazon ein Sprachmodell mit offenen Gewichten für Softwareentwicklung und mehrstufige Agentenaufgaben vor.",
+          "published": "2026-12-02T17:44:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Cloud-Architektur & Plattformen im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints",
+        "Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes",
+        "AWS erweitert Tools für agentische Entwicklung: Kiro Crew, Project C2, Amplify"
+      ]
+    },
+    {
+      "id": "software-architektur",
+      "name": "Software-Architektur & Java",
+      "items": [
+        {
+          "title": "Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster",
+          "link": "https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "This week's Java roundup for November 30th, 2026, features news highlighting: JDK 28 in Rampdown Phase One; the formation of the JDK 29 Expert Group; point releases of MicroProfile, JobRunr, JHipster, JBang and Apache Camel; and the beta release of Open Liberty 26.0.0.12. By Michael Redlich",
+          "published": "Mon, 07 Dec 2026 15:30:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Developer-Häppchen: Laravel wagt Rust, Next.js legt beim Build-Tempo zu",
+          "link": "https://www.heise.de/news/Developer-Haeppchen-Laravel-wagt-Rust-Next-js-legt-beim-Build-Tempo-zu-11548021.html",
+          "summary": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Quarkus, Bio7, Next.js, Python Software Foundation, Rancher, Laravel, CMake, PyPy und Routebase.",
+          "published": "2026-12-05T07:17:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "DDD an seinen eigenen Ansprüchen gemessen: Warum die Kernbegriffe durchfallen",
+          "link": "https://www.heise.de/blog/DDD-an-seinen-eigenen-Anspruechen-gemessen-Warum-die-Kernbegriffe-durchfallen-11541960.html",
+          "summary": "Domain-driven Design verlangt, die Sprache der Menschen zu sprechen, die eine Software nutzen. Ausgerechnet seine bekanntesten Begriffe halten dem nicht stand.",
+          "published": "2026-12-02T07:03:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(3 Beitraege zu Software-Architektur & Java im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster",
+        "Developer-Häppchen: Laravel wagt Rust, Next.js legt beim Build-Tempo zu",
+        "DDD an seinen eigenen Ansprüchen gemessen: Warum die Kernbegriffe durchfallen"
+      ]
+    },
+    {
+      "id": "it-security",
+      "name": "IT-Sicherheit & Security by Design",
+      "items": [
+        {
+          "title": "heise-Angebot: c’t-Workshop: Cybersicherheit für KMU",
+          "link": "https://www.heise.de/news/c-t-Workshop-Cybersicherheit-fuer-KMU-11551310.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "KMU stehen vor wachsenden IT-Sicherheitsanforderungen. Der Workshop hilft, Risiken einzuschätzen und die richtigen Schritte zu planen.",
+          "published": "2026-12-08T10:00:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Fritz: KI liefert 5000 Funde in FritzOS",
+          "link": "https://www.heise.de/news/Fritz-KI-liefert-5000-Funde-in-FritzOS-11547647.html",
+          "summary": "Fritz setzt in der Entwicklung KI zur Schwachstellensuche ein. 5000 Funde gab es schon, nicht alle sind Sicherheitslücken.",
+          "published": "2026-12-03T11:36:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(2 Beitraege zu IT-Sicherheit & Security by Design im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "heise-Angebot: c’t-Workshop: Cybersicherheit für KMU",
+        "Fritz: KI liefert 5000 Funde in FritzOS"
+      ]
+    },
+    {
+      "id": "agile-ux",
+      "name": "Agile Methoden & UX/UI",
+      "items": [
+        {
+          "title": "From spacecraft to factory floors: InfluxDB 3 Cloud handles the hardest time series workloads",
+          "link": "https://thenewstack.io/influxdb-3-cloud-azure/",
+          "summary": "A spacecraft might deliver an entire flight&#8217;s worth of sensor data the moment it lands. A factory generates new readings The post From spacecraft to factory floors: InfluxDB 3 Cloud handles the hardest time series workloads appeared first on The New Stack .",
+          "published": "Tue, 08 Dec 2026 15:25:41 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Google, Microsoft, and Nvidia already use Velox to speed up data processing. Now, Meta’s handing it to the Linux Foundation.",
+          "link": "https://thenewstack.io/meta-velox-linux-foundation/",
+          "summary": "A slew of technology companies are throwing their weight behind a new foundation that aims to create a vendor-neutral home The post Google, Microsoft, and Nvidia already use Velox to speed up data processing. Now, Meta&#8217;s handing it to the Linux Foundation. appeared first on The New Stack .",
+          "published": "Tue, 08 Dec 2026 12:27:27 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Linux-Kernel 5.10 und 5.15: RIP",
+          "link": "https://www.heise.de/news/Linux-Kernel-5-10-und-5-15-RIP-11552971.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Die Linux-Kernel 5.10 und 5.15 haben ihr Support-Ende erreicht. Die Updates vom vergangenen Dienstag sind die letzten dafür.",
+          "published": "2026-12-08T13:05:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "unkernel: Linux-Kernel als WebAssembly bootet im Browser in unter einer Sekunde",
+          "link": "https://www.heise.de/news/unkernel-Linux-Kernel-als-WebAssembly-bootet-im-Browser-in-unter-einer-Sekunde-11548239.html",
+          "summary": "Ein Link genügt für ein komplettes Linux samt Paketmanager im Browser-Tab. In Chromium-Browsern darf es auch auf USB und Bluetooth zugreifen.",
+          "published": "2026-12-04T08:00:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Über TCP-Ports: Neun Jahre alte Linux-Lücke ermöglicht Lauschangriff",
+          "link": "https://www.golem.de/news/ueber-tcp-ports-neun-jahre-alte-linux-luecke-ermoeglicht-lauschangriff-2612-216127.html",
+          "summary": "Im Linux-Kernel klafft seit 2017 eine Sicherheitslücke, mit der sich unter bestimmten Bedingungen unbemerkt TCP-Traffic mitschneiden lässt. ( Sicherheitslücke , Linux-Kernel )",
+          "published": "2026-12-08T12:33:08+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(5 Beitraege zu Agile Methoden & UX/UI im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "From spacecraft to factory floors: InfluxDB 3 Cloud handles the hardest time series workloads",
+        "Google, Microsoft, and Nvidia already use Velox to speed up data processing. Now, Meta’s handing it to the Linux Foundation.",
+        "Linux-Kernel 5.10 und 5.15: RIP"
+      ]
+    },
+    {
+      "id": "gen-ai",
+      "name": "Generative KI & LLMs",
+      "items": [
+        {
+          "title": "Anthropic cut over 80% of Claude Code’s system prompt without a measurable drop on coding tests",
+          "link": "https://thenewstack.io/anthropic-claude-harness-audit/",
+          "summary": "Anthropic wants developers to take a fresh look at the code they&#8217;ve wrapped around Claude and test which workarounds still The post Anthropic cut over 80% of Claude Code’s system prompt without a measurable drop on coding tests appeared first on The New Stack .",
+          "published": "Tue, 08 Dec 2026 15:49:43 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Google triples Gemini Decisions API rate limits",
+          "link": "https://thenewstack.io/gemini-decisions-limit-triples/",
+          "summary": "A developer complained on X about Tier 1 throttling in AI Studio. Google tripled paid-tier limits for Gemini Decision 1 the very next day. The post Google triples Gemini Decisions API rate limits appeared first on The New Stack .",
+          "published": "Tue, 08 Dec 2026 15:38:52 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model",
+          "link": "https://www.infoq.com/news/2026/12/amazon-ergo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Amazon recently unveiled their open-weight agentic reasoning model Ergo. Ergo is a 1.1T parameter mixture-of-experts (MoE) model that outperforms other U.S. open-weight models on seven coding benchmarks and beats all open-weight models on four. By Anthony Alford",
+          "published": "Tue, 08 Dec 2026 15:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "AI coding agents are forcing us to automate verification",
+          "link": "https://thenewstack.io/automate-ai-agent-verification/",
+          "summary": "An AI coding agent can write a feature and push it to a branch before you’ve finished your coffee. That The post AI coding agents are forcing us to automate verification appeared first on The New Stack .",
+          "published": "Tue, 08 Dec 2026 14:00:00 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "OpenAI Builds AI-Powered Performance Factory to Keep ChatGPT Running Fast",
+          "link": "https://www.infoq.com/news/2026/12/openai-performance-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "OpenAI has developed an autonomous performance engineering system that uses Codex agents to investigate and help resolve performance regressions across ChatGPT. By Craig Risi",
+          "published": "Tue, 08 Dec 2026 12:00:00 GMT",
+          "source": "InfoQ"
+        }
+      ],
+      "summary": "(5 Beitraege zu Generative KI & LLMs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Anthropic cut over 80% of Claude Code’s system prompt without a measurable drop on coding tests",
+        "Google triples Gemini Decisions API rate limits",
+        "Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model"
+      ]
+    },
+    {
+      "id": "regulierung",
+      "name": "EU-Tech-Regulierung",
+      "items": [
+        {
+          "title": "Article: Dependable Decisions from Probabilistic Components: Distributional Guarantees and Sealed Decision Manifests",
+          "link": "https://www.infoq.com/articles/dependable-ai-sealed-decision-manifests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Probabilistic AI models break traditional deterministic contracts - repeating the same input can yield different outcomes, making bugs irreproducible. This architectural blueprint shows engineering leaders how to wrap models in deterministic guardrails, enforce distributional guarantees, and emit content-addressed sealed decision manifests for auditable, EU AI Act-ready production workflows. By Agnivesh Middela, Pradeep Gunjala, Pierre Vassal",
+          "published": "Tue, 08 Dec 2026 09:30:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "KI-Kennzeichnung im Praxistest: Warum wir uns auf KI-Labels nicht verlassen können",
+          "link": "https://www.golem.de/news/ki-kennzeichnung-im-praxistest-warum-wir-uns-auf-ki-labels-nicht-verlassen-koennen-2612-216118.html",
+          "summary": "180 Uploads auf 13 Plattformen zeigen: Fehlen Herkunftsdaten, verschwindet auch das KI-Label. Ein fehlender Hinweis beweist daher keine Echtheit. Eine Recherche von Oliver Jessner ( AI Act , Soziales Netz )",
+          "published": "2026-12-08T12:00:10+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(2 Beitraege zu EU-Tech-Regulierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Article: Dependable Decisions from Probabilistic Components: Distributional Guarantees and Sealed Decision Manifests",
+        "KI-Kennzeichnung im Praxistest: Warum wir uns auf KI-Labels nicht verlassen können"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "name": "Open Source & Software Supply Chain",
+      "items": [
+        {
+          "title": "Tracking-Verlust? So machst du Daten dennoch messbar",
+          "link": "https://t3n.de/news/tracking-verlust-so-machst-du-daten-dennoch-messbar-1777303/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Marketing-Teams wissen um den Datenverlust beim Tracking. Doch die Differenz genau beziffern, können die wenigsten. Dabei lässt sich die Lücke mit Bordmitteln messen. Erst dann können zielgerichtet Gegenmaßnahmen ergriffen werden. weiterlesen auf t3n.de",
+          "published": "Tue, 8 Dec 2026 15:30:43 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Alexa für Shopping ausprobiert: Wie gut ist Amazons neuer KI-Einkaufsberater?",
+          "link": "https://t3n.de/news/alexa-fuer-shopping-ausprobiert-wie-gut-ist-amazons-neuer-ki-einkaufsberater-1777356/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Amazon kennt die Einkaufsgewohnheiten seiner Kund:innen wie kaum ein anderes Unternehmen. Mit Alexa für Shopping will der Onlinehändler dieses Wissen jetzt für weiterlesen auf t3n.de",
+          "published": "Tue, 8 Dec 2026 15:00:27 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Sans AI: Diese Schriftart sollen KI-Tools nicht lesen können – das steckt dahinter",
+          "link": "https://t3n.de/news/sans-ai-schriftart-ki-tools-1777461/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Australische Forscher:innen und Marketing-Profis haben gemeinsam mit zwei finnischen Designern eine Schriftart entwickelt, die KI-Tools vom Auslesen von Texten abhalten soll. Sans AI wirkt aber nicht zu 100 Prozent und hat eine Reihe von Nachteilen. weiterlesen auf t3n.de",
+          "published": "Tue, 8 Dec 2026 14:00:01 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "2,8 Milliarden Sterne: Das ist das bisher detaillierteste Abbild unserer Heimat",
+          "link": "https://t3n.de/news/gaia-milchstrasse-karte-esa-vermessung-1776697/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Die Europäische Weltraumorganisation (Esa) hat am Mittwoch eine neue Karte der Milchstraße veröffentlicht, die Tausende potenzieller neuer Exoplaneten und 23 inaktive Schwarze Löcher beinhaltet. weiterlesen auf t3n.de",
+          "published": "Tue, 8 Dec 2026 10:55:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Fobo: Die Angst von KI ersetzt zu werden - und was dir dagegen hilft",
+          "link": "https://t3n.de/news/fobo-die-angst-von-ki-ersetzt-zu-werden-und-was-dir-dagegen-hilft-1776096/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Viele Mitarbeitende befürchten, durch KI auf der Arbeit ersetzt zu werden. Warum diese Angst vielschichtiger ist, als man zunächst denkt, und wie man ihr begegn weiterlesen auf t3n.de",
+          "published": "Tue, 8 Dec 2026 07:30:01 +0100",
+          "source": "t3n.de - News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Open Source & Software Supply Chain im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Tracking-Verlust? So machst du Daten dennoch messbar",
+        "Alexa für Shopping ausprobiert: Wie gut ist Amazons neuer KI-Einkaufsberater?",
+        "Sans AI: Diese Schriftart sollen KI-Tools nicht lesen können – das steckt dahinter"
+      ]
+    }
+  ]
+}
