@@ -1,0 +1,367 @@
+{
+  "date": "2026-12-09",
+  "mode": "taeglich",
+  "topics": [
+    {
+      "id": "bpm",
+      "name": "BPM & Prozessautomatisierung",
+      "items": [
+        {
+          "title": "Anzeige: IT-Jobs in Systemadministration, Entwicklung und Projektmanagement",
+          "link": "https://www.golem.de/news/anzeige-it-jobs-in-systemadministration-entwicklung-und-projektmanagement-2612-215953.html",
+          "summary": "Ob SAP-Architektur in der Energiewirtschaft, intelligente Prozessautomatisierung oder Linux-Administration - diese IT-Jobs bieten vielfältige Aufgaben. ( Golem Karrierewelt , Betriebssysteme )",
+          "published": "2026-12-09T15:00:05+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(1 Beitraege zu BPM & Prozessautomatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Anzeige: IT-Jobs in Systemadministration, Entwicklung und Projektmanagement"
+      ]
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud-Architektur & Plattformen",
+      "items": [
+        {
+          "title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
+          "link": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
+          "summary": "Jury will decide if special forces soldier broke insider trading laws betting on military actions on Polymarket.",
+          "published": "Wed, 09 Dec 2026 14:58:49 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+          "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+          "summary": "Utah gambling ban survives despite lawsuits filed by Kalshi and US government.",
+          "published": "Tue, 08 Dec 2026 20:04:38 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Which AI agent tasks need a GPU? Google Cloud and Arm make the case for Axion CPUs",
+          "link": "https://thenewstack.io/google-axion-cpu-agents/",
+          "summary": "An AI agent can spend a surprising amount of time waiting for someone to click &#8220;Approve.&#8221; When it gets the The post Which AI agent tasks need a GPU? Google Cloud and Arm make the case for Axion CPUs appeared first on The New Stack .",
+          "published": "Tue, 08 Dec 2026 16:14:48 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "AWS erweitert Tools für agentische Entwicklung: Kiro Crew, Project C2, Amplify",
+          "link": "https://www.heise.de/news/AWS-erweitert-Tools-fuer-agentische-Entwicklung-Kiro-Crew-Project-C2-Amplify-11547276.html",
+          "summary": "Geteilte Agenten-Crews, Fehlersuche per Beweisverfahren und ein neues Amplify: Mit drei Werkzeugen zielt AWS auf Entwickler, die mit KI-Agenten arbeiten.",
+          "published": "2026-12-03T11:04:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Amazon Ergo: MoE-Modell mit 1 Million Tokens Kontext und offenen Gewichten",
+          "link": "https://www.heise.de/news/Amazon-Ergo-Open-Weights-Modell-mit-1-1-Billionen-Parametern-11536078.html",
+          "summary": "Amazons Ergo ist ein Open-Weights-Modell für Software und Agenten. Beim Betrieb über Amazons Cloud-Infrastrucktur Bedrock bietet AWS Zero Data Retention an.",
+          "published": "2026-12-02T17:57:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Cloud-Architektur & Plattformen im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
+        "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+        "Which AI agent tasks need a GPU? Google Cloud and Arm make the case for Axion CPUs"
+      ]
+    },
+    {
+      "id": "software-architektur",
+      "name": "Software-Architektur & Java",
+      "items": [
+        {
+          "title": "Your Java 8 app can keep getting patches. Do you need to upgrade yet?",
+          "link": "https://thenewstack.io/java-8-openjdk-support/",
+          "summary": "When news of Java4Shell, the OpenJDK vulnerability disclosed on November 17, broke, it sent Java teams scrambling to check their The post Your Java 8 app can keep getting patches. Do you need to upgrade yet? appeared first on The New Stack .",
+          "published": "Wed, 09 Dec 2026 15:30:00 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Presentation: Evolving Wise Architecture to Power a Global Account",
+          "link": "https://www.infoq.com/presentations/wise-microservices-architecture-evolution-modularity/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Andrei Tognolo explains how Wise transformed its monolithic architecture to power a global account with 900+ microservices. He discusses strategies for decoupling domain building blocks, key modularization patterns and red flags, and how engineering leaders navigate the balance between rapid feature delivery and architectural tech debt without falling into the trap of premature abstraction. By Andrei Tognolo",
+          "published": "Wed, 09 Dec 2026 11:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Developer-Häppchen: Laravel wagt Rust, Next.js legt beim Build-Tempo zu",
+          "link": "https://www.heise.de/news/Developer-Haeppchen-Laravel-wagt-Rust-Next-js-legt-beim-Build-Tempo-zu-11548021.html",
+          "summary": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Quarkus, Bio7, Next.js, Python Software Foundation, Rancher, Laravel, CMake, PyPy und Routebase.",
+          "published": "2026-12-05T07:17:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(3 Beitraege zu Software-Architektur & Java im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Your Java 8 app can keep getting patches. Do you need to upgrade yet?",
+        "Presentation: Evolving Wise Architecture to Power a Global Account",
+        "Developer-Häppchen: Laravel wagt Rust, Next.js legt beim Build-Tempo zu"
+      ]
+    },
+    {
+      "id": "it-security",
+      "name": "IT-Sicherheit & Security by Design",
+      "items": [
+        {
+          "title": "„Der Mensch ist das schwächste Glied in der Kette”: Wie wir auf Phishing hereinfallen – und was dagegen hilft",
+          "link": "https://t3n.de/news/der-mensch-ist-das-schwaechste-glied-in-der-kette-wie-wir-auf-phishing-hereinfallen-und-was-dagegen-hilft-1777516/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Warum tappen selbst geschulte Menschen in die Phishing-Falle? Experte Fabian Engl erklärt, was unsere Blicke verraten und welche Whatsapp-Nachricht ihn beinahe weiterlesen auf t3n.de",
+          "published": "Wed, 9 Dec 2026 10:30:34 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "heise-Angebot: iX-Workshop IT-Sicherheit: Angriffstechniken verstehen und erfolgreich abwehren",
+          "link": "https://www.heise.de/news/iX-Workshop-IT-Sicherheit-Angriffstechniken-verstehen-und-erfolgreich-abwehren-11546805.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Analysieren Sie aktuelle Angriffstechniken mit und ohne KI, um die Wirksamkeit Ihrer Schutzmaßnahmen und die Verletzlichkeit Ihrer IT einzuschätzen.",
+          "published": "2026-12-09T14:00:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Fritz: KI liefert 5000 Funde in FritzOS",
+          "link": "https://www.heise.de/news/Fritz-KI-liefert-5000-Funde-in-FritzOS-11547647.html",
+          "summary": "Fritz setzt in der Entwicklung KI zur Schwachstellensuche ein. 5000 Funde gab es schon, nicht alle sind Sicherheitslücken.",
+          "published": "2026-12-03T11:36:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Ransomware: Hacker fordern von Nestlé 80 Millionen Dollar Lösegeld",
+          "link": "https://www.golem.de/news/ransomware-hacker-fordern-von-nestle-80-millionen-dollar-loesegeld-2612-216158.html",
+          "summary": "Eine Ransomware-Gruppe fordert 80 Millionen US-Dollar von Nestlé. Erste Proben deuten auf interne Konten und Zahlungsprotokolle hin. ( Ransomware , Microsoft )",
+          "published": "2026-12-09T07:59:09+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(4 Beitraege zu IT-Sicherheit & Security by Design im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "„Der Mensch ist das schwächste Glied in der Kette”: Wie wir auf Phishing hereinfallen – und was dagegen hilft",
+        "heise-Angebot: iX-Workshop IT-Sicherheit: Angriffstechniken verstehen und erfolgreich abwehren",
+        "Fritz: KI liefert 5000 Funde in FritzOS"
+      ]
+    },
+    {
+      "id": "devops-test",
+      "name": "DevOps & Test-Automatisierung",
+      "items": [
+        {
+          "title": "Laserfusion: Zwei Lkw-große Laser, eine Brennstoffkapsel – und 145 Millionen Euro vom Bund",
+          "link": "https://t3n.de/news/laserfusion-zwei-lkw-grosse-laser-eine-brennstoffkapsel-und-145-millionen-euro-vom-bund-1777795/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "In der Röntgenlaser-Forschungsanlage European XFEL in Hamburg soll jetzt auch an Laserfusion geforscht werden. Die Bundesregierung fördert das Projekt mit 145 Millionen Euro. weiterlesen auf t3n.de",
+          "published": "Wed, 9 Dec 2026 16:15:16 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Union und SPD wollen Tankstellen-Preisregel kippen: Was Autofahrer wissen müssen",
+          "link": "https://www.heise.de/news/Spritpreise-Koalition-will-12-Uhr-Regel-an-Tankstellen-wieder-abschaffen-11554557.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Seit April dürfen Tankstellen Preise nur einmal täglich um 12 Uhr anheben. Union und SPD wollen das Gesetz zum Jahreswechsel wieder kippen.",
+          "published": "2026-12-09T11:46:00+01:00",
+          "source": "heise online News"
+        }
+      ],
+      "summary": "(2 Beitraege zu DevOps & Test-Automatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Laserfusion: Zwei Lkw-große Laser, eine Brennstoffkapsel – und 145 Millionen Euro vom Bund",
+        "Union und SPD wollen Tankstellen-Preisregel kippen: Was Autofahrer wissen müssen"
+      ]
+    },
+    {
+      "id": "agile-ux",
+      "name": "Agile Methoden & UX/UI",
+      "items": [
+        {
+          "title": "Sachsen-Anhalt: Gelassenheit ist keine Option",
+          "link": "https://netzpolitik.org/2026/sachsen-anhalt-gelassenheit-ist-keine-option/",
+          "summary": "Überall in Deutschland haben Menschen gegen die Wahl Siegmunds zum Ministerpräsidenten protestiert, hier in Aachen. – Alle Rechte vorbehalten: IMAGO / STEINSIEK.CH Die AfD stellt erstmals einen Ministerpräsidenten. Was nun? Es gibt viele Möglichkeiten, sich für die Demokratie zu engagieren. Die Zeit für Gelassenheit und Normalität, wie sie Friedrich Merz ausruft, ist lange vorbei. Jetzt liegt es an der Zivilgesellschaft. Ein Kommentar.",
+          "published": "Wed, 09 Dec 2026 11:21:31 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "How InfluxDB takes physical AI to the cloud — and into the future",
+          "link": "https://thenewstack.io/influxdata-ceo-evan-kaplan-interview/",
+          "summary": "Knowing what happened inside a piece of industrial equipment 30 minutes ago is useful. Knowing what is likely to happen The post How InfluxDB takes physical AI to the cloud &#8212; and into the future appeared first on The New Stack .",
+          "published": "Tue, 08 Dec 2026 17:58:11 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "From spacecraft to factory floors: InfluxDB 3 Cloud handles the hardest time series workloads",
+          "link": "https://thenewstack.io/influxdb-3-cloud-azure/",
+          "summary": "A spacecraft might deliver an entire flight&#8217;s worth of sensor data the moment it lands. A factory generates new readings The post From spacecraft to factory floors: InfluxDB 3 Cloud handles the hardest time series workloads appeared first on The New Stack .",
+          "published": "Tue, 08 Dec 2026 15:25:41 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Linux-Lücke lässt lokale Apps fremde TCP-Ports kapern",
+          "link": "https://www.heise.de/news/Linux-Luecke-laesst-lokale-Apps-fremde-TCP-Ports-kapern-11554777.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Ein Leck in Linux-Kerneln seit 2017 ermöglicht Apps, den Traffic anderer Prozesse zu übernehmen. Ein Patch ist verfügbar.",
+          "published": "2026-12-09T13:59:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Anonymisierendes Linux: Tails 7.19 warnt vor vollem persistentem Speicher",
+          "link": "https://www.heise.de/news/Anonymisierendes-Linux-Tails-7-19-warnt-vor-vollem-persistentem-Speicher-11554451.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Version 7.19 der anonymisierenden Linux-Distribution Tails bringt eine Warnung vor vollem persistentem Speicher mit.",
+          "published": "2026-12-09T12:03:00+01:00",
+          "source": "heise online News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Agile Methoden & UX/UI im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Sachsen-Anhalt: Gelassenheit ist keine Option",
+        "How InfluxDB takes physical AI to the cloud — and into the future",
+        "From spacecraft to factory floors: InfluxDB 3 Cloud handles the hardest time series workloads"
+      ]
+    },
+    {
+      "id": "gen-ai",
+      "name": "Generative KI & LLMs",
+      "items": [
+        {
+          "title": "Hugging Face Introduces Container Repos to Host OCI Images Alongside Models",
+          "link": "https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Hugging Face has added Container Repos, an OCI registry at cr.hf.co that sits next to models on the Hub and uses Xet to deduplicate image layers at the chunk level. By Daniel Dominguez",
+          "published": "Wed, 09 Dec 2026 17:55:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Slack is becoming a home for AI coding agents. With Kite, JetBrains wants in.",
+          "link": "https://thenewstack.io/jetbrains-kite-slack-agent/",
+          "summary": "JetBrains has unveiled its latest effort to make Air the hub for agentic software development across engineering teams, bringing AI The post Slack is becoming a home for AI coding agents. With Kite, JetBrains wants in. appeared first on The New Stack .",
+          "published": "Wed, 09 Dec 2026 16:58:32 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "The 5 levels of AI coding agent autonomy end at verification",
+          "link": "https://thenewstack.io/ai-coding-agent-autonomy/",
+          "summary": "Every team running AI coding agents ends up asking the same question: how much can we let this thing do The post The 5 levels of AI coding agent autonomy end at verification appeared first on The New Stack .",
+          "published": "Wed, 09 Dec 2026 14:00:00 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "ServiceNow launches an open protocol for sharing AI agent lessons",
+          "link": "https://thenewstack.io/servicenow-craft-sharing-protocol/",
+          "summary": "With the advent of agents, people are increasingly creating skills and using agent memory to teach their agents how they The post ServiceNow launches an open protocol for sharing AI agent lessons appeared first on The New Stack .",
+          "published": "Wed, 09 Dec 2026 14:00:00 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Bundespolizei: BfDI warnt vor Überwachung mit kommerziellen Handy-Standortdaten",
+          "link": "https://netzpolitik.org/2026/bundespolizei-bfdi-warnt-vor-ueberwachung-mit-kommerziellen-handy-standortdaten/",
+          "summary": "Geortet. (Symbolbild) – Gemeinfrei-ähnlich freigegeben durch unsplash.com: John Simitopoulos; Bearbeitung: netzpolitik.org Ein Werkzeug, um Menschen anhand ihrer Standortdaten aus Handy-Apps zu verfolgen: So etwas soll die Bundespolizei laut einem Bericht erworben haben. Für einen Einsatz gäbe es „keine tragfähigen rechtlichen Grundlagen“, erklärt der Bundesdatenschutzbeauftragte auf Anfrage von netzpolitik.org.",
+          "published": "Wed, 09 Dec 2026 13:13:41 +0000",
+          "source": "netzpolitik.org"
+        }
+      ],
+      "summary": "(5 Beitraege zu Generative KI & LLMs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Hugging Face Introduces Container Repos to Host OCI Images Alongside Models",
+        "Slack is becoming a home for AI coding agents. With Kite, JetBrains wants in.",
+        "The 5 levels of AI coding agent autonomy end at verification"
+      ]
+    },
+    {
+      "id": "regulierung",
+      "name": "EU-Tech-Regulierung",
+      "items": [
+        {
+          "title": "Personalisierte Anzeigen: EU-Gericht bestätigt Datenschutzauflagen gegen Meta",
+          "link": "https://www.golem.de/news/personalisierte-anzeigen-eu-gericht-bestaetigt-datenschutzauflagen-gegen-meta-2612-216192.html",
+          "summary": "Facebook und Instagram dürfen personalisierte Anzeigen weiterhin nicht ohne Einwilligung der Nutzer ausspielen. ( DSGVO , Soziales Netz )",
+          "published": "2026-12-09T16:27:04+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "Arkheron: Warcraft-Veteran gibt elf Tage nach Spielestart auf",
+          "link": "https://www.golem.de/news/arkheron-warcraft-veteran-gibt-elf-tage-nach-spielestart-auf-2612-216168.html",
+          "summary": "80 Millionen US-Dollar an Investitionen und jahrelange Entwicklung haben nicht gereicht: Rob Pardo stellt Arkheron ein und schließt sein Studio. ( Battle Royale , Server )",
+          "published": "2026-12-09T11:06:10+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "KI und Datenschutz: Apple-Chef weist EU die Schuld an fehlender Siri AI zu",
+          "link": "https://www.golem.de/news/ki-und-datenschutz-apple-chef-weist-eu-schuld-an-fehlender-siri-ai-zu-2612-216159.html",
+          "summary": "Apple hält Siri AI in der EU wegen Datenschutz und DMA zurück. Der Streit mit der EU-Kommission betrifft iPhone, iPad und Privatsphäre. ( Siri , Apple )",
+          "published": "2026-12-09T08:49:11+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(3 Beitraege zu EU-Tech-Regulierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Personalisierte Anzeigen: EU-Gericht bestätigt Datenschutzauflagen gegen Meta",
+        "Arkheron: Warcraft-Veteran gibt elf Tage nach Spielestart auf",
+        "KI und Datenschutz: Apple-Chef weist EU die Schuld an fehlender Siri AI zu"
+      ]
+    },
+    {
+      "id": "observability",
+      "name": "Observability",
+      "items": [
+        {
+          "title": "Datadog gibt seinen Connection-Pooler für PostgreSQL als Open Source frei",
+          "link": "https://www.heise.de/news/Datadog-gibt-seinen-Connection-Pooler-fuer-PostgreSQL-als-Open-Source-frei-11554887.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Der in Go geschriebene Proxy vereint Connection Pooling und Lese-Routing für PostgreSQL. Bei Datadog hat er PgBouncer, HAProxy und Envoy abgelöst.",
+          "published": "2026-12-09T16:05:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Datadog gibt seinen Connection-Pooler für PostgreSQL als Open Source frei",
+          "link": "https://www.heise.de/news/Datadog-gibt-seinen-Connection-Pooler-fuer-PostgreSQL-als-Open-Source-frei-11554887.html",
+          "summary": "Der in Go geschriebene Proxy vereint Connection Pooling und Lese-Routing für PostgreSQL. Bei Datadog hat er PgBouncer, HAProxy und Envoy abgelöst.",
+          "published": "2026-12-09T15:05:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(2 Beitraege zu Observability im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Datadog gibt seinen Connection-Pooler für PostgreSQL als Open Source frei",
+        "Datadog gibt seinen Connection-Pooler für PostgreSQL als Open Source frei"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "name": "Open Source & Software Supply Chain",
+      "items": [
+        {
+          "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
+          "link": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
+          "summary": "Microfilm offers analog backup against risk of cyberattacks, digital data loss.",
+          "published": "Wed, 09 Dec 2026 17:57:19 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "How Shopify fit a multiplayer 3D game into a 20 MB browser download",
+          "link": "https://thenewstack.io/shopify-webgpu-skateboarding-game/",
+          "summary": "Building 3D for the browser means working inside tight limits. On our latest project, four of them came up again The post How Shopify fit a multiplayer 3D game into a 20 MB browser download appeared first on The New Stack .",
+          "published": "Wed, 09 Dec 2026 17:48:51 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Openrouter: KI-Plattform verzeichnet enormen Token-Anstieg in diesem Jahr – woran das liegt",
+          "link": "https://t3n.de/news/openrouter-ki-plattform-token-anstieg-1777796/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Wie hat sich die KI-Nutzung im Laufe des Jahres bei den meisten User:innen verändert? Das soll jetzt eine Statistik der Plattform Openrouter zeigen. Was die Daten über die Gewohnheiten im Umgang mit KI verraten. weiterlesen auf t3n.de",
+          "published": "Wed, 9 Dec 2026 16:30:44 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "PayPal MCP Gateway Handles 3.6M Tool Calls Across Nearly 200 Servers",
+          "link": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "PayPal has built an enterprise Model Context Protocol (MCP) gateway connecting nearly 200 servers and 3,318 tools. It centralizes connectivity, identity, authorization, and discovery while preserving caller permissions. One-click installation simplifies client integration, while semantic search reduces the tool definitions exposed to AI models. By Leela Kumili",
+          "published": "Wed, 09 Dec 2026 14:08:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Amazon schickt Paketroboter auf Liefertour – und der Mensch fährt nur noch den Lieferwagen",
+          "link": "https://t3n.de/news/amazon-schickt-paketroboter-auf-liefertour-und-der-mensch-faehrt-nur-noch-den-lieferwagen-1777769/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "In den USA erprobt Amazon vierbeinige Lieferroboter mit Rädern. Sie fahren im Paketfahrzeug mit und übernehmen dann die letzten Meter bis zur Haustür – auch über Bordsteine und Treppen. weiterlesen auf t3n.de",
+          "published": "Wed, 9 Dec 2026 14:30:34 +0100",
+          "source": "t3n.de - News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Open Source & Software Supply Chain im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Kodak revives microfilm production as analog backup with 500-year shelf life",
+        "How Shopify fit a multiplayer 3D game into a 20 MB browser download",
+        "Openrouter: KI-Plattform verzeichnet enormen Token-Anstieg in diesem Jahr – woran das liegt"
+      ]
+    }
+  ]
+}
