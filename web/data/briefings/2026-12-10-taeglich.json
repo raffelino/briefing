@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-10",
+  "mode": "taeglich",
+  "topics": [
+    {
+      "id": "cloud",
+      "name": "Cloud-Architektur & Plattformen",
+      "items": [
+        {
+          "title": "LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers",
+          "link": "https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "LinkedIn has described its self-managed Kubernetes platform across more than 500,000 bare-metal servers. Its workload-aware maintenance protocol coordinates node disruption with application availability. By Mark Silvester",
+          "published": "Thu, 10 Dec 2026 20:10:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Microsoft-Update schließt über 1.500 Sicherheitslücken – 2 werden schon ausgenutzt",
+          "link": "https://t3n.de/news/microsoft-update-1-500-sicherheitsluecken-1777883/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Microsoft schließt im Rahmen des letzten Patchdays für 2026 über 1.500 Sicherheitslücken – Rekord. Neben Windows sind Office-Programme und Azure-Dienste betroffen. Beim Download und der Installation des Updates gibt es Probleme. weiterlesen auf t3n.de",
+          "published": "Thu, 10 Dec 2026 10:30:52 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
+          "link": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
+          "summary": "Jury will decide if special forces soldier broke insider trading laws betting on military actions on Polymarket.",
+          "published": "Wed, 09 Dec 2026 14:58:49 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Neue Regelung geplant: Überwachte Robotaxis als Einstieg ins autonome Fahren",
+          "link": "https://www.golem.de/news/neue-regelung-geplant-ueberwachte-robotaxis-als-einstieg-ins-autonome-fahren-2612-216248.html",
+          "summary": "Anbieter von Robotaxi-Diensten wie Waymo stehen in den Startlöchern. Deren Regelbetrieb will die Regierung leichter ermöglichen. Ein Bericht von Friedhelm Greis ( Autonomes Fahren , Auto )",
+          "published": "2026-12-10T17:35:09+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "Energiepaket: So wird erneuerbare Energie künftig gefördert",
+          "link": "https://www.golem.de/news/energiepaket-so-wird-erneuerbare-energie-kuenftig-gefoerdert-2612-216234.html",
+          "summary": "Gegen den Widerstand von Wirtschaftsministerin Reiche beschließt der Bundestag eine Förderung von Solaranlagen. Doch die Einspeiseleistung wird gekappt. Ein Bericht von Friedhelm Greis ( Energiewende , Rechenzentrum )",
+          "published": "2026-12-10T14:55:05+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(5 Beitraege zu Cloud-Architektur & Plattformen im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers",
+        "Microsoft-Update schließt über 1.500 Sicherheitslücken – 2 werden schon ausgenutzt",
+        "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial."
+      ]
+    },
+    {
+      "id": "software-architektur",
+      "name": "Software-Architektur & Java",
+      "items": [
+        {
+          "title": "Your Java 8 app can keep getting patches. Do you need to upgrade yet?",
+          "link": "https://thenewstack.io/java-8-openjdk-support/",
+          "summary": "When news of Java4Shell, the OpenJDK vulnerability disclosed on November 17, broke, it sent Java teams scrambling to check their The post Your Java 8 app can keep getting patches. Do you need to upgrade yet? appeared first on The New Stack .",
+          "published": "Wed, 09 Dec 2026 15:30:00 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Eclipse IDE 2026-12: Java 27, Record-Refactoring und besseres JUnit-Tooling",
+          "link": "https://www.heise.de/news/Eclipse-IDE-2026-12-Java-27-Record-Refactoring-und-besseres-JUnit-Tooling-11556024.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Das Release der Open-Source-IDE bringt neue Java-Codehelfer, Verbesserungen beim Testen mit JUnit sowie beim Arbeiten mit Git-Submodulen und XML-Dateien.",
+          "published": "2026-12-10T14:09:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Eclipse IDE 2026-12: Java 27, Record-Refactoring und besseres JUnit-Tooling",
+          "link": "https://www.heise.de/news/Eclipse-IDE-2026-12-Java-27-Record-Refactoring-und-besseres-JUnit-Tooling-11556024.html",
+          "summary": "Das Release der Open-Source-IDE bringt neue Java-Codehelfer, Verbesserungen beim Testen mit JUnit sowie beim Arbeiten mit Git-Submodulen und XML-Dateien.",
+          "published": "2026-12-10T13:09:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Developer-Häppchen: Laravel wagt Rust, Next.js legt beim Build-Tempo zu",
+          "link": "https://www.heise.de/news/Developer-Haeppchen-Laravel-wagt-Rust-Next-js-legt-beim-Build-Tempo-zu-11548021.html",
+          "summary": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Quarkus, Bio7, Next.js, Python Software Foundation, Rancher, Laravel, CMake, PyPy und Routebase.",
+          "published": "2026-12-05T07:17:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(4 Beitraege zu Software-Architektur & Java im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Your Java 8 app can keep getting patches. Do you need to upgrade yet?",
+        "Eclipse IDE 2026-12: Java 27, Record-Refactoring und besseres JUnit-Tooling",
+        "Eclipse IDE 2026-12: Java 27, Record-Refactoring und besseres JUnit-Tooling"
+      ]
+    },
+    {
+      "id": "it-security",
+      "name": "IT-Sicherheit & Security by Design",
+      "items": [
+        {
+          "title": "Lücken in F5 BIG-IP, Cisco Secure Email, .NET und WhatsApp attackiert",
+          "link": "https://www.heise.de/news/Luecken-in-F5-BIG-IP-Cisco-Secure-Email-NET-und-WhatsApp-attackiert-11555654.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Die US-Behörde CISA hat sechs aktiv ausgenutzte Schwachstellen in den KEV-Katalog aufgenommen – darunter eine Root-Lücke in Ciscos Mail-Gateway.",
+          "published": "2026-12-10T11:57:00+01:00",
+          "source": "heise online News"
+        }
+      ],
+      "summary": "(1 Beitraege zu IT-Sicherheit & Security by Design im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Lücken in F5 BIG-IP, Cisco Secure Email, .NET und WhatsApp attackiert"
+      ]
+    },
+    {
+      "id": "devops-test",
+      "name": "DevOps & Test-Automatisierung",
+      "items": [
+        {
+          "title": "The 4 a.m. lesson from TensorWave’s climb past 10,000 GPUs",
+          "link": "https://thenewstack.io/tensorwave-netbox-gpu-infrastructure/",
+          "summary": "In the middle of the night two years ago, TensorWave DevOps and Infrastructure manager Josh O&#8217;Brien was trying to figure The post The 4 a.m. lesson from TensorWave’s climb past 10,000 GPUs appeared first on The New Stack .",
+          "published": "Thu, 10 Dec 2026 18:49:37 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Änderungen im Arbeitsrecht: Das könnte 2027 auf dich zukommen",
+          "link": "https://t3n.de/news/aenderungen-im-arbeitsrecht-das-koennte-2027-auf-dich-zukommen-1777517/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Der 8-Stunden-Tag, die EU-Entgelttransparenzrichtlinie, Änderungen bei befristeten Arbeitsverträgen: Diskutiert über die Arbeit wurde viel in Deutschland. Doch weiterlesen auf t3n.de",
+          "published": "Thu, 10 Dec 2026 12:30:36 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Pro Bahn kritisiert Hyperloop-Pläne der Bundesregierung",
+          "link": "https://www.heise.de/news/Pro-Bahn-kritisiert-Hyperloop-Plaene-der-Bundesregierung-11556319.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Die Bundesregierung will eine Hyperloop-Teststrecke bauen lassen. Pro Bahn kritisiert die Finanzierung des Projekts aus dem Sondervermögen Infrastruktur.",
+          "published": "2026-12-10T15:50:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Investitionen, Verträge, Personal: Nvidia sieht deutlich mehr Risiken für sein Geschäft",
+          "link": "https://www.golem.de/news/investitionen-vertraege-personal-nvidia-sieht-deutlich-mehr-risiken-fuer-sein-geschaeft-2612-216238.html",
+          "summary": "Die Auflistung von Risiken ist fast dreimal so lang wie zuvor. Die langfristigen Kapazitätsreservierungen könnten für Nvidia zum Problem werden. ( Nvidia , Server )",
+          "published": "2026-12-10T16:25:10+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(4 Beitraege zu DevOps & Test-Automatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "The 4 a.m. lesson from TensorWave’s climb past 10,000 GPUs",
+        "Änderungen im Arbeitsrecht: Das könnte 2027 auf dich zukommen",
+        "Pro Bahn kritisiert Hyperloop-Pläne der Bundesregierung"
+      ]
+    },
+    {
+      "id": "agile-ux",
+      "name": "Agile Methoden & UX/UI",
+      "items": [
+        {
+          "title": "unkernel: Linux-Kernel als WebAssembly bootet im Browser in unter einer Sekunde",
+          "link": "https://www.heise.de/news/unkernel-Linux-Kernel-als-WebAssembly-bootet-im-Browser-in-unter-einer-Sekunde-11548239.html",
+          "summary": "Ein Link genügt für ein komplettes Linux samt Paketmanager im Browser-Tab. In Chromium-Browsern darf es auch auf USB und Bluetooth zugreifen.",
+          "published": "2026-12-04T08:00:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Space Grade Linux: Die Raumfahrt bekommt eine eigene Linux-Plattform",
+          "link": "https://www.golem.de/news/space-grade-linux-die-raumfahrt-bekommt-eine-eigene-linux-plattform-2612-216232.html",
+          "summary": "Eine von der Linux Foundation gepflegte Linux-Distribution soll Wissen zusammenbringen und die Entwicklung von Raumfahrzeugen vereinfachen. ( Linux Foundation , Computer )",
+          "published": "2026-12-10T13:47:04+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(2 Beitraege zu Agile Methoden & UX/UI im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "unkernel: Linux-Kernel als WebAssembly bootet im Browser in unter einer Sekunde",
+        "Space Grade Linux: Die Raumfahrt bekommt eine eigene Linux-Plattform"
+      ]
+    },
+    {
+      "id": "gen-ai",
+      "name": "Generative KI & LLMs",
+      "items": [
+        {
+          "title": "Why Fivetran thinks your AI agents need a dictionary",
+          "link": "https://thenewstack.io/anjan-kundavaram-fivetran-interview/",
+          "summary": "An AI agent can generate a beautiful business dashboard in about 10 seconds. Whether the numbers on that dashboard bear The post Why Fivetran thinks your AI agents need a dictionary appeared first on The New Stack .",
+          "published": "Thu, 10 Dec 2026 19:04:38 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Black Forest Labs kauft das Züricher Robotik-Start-up Mimic für dreistelligen Millionenbetrag",
+          "link": "https://t3n.de/news/black-forest-labs-zuericher-robotik-start-up-mimic-millionenbetrag-1778102/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Das für Bild-KI bekannt gewordene Unternehmen Black Forest Labs expandiert in die Robotik. Laut Medienberichten kaufen die Schwarzwälder das Züricher Start-up Mimic Robotics. Es soll sich um die bisher größte Übernahme dieser Art in Europa handeln. weiterlesen auf t3n.de",
+          "published": "Thu, 10 Dec 2026 19:01:57 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses",
+          "link": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Anthropic has released \"Unhobbling Agent Harnesses,\". It argues that agent harnesses should eliminate the structure needed by older Claude models, as frontier models can now check their work and handle longer tasks. The post highlights anti-patterns that increase costs without improving accuracy and includes matching prompt-audit and harness-audit commands for Claude Code. By Robert Krzaczyński",
+          "published": "Thu, 10 Dec 2026 17:59:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+          "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+          "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+          "published": "Thu, 10 Dec 2026 17:25:57 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Grafana’s new AI model is built to catch agents that quietly fail",
+          "link": "https://thenewstack.io/grafana-observability-ai-models/",
+          "summary": "Small, dedicated AI models can be cheaper to run than general-purpose frontier models, especially when a company needs a model The post Grafana&#8217;s new AI model is built to catch agents that quietly fail appeared first on The New Stack .",
+          "published": "Thu, 10 Dec 2026 17:23:00 +0000",
+          "source": "The New Stack"
+        }
+      ],
+      "summary": "(5 Beitraege zu Generative KI & LLMs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Why Fivetran thinks your AI agents need a dictionary",
+        "Black Forest Labs kauft das Züricher Robotik-Start-up Mimic für dreistelligen Millionenbetrag",
+        "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses"
+      ]
+    },
+    {
+      "id": "regulierung",
+      "name": "EU-Tech-Regulierung",
+      "items": [
+        {
+          "title": "heise-Angebot: iX-Workshop: NIS-2-Anforderungen strukturiert und nachhaltig umsetzen",
+          "link": "https://www.heise.de/news/iX-Workshop-NIS-2-Richtlinie-im-Unternehmen-umsetzen-11546823.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Erfahren Sie, welche NIS-2-Pflichten für Ihr Unternehmen gelten – und wie Sie passende Sicherheitsmaßnahmen für Ihre IT gezielt planen und umsetzen.",
+          "published": "2026-12-10T14:00:00+01:00",
+          "source": "heise online News"
+        }
+      ],
+      "summary": "(1 Beitraege zu EU-Tech-Regulierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "heise-Angebot: iX-Workshop: NIS-2-Anforderungen strukturiert und nachhaltig umsetzen"
+      ]
+    },
+    {
+      "id": "observability",
+      "name": "Observability",
+      "items": [
+        {
+          "title": "Datadog gibt seinen Connection-Pooler für PostgreSQL als Open Source frei",
+          "link": "https://www.heise.de/news/Datadog-gibt-seinen-Connection-Pooler-fuer-PostgreSQL-als-Open-Source-frei-11554887.html",
+          "summary": "Der in Go geschriebene Proxy vereint Connection Pooling und Lese-Routing für PostgreSQL. Bei Datadog hat er PgBouncer, HAProxy und Envoy abgelöst.",
+          "published": "2026-12-09T15:05:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(1 Beitraege zu Observability im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Datadog gibt seinen Connection-Pooler für PostgreSQL als Open Source frei"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "name": "Open Source & Software Supply Chain",
+      "items": [
+        {
+          "title": "Edits Plus: Meta startet Bezahlabo für seine Videobearbeitungs-App",
+          "link": "https://t3n.de/news/edits-plus-meta-bezahlabo-1778135/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Meta hat den Start des im September 2026 angekündigten Bezahlabos für seine Videobearbeitungs-App Edits bekannt gegeben. Edits Plus soll 4,99 US-Dollar kosten und Nutzer:innen mehr Speicher sowie höhere KI-Nutzungslimits bieten. weiterlesen auf t3n.de",
+          "published": "Thu, 10 Dec 2026 19:29:15 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "AI is rewriting the rules of open source. Here’s what 10 tech leaders told us.",
+          "link": "https://thenewstack.io/ai-rewriting-open-source/",
+          "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post AI is rewriting the rules of open source. Here&#8217;s what 10 tech leaders told us. appeared first on The New Stack .",
+          "published": "Thu, 10 Dec 2026 17:00:00 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Digitales Bezahlen: Parlament und EU-Länder einigen sich auf Digitalen Euro",
+          "link": "https://netzpolitik.org/2026/digitales-bezahlen-parlament-und-eu-laender-einigen-sich-auf-digitalen-euro/",
+          "summary": "Wie wird das Bezahlen mit dem Digitalen Euro künftig aussehen? – Alle Rechte vorbehalten: IMAGO / Panthermedia Der europäische Rechtsrahmen für eine Digitale Währung steht. Dank spezieller Schutzmechanismen soll sie auch von sanktionierten Personen und Menschen ohne Bankkonto benutzt werden können. Bei den Gebühren gilt ein Verschlechterungsverbot. Ab 2029 könnte man mit dem Digitalen Euro bezahlen.",
+          "published": "Thu, 10 Dec 2026 15:52:52 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Wie eine Entwicklerin eine vergessene Microsoft-Webseite für sich registrierte – und was sie damit jetzt macht",
+          "link": "https://t3n.de/news/alte-microsoft-webseite-von-entwicklerin-registriert-1777940/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Eine Web-Entwicklerin hat einen besonderen Fund gemacht. Sie konnte eine alte Microsoft-Webseite aufspüren und für sich registrieren, die der Konzern vor Jahren aus den Augen verloren hat. Was sie mit der Seite jetzt macht. weiterlesen auf t3n.de",
+          "published": "Thu, 10 Dec 2026 13:00:49 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "13 Jahre alte Fritzbox bekommt noch ein Update: Darum solltest du es nicht ignorieren",
+          "link": "https://t3n.de/news/13-jahre-alte-fritzbox-bekommt-noch-ein-update-darum-solltest-du-es-nicht-ignorieren-1777974/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Eigentlich stand die Fritzbox 7490 kurz vor der Ausmusterung. Dank des Updates kann sie jetzt doch länger im Einsatz bleiben – und ist dabei auch mit neueren Repeatern im Fritz-WLAN-Mesh kompatibel. weiterlesen auf t3n.de",
+          "published": "Thu, 10 Dec 2026 12:00:41 +0100",
+          "source": "t3n.de - News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Open Source & Software Supply Chain im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Edits Plus: Meta startet Bezahlabo für seine Videobearbeitungs-App",
+        "AI is rewriting the rules of open source. Here’s what 10 tech leaders told us.",
+        "Digitales Bezahlen: Parlament und EU-Länder einigen sich auf Digitalen Euro"
+      ]
+    }
+  ]
+}
