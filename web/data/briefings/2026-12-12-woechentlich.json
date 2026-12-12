@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-12",
+  "mode": "woechentlich",
+  "topics": [
+    {
+      "id": "cloud",
+      "name": "Cloud-Architektur & Plattformen",
+      "items": [
+        {
+          "title": "Nokia will ins All: Wie zwei finnische Unternehmen Europas Abhängigkeit von Elon Musk verringern wollen",
+          "link": "https://t3n.de/news/nokia-iceye-satellitenfunk-spacex-europa-1778398/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Wenn Mobilfunkmasten und Glasfaserkabel im Krieg oder bei Katastrophen ausfallen, bleibt Staaten oft nur der Funkweg über das Weltall. Dort dominiert bislang ein einziges US-Unternehmen, von dessen Entscheidungen ganze Regierungen abhängen. weiterlesen auf t3n.de",
+          "published": "Sat, 12 Dec 2026 16:08:26 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "„Diese Ära liegt hinter uns“: Microsofts Copilot-Chef rät trotz eigenem Tool zu Claude Code",
+          "link": "https://t3n.de/news/copilot-chef-claude-code-aera-programmieren-1776164/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Microsofts Copilot-Chef glaubt, dass die Fähigkeit, einzelne Codezeilen zu lesen und zu schreiben, aufgrund von KI nicht mehr so wichtig sein wird. Er empfiehlt sogar Claude Code zum Programmieren. weiterlesen auf t3n.de",
+          "published": "Sat, 12 Dec 2026 14:10:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation",
+          "link": "https://www.infoq.com/news/2026/12/elb-envoy-generally-available/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "AWS has made Elastic Load Balancing for Envoy generally available, a load balancer type that runs open-source Envoy on dedicated Nitro-isolated instances in the customer's VPC. Teams keep their Envoy configuration, extensions, and xDS control planes, while AWS handles scaling, patching, and release qualification. By Steef-Jan Wiggers",
+          "published": "Sat, 12 Dec 2026 07:54:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "The passport data of world leaders was exposed by flaws in border systems",
+          "link": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+          "summary": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
+          "published": "Fri, 11 Dec 2026 11:00:59 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Article: Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM",
+          "link": "https://www.infoq.com/articles/architecture-as-code-finos-calm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "FINOS CALM treats software architecture as versioned JSON validated by JSON Schema and Spectral rules, instead of hand-drawn diagrams that go stale. This lets AI coding agents check changes against organizational patterns and controls. Current limitations include schema authoring effort, experimental tooling, and unresolved cross-repository reference conventions. By Akshar Prabhu Desai",
+          "published": "Fri, 11 Dec 2026 09:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers",
+          "link": "https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "LinkedIn has described its self-managed Kubernetes platform across more than 500,000 bare-metal servers. Its workload-aware maintenance protocol coordinates node disruption with application availability. By Mark Silvester",
+          "published": "Thu, 10 Dec 2026 20:10:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Terraform- und Vault-Nutzer: Was nach dem HashiCorp-Einbruch zu tun ist",
+          "link": "https://www.heise.de/news/HashiCorp-Angreifer-kapern-Bot-Accounts-und-greifen-GitHub-Repositories-an-11558108.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Bei HashiCorp sind sensible Daten abgeflossen. Laut Hersteller gibt es keinen Hinweis auf kompromittierte Softwarepakete. HCP Terraform ging vom Netz.",
+          "published": "2026-12-11T15:23:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "heise-Angebot: iX-Workshop: Mit Kubernetes zur effizienten Container-Orchestrierung",
+          "link": "https://www.heise.de/news/iX-Workshop-Mit-Kubernetes-zur-effizienten-Container-Orchestrierung-11548517.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Von der Automatisierung bis zur Wartung – ein praxisorientierter Einstieg in die Container-Orchestrierung mit Kubernetes.",
+          "published": "2026-12-11T14:00:00+01:00",
+          "source": "heise online News"
+        }
+      ],
+      "summary": "(8 Beitraege zu Cloud-Architektur & Plattformen im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Nokia will ins All: Wie zwei finnische Unternehmen Europas Abhängigkeit von Elon Musk verringern wollen",
+        "„Diese Ära liegt hinter uns“: Microsofts Copilot-Chef rät trotz eigenem Tool zu Claude Code",
+        "AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation"
+      ]
+    },
+    {
+      "id": "software-architektur",
+      "name": "Software-Architektur & Java",
+      "items": [
+        {
+          "title": "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More",
+          "link": "https://www.infoq.com/news/2026/12/quarkus-4-0/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "The Quarkus team has released Quarkus 4.0, the first major version since 2023. It raises the minimum Java version to 21, moves to Vert.x 5, Netty 4.2, Jackson 3, and Hibernate ORM 8, and introduces Quarkus Data, experimental HTTP/3 support, and an Observability dashboard in the Dev UI. By Diogo Carleto",
+          "published": "Fri, 11 Dec 2026 16:09:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Eclipse IDE 2026-12: Java 27, Record-Refactoring und besseres JUnit-Tooling",
+          "link": "https://www.heise.de/news/Eclipse-IDE-2026-12-Java-27-Record-Refactoring-und-besseres-JUnit-Tooling-11556024.html",
+          "summary": "Das Release der Open-Source-IDE bringt neue Java-Codehelfer, Verbesserungen beim Testen mit JUnit sowie beim Arbeiten mit Git-Submodulen und XML-Dateien.",
+          "published": "2026-12-10T13:09:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Developer-Häppchen: Laravel wagt Rust, Next.js legt beim Build-Tempo zu",
+          "link": "https://www.heise.de/news/Developer-Haeppchen-Laravel-wagt-Rust-Next-js-legt-beim-Build-Tempo-zu-11548021.html",
+          "summary": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Quarkus, Bio7, Next.js, Python Software Foundation, Rancher, Laravel, CMake, PyPy und Routebase.",
+          "published": "2026-12-05T07:17:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(3 Beitraege zu Software-Architektur & Java im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More",
+        "Eclipse IDE 2026-12: Java 27, Record-Refactoring und besseres JUnit-Tooling",
+        "Developer-Häppchen: Laravel wagt Rust, Next.js legt beim Build-Tempo zu"
+      ]
+    },
+    {
+      "id": "it-security",
+      "name": "IT-Sicherheit & Security by Design",
+      "items": [
+        {
+          "title": "Interview: Droht uns die Kryptokalypse, Herr Neumann?",
+          "link": "https://netzpolitik.org/2026/interview-droht-uns-die-kryptokalypse-herr-neumann/",
+          "summary": "(Symbolbild) – Gemeinfrei-ähnlich freigegeben durch unsplash.com: Markus Spiske Seit Tagen prasseln Hiobsbotschaften auf uns ein, wonach bestehende Verschlüsselungssysteme in Gefahr sind. Doch welche Risiken bestehen tatsächlich und wie können wir uns gegen sie schützen? Wir haben mit dem IT-Sicherheitsexperten Linus Neumann über nebulöse Behauptungen und reale Bedrohungen gesprochen.",
+          "published": "Sat, 05 Dec 2026 17:01:02 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Cyberangriffe in Griechenland: Millionen Bürger sollen Passwörter ändern",
+          "link": "https://www.heise.de/news/Cyberangriffe-in-Griechenland-Millionen-Buerger-sollen-Passwoerter-aendern-11558340.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Nach Attacken auf griechische Ministerien und E-Government-Systeme warnt Athen vor Phishing-Fallen. Das ganze Ausmaß des Sicherheitsvorfalls ist völlig unklar.",
+          "published": "2026-12-11T19:35:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Jugendherbergen warnen nach Cyberangriff vor WhatsApp-Phishing",
+          "link": "https://www.heise.de/news/Jugendherbergen-warnen-nach-Cyberangriff-vor-WhatsApp-Phishing-11558144.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Nach einem Cyberangriff auf Jugendherbergen versuchen Betrüger, Gäste über WhatsApp zu täuschen. Der DJH-Hauptverband grenzt den Vorfall regional ein.",
+          "published": "2026-12-11T16:17:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Anzeige: IT-Jobs in Administration, Softwareentwicklung und Cybersecurity",
+          "link": "https://www.golem.de/news/anzeige-it-jobs-in-administration-softwareentwicklung-und-cybersecurity-2612-216271.html",
+          "summary": "Von barrierefreien IT-Arbeitsplätzen bis zur Absicherung vernetzter IoT-Geräte: Sechs IT-Jobs bieten abwechslungsreiche berufliche Perspektiven. ( Golem Karrierewelt , Wirtschaft )",
+          "published": "2026-12-12T14:00:03+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "OBI: Datenleck bei Obi: Diese Bestelldaten waren zugänglich",
+          "link": "https://www.golem.de/news/obi-datenleck-bei-obi-diese-bestelldaten-waren-zugaenglich-2612-216312.html",
+          "summary": "Obi meldet einen unbefugten Zugriff auf Bestelldaten. Kunden sollten unerwartete Nachrichten besonders kritisch prüfen. ( Datenleck , Datenschutz )",
+          "published": "2026-12-12T13:35:04+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(5 Beitraege zu IT-Sicherheit & Security by Design im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Interview: Droht uns die Kryptokalypse, Herr Neumann?",
+        "Cyberangriffe in Griechenland: Millionen Bürger sollen Passwörter ändern",
+        "Jugendherbergen warnen nach Cyberangriff vor WhatsApp-Phishing"
+      ]
+    },
+    {
+      "id": "devops-test",
+      "name": "DevOps & Test-Automatisierung",
+      "items": [
+        {
+          "title": "Öffentliche Verwaltung: Bund weicht rechtliche Hürden für KI-Einsatz auf",
+          "link": "https://netzpolitik.org/2026/oeffentliche-verwaltung-bund-weicht-rechtliche-huerden-fuer-ki-einsatz-auf/",
+          "summary": "Die Arbeitslast in der Verwaltung ist hoch. (Symbolbild) – CC-BY 4.0 : Better Images of AI / Fanny Maurel Um den Einsatz von KI in der öffentlichen Verwaltung zu erleichtern, will die Bundesregierung das Verwaltungsverfahrensgesetz anpassen. Doch das sei nicht nur überstürzt, sondern auch wenig durchdacht, warnen Expert*innen.",
+          "published": "Fri, 11 Dec 2026 14:11:47 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "The 4 a.m. lesson from TensorWave’s climb past 10,000 GPUs",
+          "link": "https://thenewstack.io/tensorwave-netbox-gpu-infrastructure/",
+          "summary": "In the middle of the night two years ago, TensorWave DevOps and Infrastructure manager Josh O&#8217;Brien was trying to figure The post The 4 a.m. lesson from TensorWave’s climb past 10,000 GPUs appeared first on The New Stack .",
+          "published": "Thu, 10 Dec 2026 18:49:37 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Live-Blog aus Magdeburg: AfD-Regierung steht fest",
+          "link": "https://netzpolitik.org/2026/live-blog-aus-magdeburg-afd-regierung-steht-fest/",
+          "summary": "Drohende Eskalation nahe der Staatskanzlei in Magdeburg. Heute wurde das erste Mal seit 1945 eine rechtsextreme Landesregierung vereidigt. Wir waren mit zwei Reporter:innen in Magdeburg und haben den Tag mit einem Live-Blog begleitet.",
+          "published": "Tue, 08 Dec 2026 05:31:01 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Reaktionsschnell ins All: Bund vergibt Aufträge für vier Schutz-Satelliten",
+          "link": "https://www.heise.de/news/Reaktionsschnell-ins-All-Bund-vergibt-Auftraege-fuer-vier-Schutz-Satelliten-11558601.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Bundesregierung und DLR wollen zeigen, dass Satelliten kurzfristig gebaut, gestartet und im Orbit betrieben werden können.",
+          "published": "2026-12-12T19:03:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Schwarz-Rot schleift den Datenschutz – zu Lasten der Bürger",
+          "link": "https://www.heise.de/meinung/Schwarz-Rot-schleift-den-Datenschutz-zu-Lasten-der-Buerger-11558318.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Was die Bundesregierung als Modernisierung im Interesse der Wirtschaft bezeichnet, schleift den Datenschutz zu Lasten der Bürger, analysiert Joerg Heidrich.",
+          "published": "2026-12-11T19:35:00+01:00",
+          "source": "heise online News"
+        }
+      ],
+      "summary": "(5 Beitraege zu DevOps & Test-Automatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Öffentliche Verwaltung: Bund weicht rechtliche Hürden für KI-Einsatz auf",
+        "The 4 a.m. lesson from TensorWave’s climb past 10,000 GPUs",
+        "Live-Blog aus Magdeburg: AfD-Regierung steht fest"
+      ]
+    },
+    {
+      "id": "agile-ux",
+      "name": "Agile Methoden & UX/UI",
+      "items": [
+        {
+          "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
+          "link": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
+          "summary": "Rivian’s UI/UX impresses me, but life without CarPlay may have a cost.",
+          "published": "Fri, 11 Dec 2026 18:13:47 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Sachsen-Anhalt: Gelassenheit ist keine Option",
+          "link": "https://netzpolitik.org/2026/sachsen-anhalt-gelassenheit-ist-keine-option/",
+          "summary": "Überall in Deutschland haben Menschen gegen die Wahl Siegmunds zum Ministerpräsidenten protestiert, hier in Aachen. – Alle Rechte vorbehalten: IMAGO / STEINSIEK.CH Die AfD stellt erstmals einen Ministerpräsidenten. Was nun? Es gibt viele Möglichkeiten, sich für die Demokratie zu engagieren. Die Zeit für Gelassenheit und Normalität, wie sie Friedrich Merz ausruft, ist lange vorbei. Jetzt liegt es an der Zivilgesellschaft. Ein Kommentar.",
+          "published": "Wed, 09 Dec 2026 11:21:31 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Jubiläum: Apple soll neue Luxusklasse oberhalb der Pro-iPhones planen",
+          "link": "https://www.golem.de/news/jubilaeum-apple-soll-neue-luxusklasse-oberhalb-der-pro-iphones-planen-2612-216309.html",
+          "summary": "Wer das tollste iPhone möchte, muss 2027 wohl noch mehr Geld ausgeben: Apple soll zwei besonders aufwendige Jubiläumsmodelle planen. ( iPhone , Smartphone )",
+          "published": "2026-12-12T10:43:11+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "Freestep: Maus aus dem 3D-Drucker wird mit Zehen gesteuert",
+          "link": "https://www.golem.de/news/freestep-maus-aus-dem-3d-drucker-wird-mit-zehen-gesteuert-2612-216290.html",
+          "summary": "Ein Bastler hat eine Maus entworfen, die sich nur mit dem Fuß bedienen lässt. Gedacht ist sie für Menschen mit eingeschränkter Handmotorik. ( Barrierefreiheit , 3D-Drucker )",
+          "published": "2026-12-11T14:17:01+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "Auch unter Android: Uralte Lücken im TCP/IP-Stack von Linux verleihen Root-Zugriff",
+          "link": "https://www.golem.de/news/auch-unter-android-uralte-luecken-im-tcp-ip-stack-von-linux-verleihen-root-zugriff-2612-216282.html",
+          "summary": "Zwei mindestens seit 2005 bestehende Lücken im Linux-Kernel ermöglichen Rechteausweitungen. Auch das Rooten von Android-Geräten soll damit gelingen. ( Sicherheitslücke , Ubuntu )",
+          "published": "2026-12-11T13:17:04+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(5 Beitraege zu Agile Methoden & UX/UI im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Why I didn’t miss CarPlay while driving the Rivian R2",
+        "Sachsen-Anhalt: Gelassenheit ist keine Option",
+        "Jubiläum: Apple soll neue Luxusklasse oberhalb der Pro-iPhones planen"
+      ]
+    },
+    {
+      "id": "gen-ai",
+      "name": "Generative KI & LLMs",
+      "items": [
+        {
+          "title": "Nvidia will einen Chief Compliance Officer einstellen: Kommt dieser Schritt zu spät?",
+          "link": "https://t3n.de/news/nvidia-will-einen-chief-compliance-officer-einstellen-kommt-dieser-schritt-zu-spaet-1778409/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Bisher hat der Chiphersteller auf die Position verzichtet und Expert:innen stellen sich die Frage: Warum eigentlich? Jetzt versucht Nvidia, schnell eine passende Person zu finden, um weiteren Schaden abzuwenden. weiterlesen auf t3n.de",
+          "published": "Sat, 12 Dec 2026 18:46:27 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "You deleted the document. Why is your RAG assistant still quoting it?",
+          "link": "https://thenewstack.io/rag-failures-database-problems/",
+          "summary": "When a RAG assistant gives a confident, wrong answer, the first instinct is to blame the model. Teams swap in The post You deleted the document. Why is your RAG assistant still quoting it? appeared first on The New Stack .",
+          "published": "Sat, 12 Dec 2026 16:20:00 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "OpenAI’s new coding agent is nearly 70% more likely to ignore warnings in tests",
+          "link": "https://thenewstack.io/astra-ignores-stop-warnings/",
+          "summary": "OpenAI&#8217;s newest coding model is better at pushing through obstacles to finish a job, but the company&#8217;s own evaluations show The post OpenAI&#8217;s new coding agent is nearly 70% more likely to ignore warnings in tests appeared first on The New Stack .",
+          "published": "Sat, 12 Dec 2026 15:30:00 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "ChatGPT bleibt in China gesperrt – OpenAI gründet dort trotzdem eine Firma",
+          "link": "https://t3n.de/news/openai-china-tochter-shanghai-hardware-1778404/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "OpenAI hält seine KI-Dienste seit Jahren von einem der größten Märkte der Welt fern und wirbt in Washington für noch mehr Abstand. Ein Eintrag in einem Firmenregister zeigt jetzt, dass diese Linie an einer Stelle endet. weiterlesen auf t3n.de",
+          "published": "Sat, 12 Dec 2026 16:28:02 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Laufen mit Claude und Strava: Wie gut ist ein KI-Trainer, der jeden deiner Kilometer kennt?",
+          "link": "https://t3n.de/news/claude-strava-ki-trainingsplan-halbmarathon-1776722/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Unser Autor wollte seine Bestzeit im Halbmarathon verbessern und griff dafür auf einen von Claude generierten Trainingsplan und die Daten von Strava zurück. Wie weiterlesen auf t3n.de",
+          "published": "Sat, 12 Dec 2026 16:05:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "„Bitte nicht das Übliche“: So helfen dir ChatGPT und Co. das perfekte Weihnachtsgeschenk zu finden",
+          "link": "https://t3n.de/news/bitte-nicht-das-uebliche-so-helfen-dir-chatgpt-und-co-das-perfekte-weihnachtsgeschenk-zu-finden-1778388/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Die Suche nach Informationen zählt zu den häufigsten Anwendungsfällen von Chatbots. Dazu zählt auch die Suche nach Geschenken. Welche Fehler dabei vermieden werden sollten, zeigt eine aktuelle Analyse. weiterlesen auf t3n.de",
+          "published": "Sat, 12 Dec 2026 11:42:32 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Nano Banana 3: Googles Bild-KI bearbeitet jetzt einzelne Bildelemente",
+          "link": "https://t3n.de/news/nano-banana-3-google-gemini-bild-ki-1777522/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Google hat eine neue Version seiner Bild-KI veröffentlicht. Nano Banana 3 kommt erneut direkt in Gemini zum Einsatz und soll im Vergleich mit dem Vorgänger noch präziser arbeiten. Welche Verbesserungen auf Nutzer:innen warten. weiterlesen auf t3n.de",
+          "published": "Sat, 12 Dec 2026 11:00:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
+          "link": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "At November KubeCon, Cloudsmith announced an AI Skills registry that hosts, caches, and governs agent skills and Claude plugins as versioned package types. The feature lets platform teams proxy trusted GitHub repositories. By Claudio Masolo",
+          "published": "Sat, 12 Dec 2026 09:30:00 GMT",
+          "source": "InfoQ"
+        }
+      ],
+      "summary": "(8 Beitraege zu Generative KI & LLMs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Nvidia will einen Chief Compliance Officer einstellen: Kommt dieser Schritt zu spät?",
+        "You deleted the document. Why is your RAG assistant still quoting it?",
+        "OpenAI’s new coding agent is nearly 70% more likely to ignore warnings in tests"
+      ]
+    },
+    {
+      "id": "regulierung",
+      "name": "EU-Tech-Regulierung",
+      "items": [
+        {
+          "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+          "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+          "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors [&#8230;]",
+          "published": "2026-12-12T13:00:00-05:00",
+          "source": "The Verge"
+        },
+        {
+          "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+          "link": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+          "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The smartest thing TE did, though, was avoid pitching the [&#8230;]",
+          "published": "2026-12-12T09:00:00-05:00",
+          "source": "The Verge"
+        }
+      ],
+      "summary": "(2 Beitraege zu EU-Tech-Regulierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "I tested a bunch of Switch 2 screen protectors, and these are the best",
+        "Teenage Engineering’s KO-Amp is almost a knockout"
+      ]
+    },
+    {
+      "id": "observability",
+      "name": "Observability",
+      "items": [
+        {
+          "title": "Datadog gibt seinen Connection-Pooler für PostgreSQL als Open Source frei",
+          "link": "https://www.heise.de/news/Datadog-gibt-seinen-Connection-Pooler-fuer-PostgreSQL-als-Open-Source-frei-11554887.html",
+          "summary": "Der in Go geschriebene Proxy vereint Connection Pooling und Lese-Routing für PostgreSQL. Bei Datadog hat er PgBouncer, HAProxy und Envoy abgelöst.",
+          "published": "2026-12-09T15:05:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(1 Beitraege zu Observability im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Datadog gibt seinen Connection-Pooler für PostgreSQL als Open Source frei"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "name": "Open Source & Software Supply Chain",
+      "items": [
+        {
+          "title": "Solarzellen am Elektroauto: 20 Kilometer pro Tag simuliert, aber nur 2,8 gemessen",
+          "link": "https://t3n.de/news/solarzellen-elektroauto-reichweite-test-1778407/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Solarzellen auf dem Autodach sollen Elektroautos seit Jahren unabhängiger von der Ladesäule machen. Ein Forschungsteam aus China hat nun eine neue Zellgeneration monatelang im Alltag getestet – mit zwei sehr unterschiedlichen Zahlen als Ergebnis. weiterlesen auf t3n.de",
+          "published": "Sat, 12 Dec 2026 18:31:13 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Zurück zu Stift und Papier: Wie ein Cyberangriff bei Woolworths ganze Lieferketten ausbremst",
+          "link": "https://t3n.de/news/woolworths-cyberangriff-australien-lieferketten-1778395/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Im November beriet ein australischer Handelskonzern in Sydney noch darüber, wie sich Firmen vor digitalen Angriffen schützen. Wenige Wochen später muss dasselbe Unternehmen mitten im Weihnachtsgeschäft zentrale Teile seiner eigenen Technik abschalten. weiterlesen auf t3n.de",
+          "published": "Sat, 12 Dec 2026 14:49:07 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Schlechtes WLAN trotz Fritzbox? Mit diesen Apps verbesserst du den Empfang",
+          "link": "https://t3n.de/news/schlechtes-wlan-trotz-fritzbox-mit-diesen-apps-verbesserst-du-den-empfang-1777546/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Mit den Fritz-Apps gibt es mehrere praktische Anwendungen, um mögliche Fehlerquellen im Heimnetzwerk aufzuspüren. Wie Fritzbox-User:innen diese Features richtig weiterlesen auf t3n.de",
+          "published": "Sat, 12 Dec 2026 13:00:47 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "KW 50: Die Woche, in der ich mich sehr erschrocken habe",
+          "link": "https://netzpolitik.org/2026/kw-50-die-woche-in-der-ich-mich-sehr-erschrocken-habe/",
+          "summary": "– : Fraktal, generiert mit MandelBrowser von Tomasz Śmigielski Die 50. Kalenderwoche geht zu Ende. Wir haben 19 neue Texte mit insgesamt 158.836 Zeichen veröffentlicht. Willkommen zum netzpolitischen Wochenrückblick.",
+          "published": "Sat, 12 Dec 2026 08:39:45 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Windows 11: So löst Microsoft ein Jahrzehnte altes Explorer-Problem",
+          "link": "https://t3n.de/news/windows-11-datei-explorer-blockierende-apps-anzeigen-1777241/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Wer in Windows 11 einen Ordner bearbeiten wollte, scheiterte oft an der Fehlermeldung, dass dieser aktuell von einer App verwendet wird. Welche das war, blieb offen. Das soll sich mit einem Update endlich ändern. weiterlesen auf t3n.de",
+          "published": "Sat, 12 Dec 2026 06:35:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "C++26 Draft Reopened Over Contracts Objections, Now Finalized Again",
+          "link": "https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "For the first time in C++ history, the C++ 26 draft, finalized last March, lost the national-body ballot and was sent back to theISO committee for further review. Most objections were centered on Contracts, which former C++ ISO committee chair Herb Sutter describes as \"the most controversial feature in C++26\". By Sergio De Simone",
+          "published": "Fri, 11 Dec 2026 22:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Canva Adds Adaptive Backpressure to Queue Workers to Limit Dependency Overload",
+          "link": "https://www.infoq.com/news/2026/12/canva-worker-backpressure/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Canva introduced Worker Backpressure, which adjusts queue worker concurrency based on processing failures. Integrated into its shared queue library, it reduces pressure on unhealthy dependencies without an external coordinator. During a 32.5-hour sustained overload, workers completed 63.3 million messages while 1.8 million processing attempts failed, with just 22 reaching the Dead Letter Queue. By Leela Kumili",
+          "published": "Fri, 11 Dec 2026 16:19:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Why curated and hardened container images must be part of the software supply chain",
+          "link": "https://thenewstack.io/curated-hardened-container-images/",
+          "summary": "Modern software security has a scale problem, in addition to a visibility problem. Organizations today scan container images and find The post Why curated and hardened container images must be part of the software supply chain appeared first on The New Stack .",
+          "published": "Fri, 11 Dec 2026 14:30:00 +0000",
+          "source": "The New Stack"
+        }
+      ],
+      "summary": "(8 Beitraege zu Open Source & Software Supply Chain im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Solarzellen am Elektroauto: 20 Kilometer pro Tag simuliert, aber nur 2,8 gemessen",
+        "Zurück zu Stift und Papier: Wie ein Cyberangriff bei Woolworths ganze Lieferketten ausbremst",
+        "Schlechtes WLAN trotz Fritzbox? Mit diesen Apps verbesserst du den Empfang"
+      ]
+    }
+  ]
+}
