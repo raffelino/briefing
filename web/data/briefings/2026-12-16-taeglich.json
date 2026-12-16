@@ -1,0 +1,344 @@
+{
+  "date": "2026-12-16",
+  "mode": "taeglich",
+  "topics": [
+    {
+      "id": "bpm",
+      "name": "BPM & Prozessautomatisierung",
+      "items": [
+        {
+          "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+          "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing [&#8230;]",
+          "published": "2026-12-15T13:12:17-05:00",
+          "source": "The Verge"
+        }
+      ],
+      "summary": "(1 Beitraege zu BPM & Prozessautomatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Google’s Lyria 4 lays out a song’s structure before generating it"
+      ]
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud-Architektur & Plattformen",
+      "items": [
+        {
+          "title": "Why AWS and Hex are betting on DuckDB as AI agents drive up query costs",
+          "link": "https://thenewstack.io/hex-duckdb-agentic-analytics/",
+          "summary": "Hex CEO and co-founder Barry McCardel explains how an agent-native architecture, DuckDB, and AWS infrastructure are making AI-powered data analytics faster, less expensive and more accessible. The post Why AWS and Hex are betting on DuckDB as AI agents drive up query costs appeared first on The New Stack .",
+          "published": "Wed, 16 Dec 2026 00:00:40 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "“The age of outcome engineering”: Cognition gives Devin Bots KPIs and budgets",
+          "link": "https://thenewstack.io/cognition-devin-outcomes-budgets/",
+          "summary": "How do you let an AI agent work autonomously for weeks without it losing sight of its goal or running The post &#8220;The age of outcome engineering&#8221;: Cognition gives Devin Bots KPIs and budgets appeared first on The New Stack .",
+          "published": "Tue, 15 Dec 2026 16:13:54 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "AWS Previews Aurora PostgreSQL Integration with S3 Tables",
+          "link": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "AWS has introduced a fully managed integration between Amazon Aurora PostgreSQL and Amazon S3 Tables currently in preview. It continuously replicates data from Aurora PostgreSQL to S3 Tables in the open Apache Iceberg format, eliminating the need for developers to build and maintain their own data pipelines. By Sergio De Simone",
+          "published": "Tue, 15 Dec 2026 10:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Azure DevOps Integration Arrives in the GitHub Copilot App",
+          "link": "https://www.infoq.com/news/2026/12/azure-devops-copilot/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Microsoft has announced the public preview of Azure DevOps integration in the GitHub Copilot app, extending the coding agents in GitHub's desktop application to teams whose repositories live in Azure Repos. The integration lets agent sessions work directly with Azure DevOps repositories, covering branch creation, code changes, commits and pull requests. By Matt Saunders",
+          "published": "Tue, 15 Dec 2026 09:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Kleinbetrieb, kurze Betriebszugehörigkeit, falsches Thema: Woran der Bildungsurlaub scheitern kann",
+          "link": "https://t3n.de/news/bildungsurlaub-regeln-bundeslaender-1777380/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Wer Bildungsurlaub beantragen will, für den gelten, je nach Bundesland, verschiedene Gesetze. Rechtsanwalt Peter Körlings erklärt, wo die Fallstricke hier liege weiterlesen auf t3n.de",
+          "published": "Tue, 15 Dec 2026 07:30:08 +0100",
+          "source": "t3n.de - News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Cloud-Architektur & Plattformen im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Why AWS and Hex are betting on DuckDB as AI agents drive up query costs",
+        "“The age of outcome engineering”: Cognition gives Devin Bots KPIs and budgets",
+        "AWS Previews Aurora PostgreSQL Integration with S3 Tables"
+      ]
+    },
+    {
+      "id": "software-architektur",
+      "name": "Software-Architektur & Java",
+      "items": [
+        {
+          "title": "OpenCode wants to stop AI coding agents from rewriting the same code over and over",
+          "link": "https://thenewstack.io/opencode-persistent-javascript-repl/",
+          "summary": "An AI coding agent working through a stubborn bug can end up writing the same JavaScript helper several times during The post OpenCode wants to stop AI coding agents from rewriting the same code over and over appeared first on The New Stack .",
+          "published": "Mon, 14 Dec 2026 22:01:27 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Eclipse IDE 2026-12: Java 27, Record-Refactoring und besseres JUnit-Tooling",
+          "link": "https://www.heise.de/news/Eclipse-IDE-2026-12-Java-27-Record-Refactoring-und-besseres-JUnit-Tooling-11556024.html",
+          "summary": "Das Release der Open-Source-IDE bringt neue Java-Codehelfer, Verbesserungen beim Testen mit JUnit sowie beim Arbeiten mit Git-Submodulen und XML-Dateien.",
+          "published": "2026-12-10T13:09:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(2 Beitraege zu Software-Architektur & Java im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "OpenCode wants to stop AI coding agents from rewriting the same code over and over",
+        "Eclipse IDE 2026-12: Java 27, Record-Refactoring und besseres JUnit-Tooling"
+      ]
+    },
+    {
+      "id": "it-security",
+      "name": "IT-Sicherheit & Security by Design",
+      "items": [
+        {
+          "title": "Angreifer fälschten über 100 Marken durch Exchange-Online-Spoofing-Lücke",
+          "link": "https://www.heise.de/news/Angreifer-faelschten-ueber-100-Marken-durch-Exchange-Online-Spoofing-Luecke-11561019.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Seit Oktober lief eine Phishing-Kampagne, die mehr als 100 Marken gefälscht hat. Das gelang durch eine Exchange-Online-Schwachstelle.",
+          "published": "2026-12-15T10:56:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Android 18 soll kontaktloses Bezahlen sicherer machen",
+          "link": "https://www.heise.de/news/Android-18-soll-kontaktloses-Bezahlen-sicherer-machen-11559908.html",
+          "summary": "Android 18 soll beim kontaktlosen Bezahlen sicherer werden. Google baut einen Schutz gegen NFC-Relay-Phishing-Angriffe ein.",
+          "published": "2026-12-14T12:54:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "CISA warnt: Angreifer nutzen Vite-Sicherheitslücke aktiv aus",
+          "link": "https://www.heise.de/news/Vite-Kritische-Luecke-im-Dev-Server-attackiert-11558937.html",
+          "summary": "Angreifer nutzen eine Schwachstelle im Build-Tool Vite aus, um Code auszuführen. Nur ins Netz freigegebene Dev-Server sind betroffen.",
+          "published": "2026-12-14T07:11:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(3 Beitraege zu IT-Sicherheit & Security by Design im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Angreifer fälschten über 100 Marken durch Exchange-Online-Spoofing-Lücke",
+        "Android 18 soll kontaktloses Bezahlen sicherer machen",
+        "CISA warnt: Angreifer nutzen Vite-Sicherheitslücke aktiv aus"
+      ]
+    },
+    {
+      "id": "devops-test",
+      "name": "DevOps & Test-Automatisierung",
+      "items": [
+        {
+          "title": "Neues aus dem Fernsehrat (116): Alle zusammen gegen den Faschismus",
+          "link": "https://netzpolitik.org/2026/neues-aus-dem-fernsehrat-116-alle-zusammen-gegen-den-faschismus/",
+          "summary": "Wie gehen die Gremien des öffentlich-rechtlichen Rundfunks mit der neuen AfD-Landesregierung um? – : Linda Deutsch/ZDF Der öffentlich-rechtliche Rundfunk ist der AfD ein Dorn im Auge. In Sachsen-Anhalt will sie nun als eine der ersten Amtshandlungen die Medienstaatsverträge kündigen. Höchste Zeit, sich auch im ZDF mit dem Schutz vor den Angriffen Rechtsextremer zu beschäftigen.",
+          "published": "Tue, 15 Dec 2026 14:58:53 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Archiv der Jugendkulturen vor dem Aus: „Uns brechen hier die wichtigsten Säulen weg“",
+          "link": "https://netzpolitik.org/2026/archiv-der-jugendkulturen-vor-dem-aus-uns-brechen-hier-die-wichtigsten-saeulen-weg/",
+          "summary": "Gabriele Rohmann hat das Archiv der Jugendkulturen mitgegründet, nun weiß sie nicht, woher das Geld für das nächste Jahr kommen soll. – Alle Rechte vorbehalten: Florian Schwarz Das Archiv der Jugendkulturen in Berlin bringt jungen Menschen bei, wie sie sich gegen Hass im Netz wehren. Die Förderung fürs nächste Jahr hat das Familienministerium unter Karin Prien (CDU) gestrichen. „Zu sagen, dass es mir das Herz herausreißt, ist keine Übertreibung“, sagt Co-Leiterin Gabriele Rohman bei einem Besuch vor Ort.",
+          "published": "Tue, 15 Dec 2026 10:57:31 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "i-Kfz-App ist bereit für den digitalen Führerschein",
+          "link": "https://www.heise.de/news/i-Kfz-App-ist-bereit-fuer-den-digitalen-Fuehrerschein-11562136.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Am Mittwoch will die Bundesregierung den digitalen Führerschein offiziell vorstellen, die i-Kfz-App ist jetzt schon so weit.",
+          "published": "2026-12-15T18:51:00+01:00",
+          "source": "heise online News"
+        }
+      ],
+      "summary": "(3 Beitraege zu DevOps & Test-Automatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Neues aus dem Fernsehrat (116): Alle zusammen gegen den Faschismus",
+        "Archiv der Jugendkulturen vor dem Aus: „Uns brechen hier die wichtigsten Säulen weg“",
+        "i-Kfz-App ist bereit für den digitalen Führerschein"
+      ]
+    },
+    {
+      "id": "agile-ux",
+      "name": "Agile Methoden & UX/UI",
+      "items": [
+        {
+          "title": "AI rewrote legacy code and passed 4,339 tests — but the job wasn’t done",
+          "link": "https://thenewstack.io/ai-agents-rust-migration/",
+          "summary": "When autonomous software development company Blitzy rewrote the Linux Bluetooth stack, BlueZ, from C to Rust, 4,339 tests passed without The post AI rewrote legacy code and passed 4,339 tests — but the job wasn&#8217;t done appeared first on The New Stack .",
+          "published": "Tue, 15 Dec 2026 22:21:04 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Wie moderne Videokreatoren einfache Ideen in professionelle Inhalte verwandeln",
+          "link": "https://t3n.de/news/videos-erstellen-tipps-anfaenger-1778700/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Videos gehören heute zu den wichtigsten Kommunikationsmitteln im Internet. Ob Social-Media-Beiträge, Lernvideos, Produktpräsentationen oder persönliche Geschichten – Videos vermitteln Informationen auf anschauliche und verständliche Weise. Mit einem modernen Video Creator können auch Anfänger ansprechende Inhalte erstellen, ohne teure Software oder umfangreiche technische Kenntnisse zu benötigen. weiterlesen auf t3n.de",
+          "published": "Tue, 15 Dec 2026 13:30:32 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Android-Apps auf macOS und Linux: Neues Google-Tool braucht keinen Emulator mehr",
+          "link": "https://t3n.de/news/android-apps-auf-mac-google-1778720/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Mit „apksim“ lassen sich Android-Apps direkt unter macOS starten – ohne Emulator, ohne virtuelle Maschine. Wie das funktioniert. weiterlesen auf t3n.de",
+          "published": "Tue, 15 Dec 2026 13:05:24 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "apksim: Google-Tool führt Android-Apps auf macOS oder Linux ohne Emulation aus",
+          "link": "https://www.heise.de/news/Google-testet-Android-App-Simulator-ohne-Emulator-fuer-macOS-und-Linux-11560959.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Mit dem Google-Tool apksim lassen sich Android-Apps auf macOS und Linux ohne Emulator ausführen. Es richtet sich an Entwickler – offiziell ist es noch nicht.",
+          "published": "2026-12-15T10:11:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "apksim: Google-Tool führt Android-Apps auf macOS oder Linux ohne Emulation aus",
+          "link": "https://www.heise.de/news/Google-testet-Android-App-Simulator-ohne-Emulator-fuer-macOS-und-Linux-11560959.html",
+          "summary": "Mit dem Google-Tool apksim lassen sich Android-Apps auf macOS und Linux ohne Emulator ausführen. Es richtet sich an Entwickler – offiziell ist es noch nicht.",
+          "published": "2026-12-15T09:11:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Agile Methoden & UX/UI im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "AI rewrote legacy code and passed 4,339 tests — but the job wasn’t done",
+        "Wie moderne Videokreatoren einfache Ideen in professionelle Inhalte verwandeln",
+        "Android-Apps auf macOS und Linux: Neues Google-Tool braucht keinen Emulator mehr"
+      ]
+    },
+    {
+      "id": "gen-ai",
+      "name": "Generative KI & LLMs",
+      "items": [
+        {
+          "title": "GitHub cooks up Noodles, a shared workspace for developers and their coding agents",
+          "link": "https://thenewstack.io/github-noodles-coding-agents/",
+          "summary": "GitHub has announced a new collaboration tool that promises to help software development teams and their AI coding agents plan The post GitHub cooks up Noodles, a shared workspace for developers and their coding agents appeared first on The New Stack .",
+          "published": "Tue, 15 Dec 2026 19:30:23 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Groundcover wants to make debugging production issues a multiplayer experience",
+          "link": "https://thenewstack.io/groundcover-ai-agents-observability/",
+          "summary": "Groundcover co-founder and CEO Shahar Azulay explains how the company's new Investigations product brings engineers and AI agents together using observability to troubleshoot production issues and lay the groundwork for autonomous software operations. The post Groundcover wants to make debugging production issues a multiplayer experience appeared first on The New Stack .",
+          "published": "Tue, 15 Dec 2026 18:45:41 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Factory’s mobile app has no human owner — a fleet of AI agents runs it instead",
+          "link": "https://thenewstack.io/factory-workstreams-coding-agents/",
+          "summary": "Factory is rolling out Workstreams, the successor to the one-shot Missions model it shipped in January. The persistent, model-agnostic harness The post Factory&#8217;s mobile app has no human owner — a fleet of AI agents runs it instead appeared first on The New Stack .",
+          "published": "Tue, 15 Dec 2026 18:00:00 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Nvidia’s new Nemotron decision model gives AI agents two modes to choose from",
+          "link": "https://thenewstack.io/nvidia-nemotron-decision-model/",
+          "summary": "Nvidia on Tuesday launched Nemotron 3.5 Decision, a new open decision model based on Mistral that aims to be small The post Nvidia&#8217;s new Nemotron decision model gives AI agents two modes to choose from appeared first on The New Stack .",
+          "published": "Tue, 15 Dec 2026 16:20:57 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Ops agents have arrived. The operating model hasn’t.",
+          "link": "https://thenewstack.io/multicloud-ai-ops-agents/",
+          "summary": "During my 14 years building developer platforms and eCommerce services at eBay and Amazon, the most costly outages were rarely The post Ops agents have arrived. The operating model hasn&#8217;t. appeared first on The New Stack .",
+          "published": "Tue, 15 Dec 2026 16:20:18 +0000",
+          "source": "The New Stack"
+        }
+      ],
+      "summary": "(5 Beitraege zu Generative KI & LLMs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "GitHub cooks up Noodles, a shared workspace for developers and their coding agents",
+        "Groundcover wants to make debugging production issues a multiplayer experience",
+        "Factory’s mobile app has no human owner — a fleet of AI agents runs it instead"
+      ]
+    },
+    {
+      "id": "regulierung",
+      "name": "EU-Tech-Regulierung",
+      "items": [
+        {
+          "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+          "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+          "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+          "published": "Tue, 15 Dec 2026 18:49:20 +0000",
+          "source": "Ars Technica"
+        }
+      ],
+      "summary": "(1 Beitraege zu EU-Tech-Regulierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers"
+      ]
+    },
+    {
+      "id": "observability",
+      "name": "Observability",
+      "items": [
+        {
+          "title": "200X lower write delays: Why tiket.com replaced Postgres with ScyllaDB",
+          "link": "https://thenewstack.io/tiket-postgres-scylladb-migration/",
+          "summary": "Behind all the hotels and flights that you book online, there&#8217;s a data layer processing billions of rows of dynamic The post 200X lower write delays: Why tiket.com replaced Postgres with ScyllaDB appeared first on The New Stack .",
+          "published": "Tue, 15 Dec 2026 14:30:00 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Datadog gibt seinen Connection-Pooler für PostgreSQL als Open Source frei",
+          "link": "https://www.heise.de/news/Datadog-gibt-seinen-Connection-Pooler-fuer-PostgreSQL-als-Open-Source-frei-11554887.html",
+          "summary": "Der in Go geschriebene Proxy vereint Connection Pooling und Lese-Routing für PostgreSQL. Bei Datadog hat er PgBouncer, HAProxy und Envoy abgelöst.",
+          "published": "2026-12-09T15:05:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(2 Beitraege zu Observability im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "200X lower write delays: Why tiket.com replaced Postgres with ScyllaDB",
+        "Datadog gibt seinen Connection-Pooler für PostgreSQL als Open Source frei"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "name": "Open Source & Software Supply Chain",
+      "items": [
+        {
+          "title": "Windows 11: Diese PCs unterstützen bald keine neuen Versionen mehr",
+          "link": "https://t3n.de/news/windows-11-pcs-keine-neuen-versionen-support-1778769/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Windows 11 setzt seit jeher Mainboards mit UEFI voraus. Bislang konnte man diese Anforderung aber umgehen und das System auch im Legacy-BIOS starten. Das soll ab 2027 nicht mehr funktionieren. weiterlesen auf t3n.de",
+          "published": "Tue, 15 Dec 2026 15:23:13 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Saturn verschwindet fast komplett aus deutschen Innenstädten – wie es mit der Marke weitergehen soll",
+          "link": "https://t3n.de/news/saturn-verschwindet-fast-komplett-aus-deutschen-innenstaedten-wie-es-mit-der-marke-weitergehen-soll-1778694/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Vor Jahren gab es mal mehr als 150 Saturn-Filialen in Deutschland. Ganz verschwinden soll die Marke aber nicht. Was der Mutterkonzern plant und was sich nach der Übernahme von JD.com ändern soll. weiterlesen auf t3n.de",
+          "published": "Tue, 15 Dec 2026 11:00:12 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Kaspersky warnt: Malware auf 220.000 Android-Geräten vorinstalliert",
+          "link": "https://t3n.de/news/kaspersky-malware-220-000-android-smartphones-vorinstalliert-1778662/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Schlechte Nachrichten für Android-User:innen zum Jahresende: Im Jahr 2026 ist die Anzahl der Geräte mit vorinstallierter Malware stark gestiegen. Eine Schadsoftware namens Keenadu war alleine für über 220.000 Fälle verantwortlich. weiterlesen auf t3n.de",
+          "published": "Tue, 15 Dec 2026 10:20:17 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "FritzOS 8.50 und 8.51: Was dir die Updates bringen",
+          "link": "https://t3n.de/news/fritzos-8-50-8-51-update-fritzbox-repeater-1767411/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Weitere Router, Repeater und Mesh-Sets bekommen von Fritz ein Update spendiert. Damit werden Fritzboxen und Co. auf FritzOS 8.50 und 8.51 angehoben. Was in der Aktualisierung steckt. weiterlesen auf t3n.de",
+          "published": "Tue, 15 Dec 2026 08:30:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "UN-Klimakonferenz: KI soll Teil der Klimalösung werden",
+          "link": "https://netzpolitik.org/2026/un-klimakonferenz-ki-soll-teil-der-klimaloesung-werden/",
+          "summary": "Klare Ansage auf dem Veranstaltungsgelände der UN-Klimakonferenz COP31 – CC-BY-NC-SA 4.0 : Aljoscha Hartmann Eine Abschlusserklärung der UN-Klimakonferenz scheiterte. Doch einige Staaten sowie Unternehmen unterzeichneten den auf der COP31 vorgestellten „Antalya AI Pledge“. Der KI-Boom ist damit in den Debatten der internationalen Klimapolitik angekommen.",
+          "published": "Tue, 15 Dec 2026 07:17:15 +0000",
+          "source": "netzpolitik.org"
+        }
+      ],
+      "summary": "(5 Beitraege zu Open Source & Software Supply Chain im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Windows 11: Diese PCs unterstützen bald keine neuen Versionen mehr",
+        "Saturn verschwindet fast komplett aus deutschen Innenstädten – wie es mit der Marke weitergehen soll",
+        "Kaspersky warnt: Malware auf 220.000 Android-Geräten vorinstalliert"
+      ]
+    }
+  ]
+}
