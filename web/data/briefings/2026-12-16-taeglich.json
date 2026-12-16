@@ -3,26 +3,23 @@
   "mode": "taeglich",
   "topics": [
     {
-      "id": "bpm",
-      "name": "BPM & Prozessautomatisierung",
-      "items": [
-        {
-          "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-          "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing [&#8230;]",
-          "published": "2026-12-15T13:12:17-05:00",
-          "source": "The Verge"
-        }
-      ],
-      "summary": "(1 Beitraege zu BPM & Prozessautomatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
-      "highlights": [
-        "Google’s Lyria 4 lays out a song’s structure before generating it"
-      ]
-    },
-    {
       "id": "cloud",
       "name": "Cloud-Architektur & Plattformen",
       "items": [
+        {
+          "title": "Leuchtturmprojekt „d-you“: Experten warnen vor Gefahren durch KI und Quantencomputer",
+          "link": "https://t3n.de/news/d-you-gefahren-ki-quantencomputer-1778856/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Anfang Januar 2027 soll die digitale Brieftasche „d-you“ deutschlandweit starten. Doch die jüngsten Berichte über neue Fähigkeiten von KI-Modellen beunruhigen Expert:innen. Wackelt jetzt das Leuchtturmprojekt von Digitalminister Wildberger? weiterlesen auf t3n.de",
+          "published": "Wed, 16 Dec 2026 12:15:39 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "AWS Assurance Automates Audit Evidence Across Accounts and AI Agents",
+          "link": "https://www.infoq.com/news/2026/12/aws-assurance-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "AWS has made AWS Assurance generally available, an AI-powered service that continuously collects audit evidence and maps it to more than 15 frameworks, including SOC 2 and FedRAMP. It scans Bedrock AgentCore agents, exposes an MCP server, and bills per Assurance Processing Unit, arriving months after Audit Manager entered maintenance mode. By Steef-Jan Wiggers",
+          "published": "Wed, 16 Dec 2026 08:47:00 GMT",
+          "source": "InfoQ"
+        },
         {
           "title": "Why AWS and Hex are betting on DuckDB as AI agents drive up query costs",
           "link": "https://thenewstack.io/hex-duckdb-agentic-analytics/",
@@ -43,27 +40,13 @@
           "summary": "AWS has introduced a fully managed integration between Amazon Aurora PostgreSQL and Amazon S3 Tables currently in preview. It continuously replicates data from Aurora PostgreSQL to S3 Tables in the open Apache Iceberg format, eliminating the need for developers to build and maintain their own data pipelines. By Sergio De Simone",
           "published": "Tue, 15 Dec 2026 10:00:00 GMT",
           "source": "InfoQ"
-        },
-        {
-          "title": "Azure DevOps Integration Arrives in the GitHub Copilot App",
-          "link": "https://www.infoq.com/news/2026/12/azure-devops-copilot/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "summary": "Microsoft has announced the public preview of Azure DevOps integration in the GitHub Copilot app, extending the coding agents in GitHub's desktop application to teams whose repositories live in Azure Repos. The integration lets agent sessions work directly with Azure DevOps repositories, covering branch creation, code changes, commits and pull requests. By Matt Saunders",
-          "published": "Tue, 15 Dec 2026 09:00:00 GMT",
-          "source": "InfoQ"
-        },
-        {
-          "title": "Kleinbetrieb, kurze Betriebszugehörigkeit, falsches Thema: Woran der Bildungsurlaub scheitern kann",
-          "link": "https://t3n.de/news/bildungsurlaub-regeln-bundeslaender-1777380/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-          "summary": "Wer Bildungsurlaub beantragen will, für den gelten, je nach Bundesland, verschiedene Gesetze. Rechtsanwalt Peter Körlings erklärt, wo die Fallstricke hier liege weiterlesen auf t3n.de",
-          "published": "Tue, 15 Dec 2026 07:30:08 +0100",
-          "source": "t3n.de - News"
         }
       ],
       "summary": "(5 Beitraege zu Cloud-Architektur & Plattformen im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
       "highlights": [
-        "Why AWS and Hex are betting on DuckDB as AI agents drive up query costs",
-        "“The age of outcome engineering”: Cognition gives Devin Bots KPIs and budgets",
-        "AWS Previews Aurora PostgreSQL Integration with S3 Tables"
+        "Leuchtturmprojekt „d-you“: Experten warnen vor Gefahren durch KI und Quantencomputer",
+        "AWS Assurance Automates Audit Evidence Across Accounts and AI Agents",
+        "Why AWS and Hex are betting on DuckDB as AI agents drive up query costs"
       ]
     },
     {
@@ -71,24 +54,24 @@
       "name": "Software-Architektur & Java",
       "items": [
         {
-          "title": "OpenCode wants to stop AI coding agents from rewriting the same code over and over",
-          "link": "https://thenewstack.io/opencode-persistent-javascript-repl/",
-          "summary": "An AI coding agent working through a stubborn bug can end up writing the same JavaScript helper several times during The post OpenCode wants to stop AI coding agents from rewriting the same code over and over appeared first on The New Stack .",
-          "published": "Mon, 14 Dec 2026 22:01:27 +0000",
-          "source": "The New Stack"
-        },
-        {
           "title": "Eclipse IDE 2026-12: Java 27, Record-Refactoring und besseres JUnit-Tooling",
           "link": "https://www.heise.de/news/Eclipse-IDE-2026-12-Java-27-Record-Refactoring-und-besseres-JUnit-Tooling-11556024.html",
           "summary": "Das Release der Open-Source-IDE bringt neue Java-Codehelfer, Verbesserungen beim Testen mit JUnit sowie beim Arbeiten mit Git-Submodulen und XML-Dateien.",
           "published": "2026-12-10T13:09:00.000Z",
           "source": "heise developer News"
+        },
+        {
+          "title": "Von Openoffice bis Virtualbox: Was Oracle kaufen, aber nicht kontrollieren kann",
+          "link": "https://www.golem.de/news/von-openoffice-bis-virtualbox-was-oracle-kaufen-aber-nicht-kontrollieren-kann-2612-216450.html",
+          "summary": "MySQL, Java, Openoffice und andere Projekte nahmen unter Oracle sehr unterschiedliche Wege. Nicht alle blieben beim Konzern. Von Mike Faust ( Open Source , MySQL )",
+          "published": "2026-12-16T14:30:02+01:00",
+          "source": "Golem.de"
         }
       ],
       "summary": "(2 Beitraege zu Software-Architektur & Java im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
       "highlights": [
-        "OpenCode wants to stop AI coding agents from rewriting the same code over and over",
-        "Eclipse IDE 2026-12: Java 27, Record-Refactoring und besseres JUnit-Tooling"
+        "Eclipse IDE 2026-12: Java 27, Record-Refactoring und besseres JUnit-Tooling",
+        "Von Openoffice bis Virtualbox: Was Oracle kaufen, aber nicht kontrollieren kann"
       ]
     },
     {
@@ -96,10 +79,17 @@
       "name": "IT-Sicherheit & Security by Design",
       "items": [
         {
-          "title": "Angreifer fälschten über 100 Marken durch Exchange-Online-Spoofing-Lücke",
-          "link": "https://www.heise.de/news/Angreifer-faelschten-ueber-100-Marken-durch-Exchange-Online-Spoofing-Luecke-11561019.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-          "summary": "Seit Oktober lief eine Phishing-Kampagne, die mehr als 100 Marken gefälscht hat. Das gelang durch eine Exchange-Online-Schwachstelle.",
-          "published": "2026-12-15T10:56:00+01:00",
+          "title": "heise-Angebot: iX-Workshop: Security Assessments mit lokaler KI durchführen",
+          "link": "https://www.heise.de/news/iX-Workshop-Security-Assessments-mit-lokaler-KI-durchfuehren-11546903.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Lokale KI für Security Assessments einsetzen, Schwachstellen technisch verifizieren, Risiken bewerten und belastbare Prüfnachweise erstellen.",
+          "published": "2026-12-16T14:00:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "„NemesIIS“: Wurm verbreitet sich auf anfälligen IIS-Servern",
+          "link": "https://www.heise.de/news/NemesIIS-Wurm-befaellt-anfaellige-IIS-Server-11562528.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Die IT-Sicherheitsforscher von Eset haben einen Wurm entdeckt, der die „NemesIIS“ genannte Sicherheitslücke in IIS-Servern ausnutzt.",
+          "published": "2026-12-16T09:58:00+01:00",
           "source": "heise online News"
         },
         {
@@ -115,13 +105,20 @@
           "summary": "Angreifer nutzen eine Schwachstelle im Build-Tool Vite aus, um Code auszuführen. Nur ins Netz freigegebene Dev-Server sind betroffen.",
           "published": "2026-12-14T07:11:00.000Z",
           "source": "heise developer News"
+        },
+        {
+          "title": "IT-Sicherheit in Kommunen: Spielerisch gegen den Ernstfall",
+          "link": "https://www.golem.de/news/it-sicherheit-in-kommunen-spielerisch-gegen-den-ernstfall-2612-216391.html",
+          "summary": "Virtuell auf den Watzmann steigen und dabei Cyberangriffe abwehren: Zwei Projekte zeigen, wie Kommunen sicherer werden. Denn noch nie mussten Kommunen so viele Cyberangriffe abwehren wie heutzutage. Ein Bericht von Gerd Mischler ( Security , Phishing )",
+          "published": "2026-12-16T09:30:03+01:00",
+          "source": "Golem.de"
         }
       ],
-      "summary": "(3 Beitraege zu IT-Sicherheit & Security by Design im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "summary": "(5 Beitraege zu IT-Sicherheit & Security by Design im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
       "highlights": [
-        "Angreifer fälschten über 100 Marken durch Exchange-Online-Spoofing-Lücke",
-        "Android 18 soll kontaktloses Bezahlen sicherer machen",
-        "CISA warnt: Angreifer nutzen Vite-Sicherheitslücke aktiv aus"
+        "heise-Angebot: iX-Workshop: Security Assessments mit lokaler KI durchführen",
+        "„NemesIIS“: Wurm verbreitet sich auf anfälligen IIS-Servern",
+        "Android 18 soll kontaktloses Bezahlen sicherer machen"
       ]
     },
     {
@@ -143,18 +140,25 @@
           "source": "netzpolitik.org"
         },
         {
-          "title": "i-Kfz-App ist bereit für den digitalen Führerschein",
-          "link": "https://www.heise.de/news/i-Kfz-App-ist-bereit-fuer-den-digitalen-Fuehrerschein-11562136.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-          "summary": "Am Mittwoch will die Bundesregierung den digitalen Führerschein offiziell vorstellen, die i-Kfz-App ist jetzt schon so weit.",
-          "published": "2026-12-15T18:51:00+01:00",
+          "title": "heise+ | Wireshark ausreizen: Automatisierung und Sicherheitsanalyse",
+          "link": "https://www.heise.de/ratgeber/Wireshark-ausreizen-Automatisierung-und-Sicherheitsanalyse-11552718.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+          "summary": "Das Netzwerk-Capture-Tool Wireshark zeigt in Workflows und Pipelines integriert seine Stärken. In der Forensik hilft es, verdächtige Muster im Netz aufzuspüren.",
+          "published": "2026-12-16T10:30:00+01:00",
           "source": "heise online News"
+        },
+        {
+          "title": "Kernfusion: Rätsel der Plasmastabilisierung in Fusionsreaktoren gelöst",
+          "link": "https://www.golem.de/news/kernfusion-raetsel-der-plasmastabilisierung-in-fusionsreaktoren-geloest-2612-216458.html",
+          "summary": "Experimente zur Energieerzeugung in Fusionskraftwerken lieferten teils paradoxe Ergebnisse. Die Erklärung könnte die praktische Nutzung ermöglichen. ( Kernfusion , Supercomputer )",
+          "published": "2026-12-16T14:46:10+01:00",
+          "source": "Golem.de"
         }
       ],
-      "summary": "(3 Beitraege zu DevOps & Test-Automatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "summary": "(4 Beitraege zu DevOps & Test-Automatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
       "highlights": [
         "Neues aus dem Fernsehrat (116): Alle zusammen gegen den Faschismus",
         "Archiv der Jugendkulturen vor dem Aus: „Uns brechen hier die wichtigsten Säulen weg“",
-        "i-Kfz-App ist bereit für den digitalen Führerschein"
+        "heise+ | Wireshark ausreizen: Automatisierung und Sicherheitsanalyse"
       ]
     },
     {
@@ -169,24 +173,17 @@
           "source": "The New Stack"
         },
         {
-          "title": "Wie moderne Videokreatoren einfache Ideen in professionelle Inhalte verwandeln",
-          "link": "https://t3n.de/news/videos-erstellen-tipps-anfaenger-1778700/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-          "summary": "Videos gehören heute zu den wichtigsten Kommunikationsmitteln im Internet. Ob Social-Media-Beiträge, Lernvideos, Produktpräsentationen oder persönliche Geschichten – Videos vermitteln Informationen auf anschauliche und verständliche Weise. Mit einem modernen Video Creator können auch Anfänger ansprechende Inhalte erstellen, ohne teure Software oder umfangreiche technische Kenntnisse zu benötigen. weiterlesen auf t3n.de",
-          "published": "Tue, 15 Dec 2026 13:30:32 +0100",
-          "source": "t3n.de - News"
+          "title": "Android Canary: Google testet App-Badges mit Zählfunktion",
+          "link": "https://www.heise.de/news/Android-Canary-2612-Notification-Badges-fuer-Apps-und-Barrierefreiheitsoptionen-11563116.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Googles Canary-Channel für Android erhält ein Update: App-Icons zeigen die Anzahl von Benachrichtigungen an, zudem gibt es neue Barrierefreiheitsoptionen.",
+          "published": "2026-12-16T12:55:00+01:00",
+          "source": "heise online News"
         },
         {
-          "title": "Android-Apps auf macOS und Linux: Neues Google-Tool braucht keinen Emulator mehr",
-          "link": "https://t3n.de/news/android-apps-auf-mac-google-1778720/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-          "summary": "Mit „apksim“ lassen sich Android-Apps direkt unter macOS starten – ohne Emulator, ohne virtuelle Maschine. Wie das funktioniert. weiterlesen auf t3n.de",
-          "published": "Tue, 15 Dec 2026 13:05:24 +0100",
-          "source": "t3n.de - News"
-        },
-        {
-          "title": "apksim: Google-Tool führt Android-Apps auf macOS oder Linux ohne Emulation aus",
-          "link": "https://www.heise.de/news/Google-testet-Android-App-Simulator-ohne-Emulator-fuer-macOS-und-Linux-11560959.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-          "summary": "Mit dem Google-Tool apksim lassen sich Android-Apps auf macOS und Linux ohne Emulator ausführen. Es richtet sich an Entwickler – offiziell ist es noch nicht.",
-          "published": "2026-12-15T10:11:00+01:00",
+          "title": "Firefox für Linux: Ein Skript für fünf Installationswege",
+          "link": "https://www.heise.de/news/Firefox-fuer-Linux-Ein-Skript-fuer-fuenf-Installationswege-11562460.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Fünf Installationswege, ein Terminalbefehl: Mozillas neues Skript wählt automatisch, wie es Firefox unter Linux installiert.",
+          "published": "2026-12-16T08:40:00+01:00",
           "source": "heise online News"
         },
         {
@@ -197,11 +194,11 @@
           "source": "heise developer News"
         }
       ],
-      "summary": "(5 Beitraege zu Agile Methoden & UX/UI im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "summary": "(4 Beitraege zu Agile Methoden & UX/UI im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
       "highlights": [
         "AI rewrote legacy code and passed 4,339 tests — but the job wasn’t done",
-        "Wie moderne Videokreatoren einfache Ideen in professionelle Inhalte verwandeln",
-        "Android-Apps auf macOS und Linux: Neues Google-Tool braucht keinen Emulator mehr"
+        "Android Canary: Google testet App-Badges mit Zählfunktion",
+        "Firefox für Linux: Ein Skript für fünf Installationswege"
       ]
     },
     {
@@ -209,46 +206,46 @@
       "name": "Generative KI & LLMs",
       "items": [
         {
-          "title": "GitHub cooks up Noodles, a shared workspace for developers and their coding agents",
-          "link": "https://thenewstack.io/github-noodles-coding-agents/",
-          "summary": "GitHub has announced a new collaboration tool that promises to help software development teams and their AI coding agents plan The post GitHub cooks up Noodles, a shared workspace for developers and their coding agents appeared first on The New Stack .",
-          "published": "Tue, 15 Dec 2026 19:30:23 +0000",
+          "title": "GPT-6.3 vs. GPT-6.2 Astra: The difference is your bill, not your code",
+          "link": "https://thenewstack.io/gpt-astra-upgrade-comparison/",
+          "summary": "GPT-6.3 Astra came out on December 11 as the follow-up to GPT-6.2 Astra, OpenAI’s previous flagship model for coding work. The post GPT-6.3 vs. GPT-6.2 Astra: The difference is your bill, not your code appeared first on The New Stack .",
+          "published": "Wed, 16 Dec 2026 15:00:00 +0000",
           "source": "The New Stack"
         },
         {
-          "title": "Groundcover wants to make debugging production issues a multiplayer experience",
-          "link": "https://thenewstack.io/groundcover-ai-agents-observability/",
-          "summary": "Groundcover co-founder and CEO Shahar Azulay explains how the company's new Investigations product brings engineers and AI agents together using observability to troubleshoot production issues and lay the groundwork for autonomous software operations. The post Groundcover wants to make debugging production issues a multiplayer experience appeared first on The New Stack .",
-          "published": "Tue, 15 Dec 2026 18:45:41 +0000",
-          "source": "The New Stack"
+          "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
+          "link": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments. It uses URI-identified channels and reducer-based state to synchronize clients, reconcile interrupted actions, and support TypeScript and Rust implementations. By Leela Kumili",
+          "published": "Wed, 16 Dec 2026 14:56:00 GMT",
+          "source": "InfoQ"
         },
         {
-          "title": "Factory’s mobile app has no human owner — a fleet of AI agents runs it instead",
-          "link": "https://thenewstack.io/factory-workstreams-coding-agents/",
-          "summary": "Factory is rolling out Workstreams, the successor to the one-shot Missions model it shipped in January. The persistent, model-agnostic harness The post Factory&#8217;s mobile app has no human owner — a fleet of AI agents runs it instead appeared first on The New Stack .",
-          "published": "Tue, 15 Dec 2026 18:00:00 +0000",
-          "source": "The New Stack"
+          "title": "Google Flow bekommt großes Update: Was der Video-Agent jetzt für dich erledigen kann",
+          "link": "https://t3n.de/news/google-flow-update-video-agent-1778915/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Google Flow soll zur Anlaufstelle für Kreative werden, die Videos erstellen und bearbeiten wollen. Dafür hat das Unternehmen ein großes Update mit neuen Features veröffentlicht. Was damit jetzt möglich ist. weiterlesen auf t3n.de",
+          "published": "Wed, 16 Dec 2026 13:53:55 +0100",
+          "source": "t3n.de - News"
         },
         {
-          "title": "Nvidia’s new Nemotron decision model gives AI agents two modes to choose from",
-          "link": "https://thenewstack.io/nvidia-nemotron-decision-model/",
-          "summary": "Nvidia on Tuesday launched Nemotron 3.5 Decision, a new open decision model based on Mistral that aims to be small The post Nvidia&#8217;s new Nemotron decision model gives AI agents two modes to choose from appeared first on The New Stack .",
-          "published": "Tue, 15 Dec 2026 16:20:57 +0000",
-          "source": "The New Stack"
+          "title": "Weihnachten unterwegs: Die Technik hinter einer Reise",
+          "link": "https://t3n.de/news/eise-technik-epass-esim-bezahlen-1778718/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Ob am Flughafen, im Mobilfunknetz oder an der Kasse: Auf Reisen verlassen wir uns auf Technologien, die wir unbemerkt mit uns tragen. Sie machen Grenzkontrollen effizienter, halten uns online und sorgen dafür, dass Zahlungen sicher funktionieren. weiterlesen auf t3n.de",
+          "published": "Wed, 16 Dec 2026 13:30:12 +0100",
+          "source": "t3n.de - News"
         },
         {
-          "title": "Ops agents have arrived. The operating model hasn’t.",
-          "link": "https://thenewstack.io/multicloud-ai-ops-agents/",
-          "summary": "During my 14 years building developer platforms and eCommerce services at eBay and Amazon, the most costly outages were rarely The post Ops agents have arrived. The operating model hasn&#8217;t. appeared first on The New Stack .",
-          "published": "Tue, 15 Dec 2026 16:20:18 +0000",
-          "source": "The New Stack"
+          "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+          "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+          "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+          "published": "Wed, 16 Dec 2026 12:15:53 +0000",
+          "source": "Ars Technica"
         }
       ],
       "summary": "(5 Beitraege zu Generative KI & LLMs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
       "highlights": [
-        "GitHub cooks up Noodles, a shared workspace for developers and their coding agents",
-        "Groundcover wants to make debugging production issues a multiplayer experience",
-        "Factory’s mobile app has no human owner — a fleet of AI agents runs it instead"
+        "GPT-6.3 vs. GPT-6.2 Astra: The difference is your bill, not your code",
+        "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
+        "Google Flow bekommt großes Update: Was der Video-Agent jetzt für dich erledigen kann"
       ]
     },
     {
@@ -261,17 +258,32 @@
           "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
           "published": "Tue, 15 Dec 2026 18:49:20 +0000",
           "source": "Ars Technica"
+        },
+        {
+          "title": "Playdate is getting a $30 price cut",
+          "link": "https://www.theverge.com/games/1057147/panic-playdate-price-cut",
+          "summary": "Panic is doing something unusual in this era of price hikes: It's making hardware cheaper. On Wednesday, the company announced that it's cutting the price of the Playdate, its quirky yellow handheld with a crank, from $229 to $199. The Playdate, after being out of stock for months, is also available to buy again in [&#8230;]",
+          "published": "2026-12-16T09:00:00-05:00",
+          "source": "The Verge"
         }
       ],
-      "summary": "(1 Beitraege zu EU-Tech-Regulierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "summary": "(2 Beitraege zu EU-Tech-Regulierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
       "highlights": [
-        "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers"
+        "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+        "Playdate is getting a $30 price cut"
       ]
     },
     {
       "id": "observability",
       "name": "Observability",
       "items": [
+        {
+          "title": "Jaeger Previews AI-Assisted Troubleshooting for OpenTelemetry Traces",
+          "link": "https://www.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Jaeger, the CNCF-graduated distributed tracing project, has previewed its first integrated AI-assisted troubleshooting and GenAI observability experience. The experimental capabilities, available in Jaeger v2.22, combine an in-product natural-language assistant, native Model Context Protocol (MCP) tools, reusable diagnostic skills and specialised trace views for generative AI workloads. By Matt Saunders",
+          "published": "Wed, 16 Dec 2026 09:00:00 GMT",
+          "source": "InfoQ"
+        },
         {
           "title": "200X lower write delays: Why tiket.com replaced Postgres with ScyllaDB",
           "link": "https://thenewstack.io/tiket-postgres-scylladb-migration/",
@@ -287,8 +299,9 @@
           "source": "heise developer News"
         }
       ],
-      "summary": "(2 Beitraege zu Observability im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "summary": "(3 Beitraege zu Observability im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
       "highlights": [
+        "Jaeger Previews AI-Assisted Troubleshooting for OpenTelemetry Traces",
         "200X lower write delays: Why tiket.com replaced Postgres with ScyllaDB",
         "Datadog gibt seinen Connection-Pooler für PostgreSQL als Open Source frei"
       ]
@@ -298,46 +311,46 @@
       "name": "Open Source & Software Supply Chain",
       "items": [
         {
-          "title": "Windows 11: Diese PCs unterstützen bald keine neuen Versionen mehr",
-          "link": "https://t3n.de/news/windows-11-pcs-keine-neuen-versionen-support-1778769/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-          "summary": "Windows 11 setzt seit jeher Mainboards mit UEFI voraus. Bislang konnte man diese Anforderung aber umgehen und das System auch im Legacy-BIOS starten. Das soll ab 2027 nicht mehr funktionieren. weiterlesen auf t3n.de",
-          "published": "Tue, 15 Dec 2026 15:23:13 +0100",
+          "title": "KI-Denkfehler: Warum selbst moderne Modelle scheitern – und was wir von Piloten lernen können",
+          "link": "https://t3n.de/news/ki-denkfehler-moderne-llms-piloten-1776607/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "KI-Systeme sind in vielen Bereichen leistungsfähig, scheitern aber in anderen völlig unerwartet. KI-Experte Holger Hoos erklärt, warum wir mit „jagged intellige weiterlesen auf t3n.de",
+          "published": "Wed, 16 Dec 2026 15:55:00 +0100",
           "source": "t3n.de - News"
         },
         {
-          "title": "Saturn verschwindet fast komplett aus deutschen Innenstädten – wie es mit der Marke weitergehen soll",
-          "link": "https://t3n.de/news/saturn-verschwindet-fast-komplett-aus-deutschen-innenstaedten-wie-es-mit-der-marke-weitergehen-soll-1778694/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-          "summary": "Vor Jahren gab es mal mehr als 150 Saturn-Filialen in Deutschland. Ganz verschwinden soll die Marke aber nicht. Was der Mutterkonzern plant und was sich nach der Übernahme von JD.com ändern soll. weiterlesen auf t3n.de",
-          "published": "Tue, 15 Dec 2026 11:00:12 +0100",
-          "source": "t3n.de - News"
-        },
-        {
-          "title": "Kaspersky warnt: Malware auf 220.000 Android-Geräten vorinstalliert",
-          "link": "https://t3n.de/news/kaspersky-malware-220-000-android-smartphones-vorinstalliert-1778662/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-          "summary": "Schlechte Nachrichten für Android-User:innen zum Jahresende: Im Jahr 2026 ist die Anzahl der Geräte mit vorinstallierter Malware stark gestiegen. Eine Schadsoftware namens Keenadu war alleine für über 220.000 Fälle verantwortlich. weiterlesen auf t3n.de",
-          "published": "Tue, 15 Dec 2026 10:20:17 +0100",
-          "source": "t3n.de - News"
-        },
-        {
-          "title": "FritzOS 8.50 und 8.51: Was dir die Updates bringen",
-          "link": "https://t3n.de/news/fritzos-8-50-8-51-update-fritzbox-repeater-1767411/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-          "summary": "Weitere Router, Repeater und Mesh-Sets bekommen von Fritz ein Update spendiert. Damit werden Fritzboxen und Co. auf FritzOS 8.50 und 8.51 angehoben. Was in der Aktualisierung steckt. weiterlesen auf t3n.de",
-          "published": "Tue, 15 Dec 2026 08:30:00 +0100",
-          "source": "t3n.de - News"
-        },
-        {
-          "title": "UN-Klimakonferenz: KI soll Teil der Klimalösung werden",
-          "link": "https://netzpolitik.org/2026/un-klimakonferenz-ki-soll-teil-der-klimaloesung-werden/",
-          "summary": "Klare Ansage auf dem Veranstaltungsgelände der UN-Klimakonferenz COP31 – CC-BY-NC-SA 4.0 : Aljoscha Hartmann Eine Abschlusserklärung der UN-Klimakonferenz scheiterte. Doch einige Staaten sowie Unternehmen unterzeichneten den auf der COP31 vorgestellten „Antalya AI Pledge“. Der KI-Boom ist damit in den Debatten der internationalen Klimapolitik angekommen.",
-          "published": "Tue, 15 Dec 2026 07:17:15 +0000",
+          "title": "Staatliche Transparenz: Dobrindt scheitert mit Angriff auf Informationsfreiheit",
+          "link": "https://netzpolitik.org/2026/staatliche-transparenz-dobrindt-scheitert-mit-angriff-auf-informationsfreiheit/",
+          "summary": "Will nicht, dass man der Politik genau auf die Finger schaut: Alexander Dobrindt. (Symbolbild) – Alle Rechte vorbehalten: IMAGO / Sven Simon In einem Gesetz über Kritische Infrastruktur wollte das Innenministerium große Bereiche von der Informationsfreiheit ausnehmen. Nach massivem Widerstand aus der Zivilgesellschaft hat das Ministerium von Alexander Dobrindt jetzt einen Rückzieher gemacht. Doch neues Ungemach droht schon bald.",
+          "published": "Wed, 16 Dec 2026 14:46:46 +0000",
           "source": "netzpolitik.org"
+        },
+        {
+          "title": "Princeton-Experiment: 16 KI-Modelle sollen in erfundene Universen erkunden",
+          "link": "https://t3n.de/news/princeton-experiment-16-ki-modelle-sollen-in-erfundene-universen-erkunden-1778891/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Forschende an der US‑Universität Princeton haben große Sprachmodelle in simulierten Welten nach eigenen physikalischen Gesetzen suchen lassen. Nur wenige Modelle kamen damit zurecht. weiterlesen auf t3n.de",
+          "published": "Wed, 16 Dec 2026 14:20:29 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Dein Einkauf. Deine Raten. Dein Tempo.",
+          "link": "https://t3n.de/news/kreditkarte-nachtraeglich-ratenzahlung-plan-it-1778730/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Mit der Kreditkarte die volle Summe gleich bezahlt – aber trotzdem am liebsten in Raten zahlen? Manche Ausgaben lassen sich nachträglich über mehrere Monate verteilen. Wie das mit Plan It® von American Express funktioniert, erfährst du hier. weiterlesen auf t3n.de",
+          "published": "Wed, 16 Dec 2026 11:00:07 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Ab wann verfallen übrig gebliebene Tage? Was du zum Resturlaub wissen musst",
+          "link": "https://t3n.de/news/ab-wann-verfallen-uebrig-gebliebene-tage-was-du-zum-resturlaub-wissen-musst-1778827/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Viele Arbeitnehmer schaffen es nicht, ihren Urlaub bis zum Jahresende aufzubrauchen. Das ist riskant. Denn unter Umständen müssen sie damit rechnen, dass er mit Ablauf des Jahres weg ist. weiterlesen auf t3n.de",
+          "published": "Wed, 16 Dec 2026 10:30:34 +0100",
+          "source": "t3n.de - News"
         }
       ],
       "summary": "(5 Beitraege zu Open Source & Software Supply Chain im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
       "highlights": [
-        "Windows 11: Diese PCs unterstützen bald keine neuen Versionen mehr",
-        "Saturn verschwindet fast komplett aus deutschen Innenstädten – wie es mit der Marke weitergehen soll",
-        "Kaspersky warnt: Malware auf 220.000 Android-Geräten vorinstalliert"
+        "KI-Denkfehler: Warum selbst moderne Modelle scheitern – und was wir von Piloten lernen können",
+        "Staatliche Transparenz: Dobrindt scheitert mit Angriff auf Informationsfreiheit",
+        "Princeton-Experiment: 16 KI-Modelle sollen in erfundene Universen erkunden"
       ]
     }
   ]
