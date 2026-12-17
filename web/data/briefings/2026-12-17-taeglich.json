@@ -1,0 +1,341 @@
+{
+  "date": "2026-12-17",
+  "mode": "taeglich",
+  "topics": [
+    {
+      "id": "cloud",
+      "name": "Cloud-Architektur & Plattformen",
+      "items": [
+        {
+          "title": "Kubernetes 1.38 conditional authorization, explained with Cedar",
+          "link": "https://thenewstack.io/kubernetes-conditional-authorization-cedar/",
+          "summary": "A Kubernetes role can let a deployment bot update an application. That&#8217;s useful right up until someone asks a more The post Kubernetes 1.38 conditional authorization, explained with Cedar appeared first on The New Stack .",
+          "published": "Wed, 16 Dec 2026 17:00:32 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "UN-Sonderberichterstatterinnen: Zweifel an der irischen Datenschutzbehörde",
+          "link": "https://netzpolitik.org/2026/un-sonderberichterstatterinnen-zweifel-an-der-irischen-datenschutzbehoerde/",
+          "summary": "Margaret Satterthwaite, UN-Sonderberichterstatterin für die Unabhängigkeit von Richtern und Rechtsanwälten, hegt Zweifel an der Unabhängigkeit der irischen Datenschutzbehörde. – Alle Rechte vorbehalten: IMAGO / ZUMA Press Zwei hochrangige Beamtinnen der Vereinten Nationen werfen der irischen Datenschutzbehörde mangelnde Unabhängigigkeit vor. Datenschützer:innen unterstreichen die Vorwürfe. Die irische Regierung verteidigt die Behörde, an deren Spitze unter anderem eine Ex-Lobbyistin von Meta steht.",
+          "published": "Wed, 16 Dec 2026 16:35:05 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Leuchtturmprojekt „d-you“: Experten warnen vor Gefahren durch KI und Quantencomputer",
+          "link": "https://t3n.de/news/d-you-gefahren-ki-quantencomputer-1778856/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Anfang Januar 2027 soll die digitale Brieftasche „d-you“ deutschlandweit starten. Doch die jüngsten Berichte über neue Fähigkeiten von KI-Modellen beunruhigen Expert:innen. Wackelt jetzt das Leuchtturmprojekt von Digitalminister Wildberger? weiterlesen auf t3n.de",
+          "published": "Wed, 16 Dec 2026 12:15:39 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "AWS Assurance Automates Audit Evidence Across Accounts and AI Agents",
+          "link": "https://www.infoq.com/news/2026/12/aws-assurance-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "AWS has made AWS Assurance generally available, an AI-powered service that continuously collects audit evidence and maps it to more than 15 frameworks, including SOC 2 and FedRAMP. It scans Bedrock AgentCore agents, exposes an MCP server, and bills per Assurance Processing Unit, arriving months after Audit Manager entered maintenance mode. By Steef-Jan Wiggers",
+          "published": "Wed, 16 Dec 2026 08:47:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "AWS-Kosten: Einfach fragen statt Konten abklappern",
+          "link": "https://www.heise.de/news/AWS-FinOps-Agent-analysiert-Kosten-organisationsweit-11564146.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "AWS erweitert die Preview seines FinOps-Agenten. Er wertet nun Kosten über alle Konten einer Organisation aus und beantwortet Fragen im Chat.",
+          "published": "2026-12-17T11:39:00+01:00",
+          "source": "heise online News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Cloud-Architektur & Plattformen im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Kubernetes 1.38 conditional authorization, explained with Cedar",
+        "UN-Sonderberichterstatterinnen: Zweifel an der irischen Datenschutzbehörde",
+        "Leuchtturmprojekt „d-you“: Experten warnen vor Gefahren durch KI und Quantencomputer"
+      ]
+    },
+    {
+      "id": "software-architektur",
+      "name": "Software-Architektur & Java",
+      "items": [
+        {
+          "title": "Eclipse IDE 2026-12: Java 27, Record-Refactoring und besseres JUnit-Tooling",
+          "link": "https://www.heise.de/news/Eclipse-IDE-2026-12-Java-27-Record-Refactoring-und-besseres-JUnit-Tooling-11556024.html",
+          "summary": "Das Release der Open-Source-IDE bringt neue Java-Codehelfer, Verbesserungen beim Testen mit JUnit sowie beim Arbeiten mit Git-Submodulen und XML-Dateien.",
+          "published": "2026-12-10T13:09:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(1 Beitraege zu Software-Architektur & Java im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Eclipse IDE 2026-12: Java 27, Record-Refactoring und besseres JUnit-Tooling"
+      ]
+    },
+    {
+      "id": "it-security",
+      "name": "IT-Sicherheit & Security by Design",
+      "items": [
+        {
+          "title": "heise-Angebot: Weiterbildung: IT-Sicherheit in Produktionsanlagen von der Hochschule Hannover",
+          "link": "https://www.heise.de/news/Weiterbildung-IT-Sicherheit-in-Produktionsanlagen-von-der-Hochschule-Hannover-11515750.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Der Kurs vermittelt Grundlagen der IT- und OT-Security sowie Kenntnisse zu geltenden Standards und Normen für ein sicheres Anlagendesign.",
+          "published": "2026-12-17T10:00:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Deutschlands Innenminister möchten IT-Sicherheitsforscher nicht mehr einsperren",
+          "link": "https://www.heise.de/news/Hackerparagraph-Innenminister-wollen-Straffreiheit-fuer-IT-Sicherheitsforscher-11563738.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Sogar die Innenministerkonferenz drängt, das Computerstrafrecht zu reformieren. Eine Klausel soll ethische Hacker vor Strafverfolgung schützen.",
+          "published": "2026-12-16T21:06:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Android 18 soll kontaktloses Bezahlen sicherer machen",
+          "link": "https://www.heise.de/news/Android-18-soll-kontaktloses-Bezahlen-sicherer-machen-11559908.html",
+          "summary": "Android 18 soll beim kontaktlosen Bezahlen sicherer werden. Google baut einen Schutz gegen NFC-Relay-Phishing-Angriffe ein.",
+          "published": "2026-12-14T12:54:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "CISA warnt: Angreifer nutzen Vite-Sicherheitslücke aktiv aus",
+          "link": "https://www.heise.de/news/Vite-Kritische-Luecke-im-Dev-Server-attackiert-11558937.html",
+          "summary": "Angreifer nutzen eine Schwachstelle im Build-Tool Vite aus, um Code auszuführen. Nur ins Netz freigegebene Dev-Server sind betroffen.",
+          "published": "2026-12-14T07:11:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(4 Beitraege zu IT-Sicherheit & Security by Design im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "heise-Angebot: Weiterbildung: IT-Sicherheit in Produktionsanlagen von der Hochschule Hannover",
+        "Deutschlands Innenminister möchten IT-Sicherheitsforscher nicht mehr einsperren",
+        "Android 18 soll kontaktloses Bezahlen sicherer machen"
+      ]
+    },
+    {
+      "id": "devops-test",
+      "name": "DevOps & Test-Automatisierung",
+      "items": [
+        {
+          "title": "heise+ | Solarertrag mit KI-Hilfe aus einem Balkonkraftwerk auslesen",
+          "link": "https://www.heise.de/ratgeber/Solarertrag-mit-KI-Hilfe-aus-einem-Balkonkraftwerk-auslesen-11373995.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+          "summary": "Wenn die Hersteller-App des Wechselrichters nicht ausreichend genaue Werte herausgibt, ruft man die KI zu Hilfe. Programmierkenntnisse braucht man dafür nicht.",
+          "published": "2026-12-17T07:30:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Donnerstag: Milliardenstrafe für Google, Straffreiheit für Sicherheitsforscher",
+          "link": "https://www.heise.de/news/Donnerstag-Milliardenstrafe-fuer-Google-Straffreiheit-fuer-Sicherheitsforscher-11563816.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Teurer KI-Zwang für Kinder + Forderung nach Computerstrafrechtsreform + Millionen-Diebstahl von Nvidia-Chips + EA und Scopely als Teil von Savvy + #heiseshow",
+          "published": "2026-12-17T06:15:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Kernfusion: Rätsel der Plasmastabilisierung in Fusionsreaktoren gelöst",
+          "link": "https://www.golem.de/news/kernfusion-raetsel-der-plasmastabilisierung-in-fusionsreaktoren-geloest-2612-216458.html",
+          "summary": "Experimente zur Energieerzeugung in Fusionskraftwerken lieferten teils paradoxe Ergebnisse. Die Erklärung könnte die praktische Nutzung ermöglichen. ( Kernfusion , Supercomputer )",
+          "published": "2026-12-16T14:46:10+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(3 Beitraege zu DevOps & Test-Automatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "heise+ | Solarertrag mit KI-Hilfe aus einem Balkonkraftwerk auslesen",
+        "Donnerstag: Milliardenstrafe für Google, Straffreiheit für Sicherheitsforscher",
+        "Kernfusion: Rätsel der Plasmastabilisierung in Fusionsreaktoren gelöst"
+      ]
+    },
+    {
+      "id": "agile-ux",
+      "name": "Agile Methoden & UX/UI",
+      "items": [
+        {
+          "title": "Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection",
+          "link": "https://www.infoq.com/news/2026/12/cisco-openai-shirudo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Cisco and OpenAI have launched Shirudo, an open source security platform that provides runtime protections for Linux systems. The project targets the gap between the speed of AI driven attacks and the time it takes to roll out patches in production. By Matt Saunders",
+          "published": "Thu, 17 Dec 2026 09:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal",
+          "link": "https://www.infoq.com/news/2026/12/pixel-react-terminal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Zenbu-labs has released Pixel, an open-source toolkit for building graphical terminal applications with a TypeScript React API and a Rust rendering engine using the kitty graphics protocol. It includes a Chromium WebView component and supports macOS and Linux. Windows works through WSL. It also underlies the company's terminal-browser project. By Daniel Curtis",
+          "published": "Wed, 16 Dec 2026 15:38:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "apksim: Google-Tool führt Android-Apps auf macOS oder Linux ohne Emulation aus",
+          "link": "https://www.heise.de/news/Google-testet-Android-App-Simulator-ohne-Emulator-fuer-macOS-und-Linux-11560959.html",
+          "summary": "Mit dem Google-Tool apksim lassen sich Android-Apps auf macOS und Linux ohne Emulator ausführen. Es richtet sich an Entwickler – offiziell ist es noch nicht.",
+          "published": "2026-12-15T09:11:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Dirty Wrap: Linux-Lücke verleiht innerhalb von Sekunden Root-Zugriff",
+          "link": "https://www.golem.de/news/dirty-wrap-acht-jahre-alte-root-luecke-im-tls-modul-des-linux-kernels-entdeckt-2612-216493.html",
+          "summary": "Seit 2018 klafft im Linux-Kernel eine Root-Lücke, die sich in Sekundenschnelle ausnutzen lässt. Auch Container-Ausbrüche sind damit möglich. ( Sicherheitslücke , Ubuntu )",
+          "published": "2026-12-17T11:53:05+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "OpenAI thinks AI agents need to get simpler",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+          "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of [&#8230;]",
+          "published": "2026-12-16T11:33:19-05:00",
+          "source": "The Verge"
+        }
+      ],
+      "summary": "(5 Beitraege zu Agile Methoden & UX/UI im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection",
+        "Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal",
+        "apksim: Google-Tool führt Android-Apps auf macOS oder Linux ohne Emulation aus"
+      ]
+    },
+    {
+      "id": "gen-ai",
+      "name": "Generative KI & LLMs",
+      "items": [
+        {
+          "title": "100 Zero-Day-Lücken in 48 Stunden: Googles KI-Modell Titanium soll Cybersicherheit stärken",
+          "link": "https://t3n.de/news/ki-modell-titanium-cybersicherheit-1779088/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Google hat mit Gemini Titanium sein erstes auf Cybersicherheit spezialisiertes KI-Modell veröffentlicht – vorerst für ausgewählte Partner. In Tests soll es die Modelle der Konkurrenz, darunter OpenAIs GPT Astra und Claude Fable von Anthropic übertreffen. weiterlesen auf t3n.de",
+          "published": "Thu, 17 Dec 2026 12:00:53 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "KI in Unternehmen: Gemeinsamer Geschäftskontext ist der zentrale Erfolgsfaktor",
+          "link": "https://t3n.de/news/ki-in-unternehmen-gemeinsamer-geschaeftskontext-ist-der-zentrale-erfolgsfaktor-1777057/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "KI beschleunigt Aufgaben und Entscheidungen. Doch damit Teams und KI- Agenten koordiniert und reibungslos zusammenarbeiten können, braucht es einen gemeinsamen Geschäftskontext. Dafür bietet Smartsheet jetzt seinen Execution Hub. weiterlesen auf t3n.de",
+          "published": "Thu, 17 Dec 2026 09:00:45 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "&quot;Das hätte tragisch ausgehen können&quot;: Tesla Cybercab verirrt sich an Standpromenade",
+          "link": "https://t3n.de/news/tesla-cybercab-standpromenade-1779047/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Mit dem fahrerlosen Cybercab will Tesla-Chef Elon Musk den Robotaxi-Markt aufrollen. Kurz nach dem Debüt der Fahrzeuge in Miami gibt es einen Zwischenfall: Den Wagen zieht es an den Strand. weiterlesen auf t3n.de",
+          "published": "Thu, 17 Dec 2026 08:10:08 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay",
+          "link": "https://www.infoq.com/news/2026/12/automated-rust-transcoding/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Rust Anything is an open-source harness and MCP server that guides coding agents in porting code to Rust. It records existing application behavior and blocks deployment until the Rust version matches every recorded case. Benchmarks show large speedups for CLI and server workloads, but slower single calls because of FFI overhead. Some engineers criticized one-to-one ports. By Olimpiu Pop",
+          "published": "Thu, 17 Dec 2026 06:06:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Google’s Gemini Live Duplex 1 can listen, watch, and talk at the same time",
+          "link": "https://thenewstack.io/gemini-live-duplex-voice/",
+          "summary": "Google on Wednesday launched Gemini Live 1 and Gemini Live Duplex 1, two new AI models for powering real-time voice The post Google&#8217;s Gemini Live Duplex 1 can listen, watch, and talk at the same time appeared first on The New Stack .",
+          "published": "Wed, 16 Dec 2026 23:01:14 +0000",
+          "source": "The New Stack"
+        }
+      ],
+      "summary": "(5 Beitraege zu Generative KI & LLMs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "100 Zero-Day-Lücken in 48 Stunden: Googles KI-Modell Titanium soll Cybersicherheit stärken",
+        "KI in Unternehmen: Gemeinsamer Geschäftskontext ist der zentrale Erfolgsfaktor",
+        "&quot;Das hätte tragisch ausgehen können&quot;: Tesla Cybercab verirrt sich an Standpromenade"
+      ]
+    },
+    {
+      "id": "regulierung",
+      "name": "EU-Tech-Regulierung",
+      "items": [
+        {
+          "title": "heise-Angebot: NIS-2 in der Praxis – Pflichten, Haftung und Risikomanagement für KMU",
+          "link": "https://www.heise.de/news/NIS-2-in-der-Praxis-Pflichten-Haftung-und-Risikomanagement-fuer-KMU-11548279.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Ab dem 19. Januar lernen IT-Verantwortliche und Entscheider in vier Sessions, was NIS-2 verlangt – von Pflichten und Haftung bis zum „Stand der Technik“.",
+          "published": "2026-12-17T12:00:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Blizzard: WoW Forever wird einfacher und gnadenloser",
+          "link": "https://www.golem.de/news/blizzard-wow-forever-wird-einfacher-und-gnadenloser-2612-216486.html",
+          "summary": "Blizzard entschärft zu schwierige und zu teure Schlachtzüge in WoW Forever. Ab Februar 2027 gibt es auf Wunsch dafür nur noch ein Leben. ( World of Warcraft , MMORPG )",
+          "published": "2026-12-17T10:52:08+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "I tested several cases for the Switch 2 and these are the best",
+          "link": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+          "summary": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will accumulate tons of little scratches — or worse. I’ve tested several types of [&#8230;]",
+          "published": "2026-12-16T13:31:40-05:00",
+          "source": "The Verge"
+        },
+        {
+          "title": "Google scraps plan to force schools to allow AI summaries to use search",
+          "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+          "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have [&#8230;]",
+          "published": "2026-12-16T13:20:59-05:00",
+          "source": "The Verge"
+        }
+      ],
+      "summary": "(4 Beitraege zu EU-Tech-Regulierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "heise-Angebot: NIS-2 in der Praxis – Pflichten, Haftung und Risikomanagement für KMU",
+        "Blizzard: WoW Forever wird einfacher und gnadenloser",
+        "I tested several cases for the Switch 2 and these are the best"
+      ]
+    },
+    {
+      "id": "observability",
+      "name": "Observability",
+      "items": [
+        {
+          "title": "Jaeger Previews AI-Assisted Troubleshooting for OpenTelemetry Traces",
+          "link": "https://www.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Jaeger, the CNCF-graduated distributed tracing project, has previewed its first integrated AI-assisted troubleshooting and GenAI observability experience. The experimental capabilities, available in Jaeger v2.22, combine an in-product natural-language assistant, native Model Context Protocol (MCP) tools, reusable diagnostic skills and specialised trace views for generative AI workloads. By Matt Saunders",
+          "published": "Wed, 16 Dec 2026 09:00:00 GMT",
+          "source": "InfoQ"
+        }
+      ],
+      "summary": "(1 Beitraege zu Observability im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Jaeger Previews AI-Assisted Troubleshooting for OpenTelemetry Traces"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "name": "Open Source & Software Supply Chain",
+      "items": [
+        {
+          "title": "KI-Halluzination oder absichtlicher Betrug? Wie eine KI-Analyse Hunderte Forschungsarbeiten unter Verdacht stellt",
+          "link": "https://t3n.de/news/ki-analyse-forschungsarbeiten-verdacht-1779082/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Ein Tech-Startup hat mithilfe von KI über eine Million Artikel geprüft – und identifizierte dabei 500 mit auffälligen Abbildungen. Darunter sind auch Forschungsergebnisse renommierter Wissenschaftler:innen. weiterlesen auf t3n.de",
+          "published": "Thu, 17 Dec 2026 11:00:30 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Oura Ring und Whoop: Warum dein Körpergefühl wichtiger bleibt als jeder Score",
+          "link": "https://t3n.de/news/oura-whoop-score-1778737/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Mit ihren erhobenen Daten sollen uns Wearables wie das Whoop-Armband oder der Oura-Ring dabei helfen, unser Leben gesünder zu gestalten. Doch wie sehr sollte ma weiterlesen auf t3n.de",
+          "published": "Thu, 17 Dec 2026 10:00:56 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Tablets ab Werk mit Malware infiziert: BSI warnt Besitzer mit Popup",
+          "link": "https://t3n.de/news/tablets-ab-werk-mit-malware-infiziert-bsi-warnt-besitzer-mit-popup-1778897/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Besitzer bestimmter Tablets macht das BSI auf eine Schadsoftware-Infektion aufmerksam. Betroffen sind günstige Tablets unbekannter Hersteller. Was zu tun ist – und warum ein Zurücksetzen nicht reicht. weiterlesen auf t3n.de",
+          "published": "Thu, 17 Dec 2026 09:30:44 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Amazon GEO: Wie Produktbilder und &quot;A+&quot;-Content die KI-Kaufberatung beeinflussen",
+          "link": "https://t3n.de/news/amazon-geo-ki-kaufberatung-1778862/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Amazon hat einen neuen KI-Einkaufsassistenten eingeführt. Damit verändert sich endgültig, wie Kund:innen Produkte auf Amazon finden. Jetzt müssen Produktdaten, weiterlesen auf t3n.de",
+          "published": "Thu, 17 Dec 2026 07:00:06 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "iOS 27.4: Diese Funktionen verstecken sich in der ersten Beta",
+          "link": "https://t3n.de/news/ios-27-4-diese-funktionen-verstecken-sich-in-der-ersten-beta-1778928/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Apple startet die nächste Betaphase für iOS. Mit Version 27.4 zeichnen sich schon jetzt einige Neuerungen für iPhone-Nutzer:innen ab. Was du von dem Update künftig erwarten kannst. weiterlesen auf t3n.de",
+          "published": "Wed, 16 Dec 2026 16:30:15 +0100",
+          "source": "t3n.de - News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Open Source & Software Supply Chain im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "KI-Halluzination oder absichtlicher Betrug? Wie eine KI-Analyse Hunderte Forschungsarbeiten unter Verdacht stellt",
+        "Oura Ring und Whoop: Warum dein Körpergefühl wichtiger bleibt als jeder Score",
+        "Tablets ab Werk mit Malware infiziert: BSI warnt Besitzer mit Popup"
+      ]
+    }
+  ]
+}
