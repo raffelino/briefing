@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-18",
+  "mode": "taeglich",
+  "topics": [
+    {
+      "id": "data-ai",
+      "name": "Data & AI / Data Science",
+      "items": [
+        {
+          "title": "Datenlecks bei Flaconi, Douglas, Hostelworld und weiteren",
+          "link": "https://www.heise.de/news/Datenlecks-bei-Flaconi-Douglas-Hostelworld-und-weiteren-11565288.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Mehrere Firmen melden Datenlecks: Flaconi beim Dienstleister Yotpo, Douglas in seiner Kundendatenplattform, Hostelworld durch eine Sicherheitslücke.",
+          "published": "2026-12-17T22:47:00+01:00",
+          "source": "heise online News"
+        }
+      ],
+      "summary": "(1 Beitraege zu Data & AI / Data Science im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Datenlecks bei Flaconi, Douglas, Hostelworld und weiteren"
+      ]
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud-Architektur & Plattformen",
+      "items": [
+        {
+          "title": "Article: How Large JSON Payloads and Async Fan-Out Created GC Spikes During Performance Testing",
+          "link": "https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "During a migration from WebSphere on Java 8 to Tomcat on OpenShift, sustained load testing revealed garbage collection pauses of about 500 ms and erratic p99 response times. The authors trace the problem to CompletableFuture fan-out without a dedicated executor, MDC context left on pooled threads, and a non-thread-safe HashSet, then walk through the three targeted fixes. By Raju Challagundla, Dharma Gorja",
+          "published": "Fri, 18 Dec 2026 09:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Indie-Tipp für die Feiertage: Cozy-Farming-Sim mit Vampiren, Hexen und Werwölfen",
+          "link": "https://www.heise.de/tests/Indie-Tipp-fuer-die-Feiertage-Cozy-Farming-Sim-mit-Vampiren-Hexen-und-Werwoelfen-11564208.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "„Moonlight Peaks“ ist eine Farming-Sim nach dem Vorbild von „Stardew Valley“. c’t zockt hat das Cozy-Game angespielt.",
+          "published": "2026-12-18T10:12:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "AWS-Kosten: Einfach fragen statt Konten abklappern",
+          "link": "https://www.heise.de/news/AWS-FinOps-Agent-analysiert-Kosten-organisationsweit-11564146.html",
+          "summary": "AWS erweitert die Preview seines FinOps-Agenten. Er wertet nun Kosten über alle Konten einer Organisation aus und beantwortet Fragen im Chat.",
+          "published": "2026-12-17T10:39:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "AWS sucht Schlupflöcher in den Regeln für KI-Agenten",
+          "link": "https://www.heise.de/news/AWS-sucht-Schlupfloecher-in-den-Regeln-fuer-KI-Agenten-11559764.html",
+          "summary": "Mit Greenlight will AWS Regeln für KI-Agenten vor dem Einsatz mathematisch prüfen. Zudem erhalten Agenten eigene Identitäten in IAM.",
+          "published": "2026-12-14T11:33:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+          "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+          "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will [&#8230;]",
+          "published": "2026-12-17T18:52:44-05:00",
+          "source": "The Verge"
+        }
+      ],
+      "summary": "(5 Beitraege zu Cloud-Architektur & Plattformen im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Article: How Large JSON Payloads and Async Fan-Out Created GC Spikes During Performance Testing",
+        "Indie-Tipp für die Feiertage: Cozy-Farming-Sim mit Vampiren, Hexen und Werwölfen",
+        "AWS-Kosten: Einfach fragen statt Konten abklappern"
+      ]
+    },
+    {
+      "id": "it-security",
+      "name": "IT-Sicherheit & Security by Design",
+      "items": [
+        {
+          "title": "heise-Angebot: iX-Workshop: IT-Sicherheit: Systeme härten und Angriffe erkennen",
+          "link": "https://www.heise.de/news/iX-Workshop-IT-Sicherheit-Systeme-haerten-und-Angriffe-erkennen-11548676.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Üben Sie in einer praxisnahen Laborumgebung, wie Sie Schwachstellen in Ihrer IT-Infrastruktur finden und Ihre Systeme gegen Angriffe effektiv absichern können.",
+          "published": "2026-12-18T10:00:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Freitag: Google beschränkt Suchergebnisse, US-Senat lädt Nvidia-Vorstände vor",
+          "link": "https://www.heise.de/news/Freitag-Google-beschraenkt-Suchergebnisse-US-Senat-laedt-Nvidia-Vorstaende-vor-11565396.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Googeln mit nur 30 Treffern + Vorladung wegen Chipschmuggel + Datenlecks etlicher Plattformen + Teenager-Limits bei IG & Facebook + Verbraucherschutz-Podcast",
+          "published": "2026-12-18T06:15:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Ransomware im Gesundheitswesen: Mehr Verschlüsselung, längere Ausfälle",
+          "link": "https://www.heise.de/news/Ransomware-im-Gesundheitswesen-Mehr-Verschluesselung-laengere-Ausfaelle-11565168.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Gesundheitseinrichtungen brauchen nach Ransomware-Angriffen fast vier Wochen für die Erholung. Das liegt vor allem an Personalmangel.",
+          "published": "2026-12-17T20:59:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Monatliches PHP-Update: Kritische Sicherheitslücken in untypischen Setups",
+          "link": "https://www.heise.de/news/PHP-Updates-stopfen-kritische-Luecken-fuer-untypische-Installationen-11564326.html",
+          "summary": "Die PHP-Entwickler schließen kritische Schwachstellen, die Nicht-Standard-Konfigurationen betreffen. Sie drängen zum raschen Upgrade.",
+          "published": "2026-12-17T14:30:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Android 18 soll kontaktloses Bezahlen sicherer machen",
+          "link": "https://www.heise.de/news/Android-18-soll-kontaktloses-Bezahlen-sicherer-machen-11559908.html",
+          "summary": "Android 18 soll beim kontaktlosen Bezahlen sicherer werden. Google baut einen Schutz gegen NFC-Relay-Phishing-Angriffe ein.",
+          "published": "2026-12-14T12:54:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(5 Beitraege zu IT-Sicherheit & Security by Design im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "heise-Angebot: iX-Workshop: IT-Sicherheit: Systeme härten und Angriffe erkennen",
+        "Freitag: Google beschränkt Suchergebnisse, US-Senat lädt Nvidia-Vorstände vor",
+        "Ransomware im Gesundheitswesen: Mehr Verschlüsselung, längere Ausfälle"
+      ]
+    },
+    {
+      "id": "devops-test",
+      "name": "DevOps & Test-Automatisierung",
+      "items": [
+        {
+          "title": "Daten­zugang nach dem DSA: Forschende klagen gegen Zalando",
+          "link": "https://netzpolitik.org/2026/forschende-klagen-gegen-zalando/",
+          "summary": "Hinter Mauern: die Zalando-Firmenzentrale in Berlin. – Alle Rechte vorbehalten: IMAGO / Christian Kielmann Die Organisation AI Forensics wirft der Shopping-Plattform Zalando vor, ihr unrechtmäßig den Zugang zu Daten zu verwehren. Die Forschenden wollen Zalandos Empfehlungsalgorithmus untersuchen. Nun klagen sie gemeinsam mit der Gesellschaft für Freiheitsrechte gegen den Händler – und streben damit eine Grundsatzentscheidung an.",
+          "published": "Thu, 17 Dec 2026 15:58:32 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Spritpreisdeckel kommt: Bundesrat stimmt zu",
+          "link": "https://www.heise.de/news/Spritpreisdeckel-passiert-Bundesrat-11565756.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Die Bundesregierung macht den Ländern beim Spritpreisdeckel noch Zugeständnisse. Dadurch wird ein Vermittlungsverfahren verhindert.",
+          "published": "2026-12-18T11:03:00+01:00",
+          "source": "heise online News"
+        }
+      ],
+      "summary": "(2 Beitraege zu DevOps & Test-Automatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Daten­zugang nach dem DSA: Forschende klagen gegen Zalando",
+        "Spritpreisdeckel kommt: Bundesrat stimmt zu"
+      ]
+    },
+    {
+      "id": "agile-ux",
+      "name": "Agile Methoden & UX/UI",
+      "items": [
+        {
+          "title": "Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection",
+          "link": "https://www.infoq.com/news/2026/12/cisco-openai-shirudo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Cisco and OpenAI have launched Shirudo, an open source security platform that provides runtime protections for Linux systems. The project targets the gap between the speed of AI driven attacks and the time it takes to roll out patches in production. By Matt Saunders",
+          "published": "Thu, 17 Dec 2026 09:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Apps Lab: Neues Tool vereinfacht Nutzung von Linux-Apps auf Googlebooks",
+          "link": "https://www.heise.de/news/Apps-Lab-Neues-Tool-vereinfacht-Nutzung-von-Linux-Apps-auf-Googlebooks-11565801.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Mit Apps Lab erhalten Googlebooks besseren Support für Linux-Anwendungen. Diese sollen sich dann mehr wie native Anwendungen anfühlen, sagt Google.",
+          "published": "2026-12-18T11:35:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "apksim: Google-Tool führt Android-Apps auf macOS oder Linux ohne Emulation aus",
+          "link": "https://www.heise.de/news/Google-testet-Android-App-Simulator-ohne-Emulator-fuer-macOS-und-Linux-11560959.html",
+          "summary": "Mit dem Google-Tool apksim lassen sich Android-Apps auf macOS und Linux ohne Emulator ausführen. Es richtet sich an Entwickler – offiziell ist es noch nicht.",
+          "published": "2026-12-15T09:11:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Google: Googlebooks bekommen Linux-App-Store",
+          "link": "https://www.golem.de/news/google-googlebooks-bekommen-linux-app-store-2612-216539.html",
+          "summary": "Linux-Anwendungen lassen sich künftig einfacher auf Googles neuen Laptops installieren. Im Store finden sich Blender und Libreoffice. ( Googlebook , Google )",
+          "published": "2026-12-18T10:43:09+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+          "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+          "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab [&#8230;]",
+          "published": "2026-12-17T17:00:03-05:00",
+          "source": "The Verge"
+        }
+      ],
+      "summary": "(5 Beitraege zu Agile Methoden & UX/UI im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection",
+        "Apps Lab: Neues Tool vereinfacht Nutzung von Linux-Apps auf Googlebooks",
+        "apksim: Google-Tool führt Android-Apps auf macOS oder Linux ohne Emulation aus"
+      ]
+    },
+    {
+      "id": "gen-ai",
+      "name": "Generative KI & LLMs",
+      "items": [
+        {
+          "title": "Grafana Cloud Agent Observability Reaches GA",
+          "link": "https://www.infoq.com/news/2026/12/grafana-ai-agent-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Grafana Labs has made Agent Observability generally available in Grafana Cloud. The service monitors and evaluates AI agents. It also provides guards and pre-release experiments. It accepts spans that follow OpenTelemetry’s generative AI semantic conventions, so teams with existing instrumentation do not need a proprietary SDK. By Claudio Masolo",
+          "published": "Fri, 18 Dec 2026 10:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Wie kommt der digitale Ausweis aufs Smartphone? Alle wichtigen Fragen zur d-you-App",
+          "link": "https://t3n.de/news/d-you-ausweis-smartphone-einrichtung-app-wichtig-1779231/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Neues Jahr, neue Möglichkeiten: Die d-you-App soll den Perso und andere Nachweise wie den Führerschein aufs Smartphone bringen. Was die digitale Brieftasche sofort können soll – und was noch dauert. weiterlesen auf t3n.de",
+          "published": "Fri, 18 Dec 2026 08:47:35 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Dots als Social-Media-Manager: Wie der KI-Assistent arbeitet – und was daran kritisch ist",
+          "link": "https://t3n.de/news/chatgpt-feature-dots-im-test-1778934/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "OpenAI verkauft Dots als persönlichen Assistenten. Aber bietet das Tool auch im Business-Kontext echten Mehrwert? Unser Autor hat die KI-Assistenz als Social-Me weiterlesen auf t3n.de",
+          "published": "Fri, 18 Dec 2026 07:00:43 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+          "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+          "summary": "OpenAI canceled plans to unveil the gadget this year.",
+          "published": "Thu, 17 Dec 2026 21:45:45 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Claude and Gemini worked better together — Letta’s agent swarm shows why",
+          "link": "https://thenewstack.io/letta-multi-model-swarm/",
+          "summary": "In research published Wednesday, Letta found that an agent swarm combining Anthropic&#8217;s Claude Opus 5.5 and Google&#8217;s Gemini 4 Carbon The post Claude and Gemini worked better together — Letta&#8217;s agent swarm shows why appeared first on The New Stack .",
+          "published": "Thu, 17 Dec 2026 19:27:54 +0000",
+          "source": "The New Stack"
+        }
+      ],
+      "summary": "(5 Beitraege zu Generative KI & LLMs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Grafana Cloud Agent Observability Reaches GA",
+        "Wie kommt der digitale Ausweis aufs Smartphone? Alle wichtigen Fragen zur d-you-App",
+        "Dots als Social-Media-Manager: Wie der KI-Assistent arbeitet – und was daran kritisch ist"
+      ]
+    },
+    {
+      "id": "regulierung",
+      "name": "EU-Tech-Regulierung",
+      "items": [
+        {
+          "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+          "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+          "summary": "TikTok plans to appeal the Digital Services Act ruling.",
+          "published": "Thu, 17 Dec 2026 18:46:25 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Anzeige: Cyber Resilience Act in der Produktentwicklung umsetzen",
+          "link": "https://www.golem.de/news/anzeige-cyber-resilience-act-in-der-produktentwicklung-umsetzen-2612-216408.html",
+          "summary": "Der Cyber Resilience Act stellt Hersteller vor technische Herausforderungen. Ein zweitägiger Workshop zeigt, wie sich Sicherheitsanforderungen in die Produktentwicklung integrieren lassen. ( Golem Karrierewelt , Server-Applikationen )",
+          "published": "2026-12-17T18:45:10+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(2 Beitraege zu EU-Tech-Regulierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "TikTok fined $2 billion—largest yet under strict EU tech law",
+        "Anzeige: Cyber Resilience Act in der Produktentwicklung umsetzen"
+      ]
+    },
+    {
+      "id": "observability",
+      "name": "Observability",
+      "items": [
+        {
+          "title": "Grafana's Notebooks Put Investigation Evidence in One Document",
+          "link": "https://www.infoq.com/news/2026/12/grafana-notebooks/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Grafana Labs has released Notebooks, a feature that brings charts, queries and written findings together in a single shareable document. It is intended to deal with the frequent scenario where investigations often begin with a question about a deployment or an alert, resulting in a scattered troubleshooting approach over multiple different interfaces. By Matt Saunders",
+          "published": "Fri, 18 Dec 2026 09:00:00 GMT",
+          "source": "InfoQ"
+        }
+      ],
+      "summary": "(1 Beitraege zu Observability im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Grafana's Notebooks Put Investigation Evidence in One Document"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "name": "Open Source & Software Supply Chain",
+      "items": [
+        {
+          "title": "Podcast: Clear, Relevant, Actionable: Practical Tips For Technical Communicators",
+          "link": "https://www.infoq.com/podcasts/why-technical-people-struggle-communicate/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "In this podcast, Shane Hastie, Lead Editor for Culture & Methods, spoke to Neil Thompson about what his research across hundreds of Teach the Geek Podcast interviews reveals about why technical people struggle to communicate, the communication maturity model from individual contributor to CTO, and practical tips for clear, relevant, and actionable presentations. By Neil Thompson",
+          "published": "Fri, 18 Dec 2026 09:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Google: Du kannst nun nicht mehr unbegrenzt anonym suchen",
+          "link": "https://t3n.de/news/google-du-kannst-nun-nicht-mehr-unbegrenzt-anonym-suchen-1779228/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Google ermöglichte Nutzer:innen bislang eine unbegrenzt anonyme Suche. Doch das ändert sich jetzt durch ein neues Limit. Welche Anpassung Google vornimmt und wie du sie noch umgehen kannst. weiterlesen auf t3n.de",
+          "published": "Fri, 18 Dec 2026 09:30:58 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "netzpolitik.org wirkt: Was unser Journalismus im Jahr 2026 bewegt hat",
+          "link": "https://netzpolitik.org/2026/netzpolitik-org-wirkt-was-unser-journalismus-im-jahr-2026-bewegt-hat/",
+          "summary": "– Gemeinfrei-ähnlich freigegeben durch unsplash.com: Hannah Busing netzpolitik.org spenden – bringt das was? Hier kommen ein Dutzend Geschichten, die zeigen, was wir in diesem Jahr bewegt haben. Von investigativen Recherchen mit internationalem Impact über die wichtigsten digitalpolitischen Kämpfe bis zu handfestem Verbraucherschutz und Begegnungen mit Menschen, die einfach nicht aufgeben.",
+          "published": "Fri, 18 Dec 2026 05:00:26 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Zugriff auf Server und Gelder verloren: Schattenbibliothek Anna‘s Archive vor dem Aus",
+          "link": "https://t3n.de/news/schattenbibliothek-annas-archive-aus-1779215/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Die Betreiber:innen der Schattenbibliothek Anna‘s Archive haben den Zugriff auf die Server der Plattform verloren. Auch an die Spendengelder kommen sie nach eigenen Angaben nicht mehr heran. Damit dürfte das Aus besiegelt sein. weiterlesen auf t3n.de",
+          "published": "Thu, 17 Dec 2026 21:52:41 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Retrokonsole mit modernen Features: Wie ein Vater seine eigene Gaming-Hardware gebaut hat",
+          "link": "https://t3n.de/news/retrokonsole-moderne-features-vater-eigenbau-1779100/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Ein Vater hat seinen Kindern – und auch sich selbst – mit einem Bastelprojekt eine Freude gemacht. Er hat eine eigene Retrokonsole geschaffen, die Games auf besondere Art und Weise starten kann. Und auch Kinderschutzfunktionen kommen nicht zu kurz. weiterlesen auf t3n.de",
+          "published": "Thu, 17 Dec 2026 14:00:07 +0100",
+          "source": "t3n.de - News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Open Source & Software Supply Chain im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Podcast: Clear, Relevant, Actionable: Practical Tips For Technical Communicators",
+        "Google: Du kannst nun nicht mehr unbegrenzt anonym suchen",
+        "netzpolitik.org wirkt: Was unser Journalismus im Jahr 2026 bewegt hat"
+      ]
+    },
+    {
+      "id": "green-it",
+      "name": "Green IT / Nachhaltigkeit",
+      "items": [
+        {
+          "title": "Klimaschutz: EU-Staaten vertagen Entscheidung zum Verbrenner-Aus",
+          "link": "https://www.golem.de/news/klimaschutz-eu-staaten-vertagen-entscheidung-zum-verbrenner-aus-2612-216529.html",
+          "summary": "Die EU-Staaten sind bei der Zulassung neuer Verbrenner nach 2035 weiter uneins. Offen ist etwa, wie flexibel die CO2-Vorgaben sein sollen. ( Verbrennerverbot , GreenIT )",
+          "published": "2026-12-18T08:00:10+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(1 Beitraege zu Green IT / Nachhaltigkeit im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Klimaschutz: EU-Staaten vertagen Entscheidung zum Verbrenner-Aus"
+      ]
+    }
+  ]
+}
