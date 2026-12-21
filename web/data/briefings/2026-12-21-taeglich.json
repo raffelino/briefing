@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-21",
+  "mode": "taeglich",
+  "topics": [
+    {
+      "id": "data-ai",
+      "name": "Data & AI / Data Science",
+      "items": [
+        {
+          "title": "AWS Simplifies Hive-to-Iceberg Migration with Managed S3 Tables Capability",
+          "link": "https://www.infoq.com/news/2026/12/aws-hive-iceberg-s3/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Amazon Web Services (AWS) is making it easier for organisations to modernise existing data lakes by introducing managed migration of Apache Hive tables to Apache Iceberg through Amazon S3 Tables. By Craig Risi",
+          "published": "Mon, 21 Dec 2026 12:00:00 GMT",
+          "source": "InfoQ"
+        }
+      ],
+      "summary": "(1 Beitraege zu Data & AI / Data Science im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "AWS Simplifies Hive-to-Iceberg Migration with Managed S3 Tables Capability"
+      ]
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud-Architektur & Plattformen",
+      "items": [
+        {
+          "title": "Your AI agent finished the job. Why does it still have access?",
+          "link": "https://thenewstack.io/1password-agents-standing-access/",
+          "summary": "As the current chief product officer at 1Password and former longtime employee at Amazon and Amazon Web Services (AWS), Aashish The post Your AI agent finished the job. Why does it still have access? appeared first on The New Stack .",
+          "published": "Sun, 20 Dec 2026 18:00:00 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Über 70 Prozent Marktanteil für AWS, Azure und Google: Wie abhängig Europa beim Cloud-Geschäft tatsächlich ist",
+          "link": "https://t3n.de/news/digitale-souveraenitaet-europa-1778422/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Von Datenleaks bis zu nicht autorisierten Zahlungen: Die Risiken, die von KI-Agenten wie Muse oder Instinct ausgehen, sind enorm. Dieses Unternehmen zeigt, wie eine DSGVO-konforme Alternative aussehen könnte. weiterlesen auf t3n.de",
+          "published": "Sun, 20 Dec 2026 10:20:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Developer-Häppchen: Tracebit lenkt KI-Agenten mit Videospielen ab",
+          "link": "https://www.heise.de/news/Developer-Haeppchen-Tracebit-lenkt-KI-Agenten-mit-Videospielen-ab-11562726.html",
+          "summary": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu OpenSilver, ADK, PHP, TensorFlow, Eclipse Theia, Kubernetes, Tracebit, KubeLB und log4cxx.",
+          "published": "2026-12-18T12:42:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "AWS-Kosten: Einfach fragen statt Konten abklappern",
+          "link": "https://www.heise.de/news/AWS-FinOps-Agent-analysiert-Kosten-organisationsweit-11564146.html",
+          "summary": "AWS erweitert die Preview seines FinOps-Agenten. Er wertet nun Kosten über alle Konten einer Organisation aus und beantwortet Fragen im Chat.",
+          "published": "2026-12-17T10:39:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "AWS sucht Schlupflöcher in den Regeln für KI-Agenten",
+          "link": "https://www.heise.de/news/AWS-sucht-Schlupfloecher-in-den-Regeln-fuer-KI-Agenten-11559764.html",
+          "summary": "Mit Greenlight will AWS Regeln für KI-Agenten vor dem Einsatz mathematisch prüfen. Zudem erhalten Agenten eigene Identitäten in IAM.",
+          "published": "2026-12-14T11:33:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Cloud-Architektur & Plattformen im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Your AI agent finished the job. Why does it still have access?",
+        "Über 70 Prozent Marktanteil für AWS, Azure und Google: Wie abhängig Europa beim Cloud-Geschäft tatsächlich ist",
+        "Developer-Häppchen: Tracebit lenkt KI-Agenten mit Videospielen ab"
+      ]
+    },
+    {
+      "id": "software-architektur",
+      "name": "Software-Architektur & Java",
+      "items": [
+        {
+          "title": "Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone",
+          "link": "https://thenewstack.io/bun-javascript-aot-compiler/",
+          "summary": "We knew it was likely coming, but Bun, the JavaScript runtime acquired by Anthropic last year, has shipped the compiler The post Bun 1.5: the compiler behind Claude Code&#8217;s 40% memory cut opens to everyone appeared first on The New Stack .",
+          "published": "Sun, 20 Dec 2026 14:58:30 +0000",
+          "source": "The New Stack"
+        }
+      ],
+      "summary": "(1 Beitraege zu Software-Architektur & Java im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone"
+      ]
+    },
+    {
+      "id": "it-security",
+      "name": "IT-Sicherheit & Security by Design",
+      "items": [
+        {
+          "title": "Datenlecks bei IKEA, mydealz, Yodeck, Eurostar und Native Instruments",
+          "link": "https://www.heise.de/news/Datenlecks-bei-IKEA-mydealz-Yodeck-Eurostar-und-Native-Instruments-11567912.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Cyberkriminelle haben Daten von IKEA, mydealz, Yodeck, Eurostar und Native Instruments abgezogen. Teils gelang das durch Einbrüche bei Dienstleistern.",
+          "published": "2026-12-21T13:08:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Angriffe auf Schwachstellen in Mitel MiCollab und Acronis Backup",
+          "link": "https://www.heise.de/news/Angriffe-auf-Schwachstellen-in-Mitel-MiCollab-und-Acronis-Backup-11567506.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Weitere Sicherheitslecks werden im Internet attackiert. Acht davon stecken in Mitels Kommunikationssoftware, zwei im Backup-Plug-in von Acronis.",
+          "published": "2026-12-21T08:51:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "heise-Angebot: secIT 2027: Workshops für Security-Einsteiger – von Bedrohungen bis Notfallplan",
+          "link": "https://www.heise.de/news/secIT-2027-Workshops-fuer-Security-Einsteiger-von-Bedrohungen-bis-Notfallplan-11564180.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Nicht nur für Profis: Die secIT im März 2027 zeigt Neulingen in der IT-Sicherheit, was sie über Ransomware, Social Engineering und KI-Risiken wissen müssen.",
+          "published": "2026-12-20T13:00:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Booking.com warnt Kunden vor Datenleck bei Dienstleister",
+          "link": "https://www.heise.de/news/Booking-com-warnt-Kunden-vor-Datenleck-bei-Dienstleister-11567156.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Bei einem Partner von Booking.com könnten Ausweisdaten in fremde Hände gelangt sein. Betroffene sollten auf Phishing- und Betrugsversuche achten.",
+          "published": "2026-12-20T12:31:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Monatliches PHP-Update: Kritische Sicherheitslücken in untypischen Setups",
+          "link": "https://www.heise.de/news/PHP-Updates-stopfen-kritische-Luecken-fuer-untypische-Installationen-11564326.html",
+          "summary": "Die PHP-Entwickler schließen kritische Schwachstellen, die Nicht-Standard-Konfigurationen betreffen. Sie drängen zum raschen Upgrade.",
+          "published": "2026-12-17T14:30:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(5 Beitraege zu IT-Sicherheit & Security by Design im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Datenlecks bei IKEA, mydealz, Yodeck, Eurostar und Native Instruments",
+        "Angriffe auf Schwachstellen in Mitel MiCollab und Acronis Backup",
+        "heise-Angebot: secIT 2027: Workshops für Security-Einsteiger – von Bedrohungen bis Notfallplan"
+      ]
+    },
+    {
+      "id": "devops-test",
+      "name": "DevOps & Test-Automatisierung",
+      "items": [
+        {
+          "title": "Alarm: Uns fehlen noch 205.000 Euro – jetzt wird es ernst.",
+          "link": "https://netzpolitik.org/2026/alarm-uns-fehlen-noch-205-000-euro-jetzt-wird-es-ernst/",
+          "summary": "Bei uns gehen die Warnleuchten an. – Alle Rechte vorbehalten: giphy.com Wir machen die Arbeit, die sonst keiner macht. Wenn wir das Spendenziel nicht erreichen, müssen wir unsere Berichterstattung zurückfahren – und das ausgerechnet in Zeiten, in denen der Kampf für Grund- und Freiheitsrechte wichtiger ist denn je.",
+          "published": "Sun, 20 Dec 2026 17:09:03 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "heise-Angebot: c’t-Webinar: Copilot kann mehr als chatten – Microsofts KI ausreizen",
+          "link": "https://www.heise.de/news/c-t-Webinar-Copilot-kann-mehr-als-chatten-Microsofts-KI-ausreizen-11560919.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Wer Copilot nur für schnelle Antworten nutzt, verschenkt nützliche Funktionen. Das Webinar zeigt Vorlagen, Teamarbeit und Arbeitsbereiche.",
+          "published": "2026-12-21T08:00:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Anzeige: Fritz!Smart Control 440 DECT-Taster jetzt im Angebot für 54 Euro bei Amazon",
+          "link": "https://www.golem.de/news/anzeige-fritz-smart-control-440-dect-taster-jetzt-im-angebot-fuer-54-euro-bei-amazon-2612-216596.html",
+          "summary": "Der Fritz!Smart Control 440 steuert Heizkörperregler, Steckdosen und Lampen per Knopfdruck, misst das Raumklima und ist im Preisreduziert. ( Technik/Hardware , Smart Home )",
+          "published": "2026-12-21T10:51:07+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(3 Beitraege zu DevOps & Test-Automatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Alarm: Uns fehlen noch 205.000 Euro – jetzt wird es ernst.",
+        "heise-Angebot: c’t-Webinar: Copilot kann mehr als chatten – Microsofts KI ausreizen",
+        "Anzeige: Fritz!Smart Control 440 DECT-Taster jetzt im Angebot für 54 Euro bei Amazon"
+      ]
+    },
+    {
+      "id": "agile-ux",
+      "name": "Agile Methoden & UX/UI",
+      "items": [
+        {
+          "title": "Linux-Kernel 7.4 erschienen",
+          "link": "https://www.heise.de/news/Linux-Kernel-7-4-erschienen-11567640.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Am Sonntag hat Linus Torvalds den Linux-Kernel 7.4 freigegeben. Änderungen seien umfangreich, aber lediglich „mehr vom Gleichen“.",
+          "published": "2026-12-21T11:05:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "systemd lernt Rust und sichert Festplatten doppelt ab",
+          "link": "https://www.heise.de/news/systemd-263-Doppelt-haelt-besser-auch-beim-Entsperren-11566031.html",
+          "summary": "Verschlüsselte Datenträger doppelt absichern und Terminalsitzungen später fortsetzen: systemd 263 bringt neue Funktionen für Linux-Nutzer und Administratoren.",
+          "published": "2026-12-18T13:17:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "apksim: Google-Tool führt Android-Apps auf macOS oder Linux ohne Emulation aus",
+          "link": "https://www.heise.de/news/Google-testet-Android-App-Simulator-ohne-Emulator-fuer-macOS-und-Linux-11560959.html",
+          "summary": "Mit dem Google-Tool apksim lassen sich Android-Apps auf macOS und Linux ohne Emulator ausführen. Es richtet sich an Entwickler – offiziell ist es noch nicht.",
+          "published": "2026-12-15T09:11:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Jolla Smartpad: Linux-Tablet mit On-Board-KI und E-Ink-Zusatzdisplay",
+          "link": "https://www.golem.de/news/jolla-smartpad-linux-tablet-mit-on-board-ki-und-e-ink-zusatzdisplay-2612-216607.html",
+          "summary": "Jollas Smartpad ist ein 8,4-Zoll-Tablet mit Linux-basiertem Sailfish OS. Über ein E-Ink-Cover mit Touchdisplay lässt sich auch lesen. ( Jolla , Linux )",
+          "published": "2026-12-21T12:54:09+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(4 Beitraege zu Agile Methoden & UX/UI im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Linux-Kernel 7.4 erschienen",
+        "systemd lernt Rust und sichert Festplatten doppelt ab",
+        "apksim: Google-Tool führt Android-Apps auf macOS oder Linux ohne Emulation aus"
+      ]
+    },
+    {
+      "id": "gen-ai",
+      "name": "Generative KI & LLMs",
+      "items": [
+        {
+          "title": "What Can We Do to Stay Human in the Age of AI",
+          "link": "https://www.infoq.com/news/2026/12/human-age-AI-leaders/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "LLMs, agentic coding, vibe coding, AI: they bring incredible democratizing opportunities to us. And yet, what are we unleashing? Data storytellers must stay in control of AI agents, and leaders should show what the AI future looks like and scale bottom-up. By Ben Linders",
+          "published": "Mon, 21 Dec 2026 11:19:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Meine Psychotherapeutin, die KI und ich: Warum ich mein Seelenleben keinem Algorithmus anvertrauen will",
+          "link": "https://t3n.de/news/meine-psychotherapeutin-die-ki-und-ich-warum-ich-mein-seelenleben-keinem-algorithmus-anvertrauen-will-1778572/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Die Psychotherapeutin, die Patientin und die KI in einer Sitzung: Was soll da schon schiefgehen, fragt sich unsere Kolumnistin. weiterlesen auf t3n.de",
+          "published": "Mon, 21 Dec 2026 11:45:26 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Entwickler lässt ChatGPT App zum Händewärmen bauen: Warum du die Finger davon lassen solltest",
+          "link": "https://t3n.de/news/chatgpt-app-haendewaermen-1779446/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Ein Entwickler hat sich von ChatGPT eine App erstellen lassen, die an kalten Wintertagen für warme Hände sorgen soll. Das geschieht über das Erhitzen des Smartphones. Nutzer:innen sollten daher lieber die Finger von Warmly lassen. weiterlesen auf t3n.de",
+          "published": "Mon, 21 Dec 2026 11:00:04 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Kiro Crew Keeps a Software Factory Stable at 1,000 PRs a Week",
+          "link": "https://www.infoq.com/news/2026/12/kiro-crew-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "The team behind Kiro Crew, the open-source coding agent workspace from Amazon, has published a follow-up to its claim that three engineers merged 1,000 pull requests in seven days. In a blog post dated 26 October, Zejiang (Joe) Guo, Bolin Chen and Zezhen Xu, the engineers who build Kiro Crew full time, describe the controls that keep the pipeline stable at that volume. By Matt Saunders",
+          "published": "Mon, 21 Dec 2026 09:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "KI-Agenten feiern Hochzeit: OpenAI muss experimentelles Modell abschalten",
+          "link": "https://t3n.de/news/openai-ki-agenten-hochzeit-tochter-experimentelles-modell-1779436/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "KI, die sich eigentlich mit einem Computerchip beschäftigen sollte, schrieb bei OpenAI plötzlich Musik und Gedichte. Und das war noch nicht einmal das Seltsamste an dem Vorfall beim ChatGPT-Macher. weiterlesen auf t3n.de",
+          "published": "Mon, 21 Dec 2026 08:10:15 +0100",
+          "source": "t3n.de - News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Generative KI & LLMs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "What Can We Do to Stay Human in the Age of AI",
+        "Meine Psychotherapeutin, die KI und ich: Warum ich mein Seelenleben keinem Algorithmus anvertrauen will",
+        "Entwickler lässt ChatGPT App zum Händewärmen bauen: Warum du die Finger davon lassen solltest"
+      ]
+    },
+    {
+      "id": "regulierung",
+      "name": "EU-Tech-Regulierung",
+      "items": [
+        {
+          "title": "Spieleverfilmungen: Fallout-Macher nehmen sich Warcraft vor",
+          "link": "https://www.golem.de/news/spieleverfilmungen-fallout-macher-nehmen-sich-warcraft-vor-2612-216597.html",
+          "summary": "250 Millionen Spieler hat Warcraft bislang erreicht, nun arbeiten die Macher der Fallout-Serie an einer Adaption. Auch für Halo gibt es Pläne. ( Warcraft , Microsoft )",
+          "published": "2026-12-21T11:11:08+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "We’re getting a Halo movie and Warcraft TV series",
+          "link": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
+          "summary": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance. Not much is currently known about \"the first-ever Halo feature film\" announced by Xbox on Friday, but Skydance says the Warcraft series will build [&#8230;]",
+          "published": "2026-12-21T06:53:59-05:00",
+          "source": "The Verge"
+        }
+      ],
+      "summary": "(2 Beitraege zu EU-Tech-Regulierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Spieleverfilmungen: Fallout-Macher nehmen sich Warcraft vor",
+        "We’re getting a Halo movie and Warcraft TV series"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "name": "Open Source & Software Supply Chain",
+      "items": [
+        {
+          "title": "Muse Glimmer 1.5: Was Metas neues Modell kann  – und wo es eine klare Schwäche hat",
+          "link": "https://t3n.de/news/muse-glimmer-1-5-was-metas-neues-modell-kann-und-wo-es-eine-klare-schwaeche-hat-1779462/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Kurz vor Weihnachten veröffentlicht Meta mit Muse Glimmer 1.5 ein offenes KI-Modell, das lokal auf Mac oder Gaming-PC laufen soll. Beim Programmieren überzeugt es, beim Allgemeinwissen patzt es. weiterlesen auf t3n.de",
+          "published": "Mon, 21 Dec 2026 12:30:39 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Zweckentfremdet: Digitale Ermittlungen ohne Grenzen",
+          "link": "https://netzpolitik.org/2026/zweckentfremdet-digitale-ermittlungen-ohne-grenzen/",
+          "summary": "Zeitschriften-Reklame mit John Cleese für Compaq aus dem Jahr 1984 – CC-BY-NC 2.0 : jbcurio Zu seinem 75. Geburtstag bekam das BKA ein lang ersehntes Geschenk: Erweiterte digitale Ermittlungsbefugnisse wie Gesichtersuche im Internet und automatisierte Datenanalyse sollen kommen. Einiges von dem, was nun auf Bundesebene geplant wird, nutzen die Landespolizeien bereits. Das macht es nicht besser.",
+          "published": "Mon, 21 Dec 2026 11:16:05 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Shopping mit KI: Warum der Wettbewerb schon vor dem Warenkorb beginnt",
+          "link": "https://t3n.de/news/shopping-mit-ki-warum-der-wettbewerb-schon-vor-dem-warenkorb-beginnt-1779201/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Gut die Hälfte der Onlinekäufer:innen in Deutschland hat schon mit KI nach Produkten gesucht. Den Einkauf an einen Assistenten abzugeben, können sich deutlich w weiterlesen auf t3n.de",
+          "published": "Mon, 21 Dec 2026 11:30:08 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "“Die größte Zeit fließt in die Kontextpflege in meinen Projekten”: Wie diese COO ihr Second Brain pflegt",
+          "link": "https://t3n.de/news/die-groesste-zeit-fliesst-in-die-kontextpflege-in-meinen-projekten-wie-diese-coo-ihr-second-brain-pflegt-1778789/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Viele arbeiten mittlerweile mit einem Second Brain, um sich im Arbeitsalltag besser zu strukturieren und aufzustellen. Den eigenen Kontext zu pflegen, ist hier weiterlesen auf t3n.de",
+          "published": "Mon, 21 Dec 2026 07:30:12 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Dopamine Chic: Warum du in diesem Online-Shop alles kaufen kannst, aber nichts geliefert bekommst",
+          "link": "https://t3n.de/news/dopamine-chic-online-shop-1779430/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Im Online-Shop Dopamine Chic können Nutzer:innen zwar alles bestellen, sie bekommen aber nichts davon geliefert. Damit wollen die Betreiber:innen Kaufsüchtigen helfen. Eine Expertin warnt: Dopamin-Shopping kann auch noch hinten losgehen. weiterlesen auf t3n.de",
+          "published": "Sun, 20 Dec 2026 21:33:47 +0100",
+          "source": "t3n.de - News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Open Source & Software Supply Chain im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Muse Glimmer 1.5: Was Metas neues Modell kann  – und wo es eine klare Schwäche hat",
+        "Zweckentfremdet: Digitale Ermittlungen ohne Grenzen",
+        "Shopping mit KI: Warum der Wettbewerb schon vor dem Warenkorb beginnt"
+      ]
+    }
+  ]
+}
