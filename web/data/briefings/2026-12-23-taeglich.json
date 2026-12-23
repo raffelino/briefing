@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-23",
+  "mode": "taeglich",
+  "topics": [
+    {
+      "id": "cloud",
+      "name": "Cloud-Architektur & Plattformen",
+      "items": [
+        {
+          "title": "HashiCorp Suspends HCP Terraform After CI Credential Theft",
+          "link": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build and distribute Terraform, Vault, Packer and Consul. HashiCorp has restricted releases, rotated credentials and, following a separate security incident affecting HCP Terraform, suspended its hosted service for an extended period. By Matt Saunders",
+          "published": "Wed, 23 Dec 2026 09:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+          "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+          "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
+          "published": "Tue, 22 Dec 2026 20:54:28 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage",
+          "link": "https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "AWS released harness optimization for Strands Evals, a feature that automatically tunes agent harness settings and prompts to maximize a target objective subject to constraints. By applying the optimizer on a baseline agent, AWS showed it improved pass rate and token usage on τ²-bench telecom and other benchmarks. By Anthony Alford",
+          "published": "Tue, 22 Dec 2026 13:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Inside Honeycomb's Move From Lambda Functions to Managed Instances",
+          "link": "https://www.infoq.com/news/2026/12/honeycomb-lambda-functions/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Honeycomb, the observability vendor, has published an account of moving the bulk of its query compute from AWS Lambda Functions to AWS Lambda Managed Instances, which runs Lambda execution environments on EC2 capacity chosen by the customer. The post, Outgrowing Lambda Functions, Not Lambda, was written by Liz Fong-Jones, Technical Fellow at Honeycomb. This reduced costs by up to 56%. By Matt Saunders",
+          "published": "Tue, 22 Dec 2026 09:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks.",
+          "link": "https://thenewstack.io/openrouter-canary-tokens-zdr/",
+          "summary": "OpenRouter has revealed that it&#8217;s now sending test prompts containing trackable credentials and links to all 1,436 inference endpoints on The post Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks. appeared first on The New Stack .",
+          "published": "Tue, 22 Dec 2026 08:00:56 +0000",
+          "source": "The New Stack"
+        }
+      ],
+      "summary": "(5 Beitraege zu Cloud-Architektur & Plattformen im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "HashiCorp Suspends HCP Terraform After CI Credential Theft",
+        "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+        "Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage"
+      ]
+    },
+    {
+      "id": "it-security",
+      "name": "IT-Sicherheit & Security by Design",
+      "items": [
+        {
+          "title": "Datenlecks bei Kalorienzähler-App Yazio und Nestlé",
+          "link": "https://www.heise.de/news/Datenlecks-bei-Kalorienzaehler-App-Yazio-und-Nestle-11570235.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Bereits Mitte November kam es zum Datenabfluss bei der Diät-App Yazio. Auch beim Lebensmittelkonzern Nestlé kopierten Angreifer Daten.",
+          "published": "2026-12-23T09:28:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Warnung vor Angriffen auf Lücken in ServiceNow AI Platform und iOS",
+          "link": "https://www.heise.de/news/Warnung-vor-Angriffen-auf-Luecken-in-ServiceNow-AI-Platform-und-iOS-11570193.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Die US-IT-Sicherheitsbehörde CISA bestätigt Angriffe auf eine am Montag geschlossene iOS-Lücke und die ServiceNow AI Platform.",
+          "published": "2026-12-23T08:23:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Mittwoch: Datenraub gefährdet Journalisten, historischer Erfolg für Starship",
+          "link": "https://www.heise.de/news/Mittwoch-Datenraub-gefaehrdet-Journalisten-historischer-Erfolg-fuer-Starship-11570165.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Doxxing französischer Journalisten + SpaceX fängt beide Raketenstufen + KI-Regulierung Österreichs + Präventivmaßnahmen gegen KI-Angriffe + Datenleck bei Govee",
+          "published": "2026-12-23T06:15:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Monatliches PHP-Update: Kritische Sicherheitslücken in untypischen Setups",
+          "link": "https://www.heise.de/news/PHP-Updates-stopfen-kritische-Luecken-fuer-untypische-Installationen-11564326.html",
+          "summary": "Die PHP-Entwickler schließen kritische Schwachstellen, die Nicht-Standard-Konfigurationen betreffen. Sie drängen zum raschen Upgrade.",
+          "published": "2026-12-17T14:30:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Sicherheitsvorfall beim Bewertungsdienst: Caseking-Kundendaten bei Dienstleister Yotpo entwendet",
+          "link": "https://www.golem.de/news/sicherheitsvorfall-beim-bewertungsdienst-caseking-kundendaten-bei-dienstleister-yotpo-entwendet-2612-216662.html",
+          "summary": "Caseking hat die Zusammenarbeit mit Yotpo nach eigenen Angaben beendet und die Löschung der dort verbliebenen Kundendaten veranlasst. ( Datenleck , Sicherheitslücke )",
+          "published": "2026-12-22T15:49:03+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(5 Beitraege zu IT-Sicherheit & Security by Design im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Datenlecks bei Kalorienzähler-App Yazio und Nestlé",
+        "Warnung vor Angriffen auf Lücken in ServiceNow AI Platform und iOS",
+        "Mittwoch: Datenraub gefährdet Journalisten, historischer Erfolg für Starship"
+      ]
+    },
+    {
+      "id": "devops-test",
+      "name": "DevOps & Test-Automatisierung",
+      "items": [
+        {
+          "title": "Eltern über Kinderschutzfunktionen getäuscht? FTC verklagt Gaming-Plattform Roblox",
+          "link": "https://t3n.de/news/ftc-verklagt-roblox-1779828/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Die US-Verbraucherschutzbehörde FTC hat Roblox und dessen CEO David Baszucki verklagt. Die Gaming-Plattform soll Kinder nicht ausreichend vor möglichen Straftaten schützen und Eltern über bestimmte Funktionen getäuscht haben. weiterlesen auf t3n.de",
+          "published": "Tue, 22 Dec 2026 20:56:15 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Facebook-Fanpage: Vergleich statt Rechtsklarheit",
+          "link": "https://www.heise.de/news/Facebook-Fanpage-Vergleich-statt-Rechtsklarheit-11569969.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Der jahrelange Streit zwischen Bundesdatenschutzbeauftragtem und Bundesregierung um eine Facebook-Fanpage endet mit einem Vergleich.",
+          "published": "2026-12-22T18:27:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Bundesregierung: Jahrelanger Streit um Facebook-Fanseiten beigelegt",
+          "link": "https://www.golem.de/news/bundesregierung-jahrelanger-streit-um-facebook-fanseiten-beigelegt-2612-216674.html",
+          "summary": "Der neue Bundesdatenschutzbeauftragte will die Nutzung von Facebook durch die Regierung nicht mit übermäßigem Datenschutz erschweren. ( Bundesbeauftragter für Datenschutz und I , Soziales Netz )",
+          "published": "2026-12-22T17:56:05+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(3 Beitraege zu DevOps & Test-Automatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Eltern über Kinderschutzfunktionen getäuscht? FTC verklagt Gaming-Plattform Roblox",
+        "Facebook-Fanpage: Vergleich statt Rechtsklarheit",
+        "Bundesregierung: Jahrelanger Streit um Facebook-Fanseiten beigelegt"
+      ]
+    },
+    {
+      "id": "agile-ux",
+      "name": "Agile Methoden & UX/UI",
+      "items": [
+        {
+          "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+          "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+          "summary": "The privilege escalation flaw dates back to December 2018.",
+          "published": "Tue, 22 Dec 2026 20:30:45 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "heise+ | Linux-Distribution Mint 27 „Adrien“ im Test",
+          "link": "https://www.heise.de/tests/Linux-Distribution-Mint-27-Adrien-im-Test-11563174.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+          "summary": "Linux Mint 27 bringt Cinnamon 6.8, neue Apps und einen neuen Installer. Am Desktop gibt es wenig zu meckern, an anderen Entscheidungen des Mint-Teams schon.",
+          "published": "2026-12-23T11:15:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Linux auf Apple Silicon: Aurora-Beta für Macs mit M1 bis M6 und A18 Pro",
+          "link": "https://www.heise.de/news/Linux-auf-Apple-Silicon-Aurora-Beta-fuer-Macs-mit-M1-bis-M6-und-A18-Pro-11569909.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Das auf Asahi aufbauende Projekt Aurora installiert Linux neben macOS auf Apple-Silicon-Macs. Vieles ist aber noch ungetestet.",
+          "published": "2026-12-22T18:43:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "systemd lernt Rust und sichert Festplatten doppelt ab",
+          "link": "https://www.heise.de/news/systemd-263-Doppelt-haelt-besser-auch-beim-Entsperren-11566031.html",
+          "summary": "Verschlüsselte Datenträger doppelt absichern und Terminalsitzungen später fortsetzen: systemd 263 bringt neue Funktionen für Linux-Nutzer und Administratoren.",
+          "published": "2026-12-18T13:17:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Violet Phone: Smartphone kommt mit nur 6 Apps, Vibe-Coding soll den Rest erledigen",
+          "link": "https://www.golem.de/news/violet-phone-smartphone-kommt-mit-nur-6-apps-vibe-coding-soll-den-rest-erledigen-2612-216695.html",
+          "summary": "Das Violet Phone hat weder Android noch Linux als Betriebssystem. Nutzerinnen sollen dem KI-System per Vibe-Coding Apps hinzufügen. ( Smartphone , KI )",
+          "published": "2026-12-23T12:39:07+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(5 Beitraege zu Agile Methoden & UX/UI im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "An 8-year-old Linux kernel flaw gives attackers root access",
+        "heise+ | Linux-Distribution Mint 27 „Adrien“ im Test",
+        "Linux auf Apple Silicon: Aurora-Beta für Macs mit M1 bis M6 und A18 Pro"
+      ]
+    },
+    {
+      "id": "gen-ai",
+      "name": "Generative KI & LLMs",
+      "items": [
+        {
+          "title": "Nicht nur RAM: Was dein nächstes Smartphone ebenfalls teurer machen könnte",
+          "link": "https://t3n.de/news/darum-werden-smartphones-2027-teurer-1779893/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Werden Smartphones im Jahr 2027 teurer? Durchgesickerte Informationen deuten darauf hin, da nicht nur der Speichermangel anhält, sondern auch Snapdragon-Chips teurer werden. weiterlesen auf t3n.de",
+          "published": "Wed, 23 Dec 2026 11:45:47 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Massiver Beschwerdeanstieg: Wie Datenschutzbehörden mit der KI-Flut umgehen",
+          "link": "https://netzpolitik.org/2026/massiver-beschwerdeanstieg-wie-datenschutzbehoerden-mit-der-ki-flut-umgehen/",
+          "summary": "Die Datenschutzbeauftragten von Berlin und Baden-Württemberg: Meike Kamp und Tobias Keber – Alle Rechte vorbehalten: Annette Koroll und LfDI BW Mehr Beschwerden, mehr Anfragen, mehr Datenpannen: Im Interview erklären zwei Landesdatenschutzbeauftragte, ob sie KI-generierte Beschwerden erkennen, wie sich ihre Behörden verändern müssen und warum sie sich das Recht wünschen, auch mal Nein zu sagen.",
+          "published": "Wed, 23 Dec 2026 10:36:53 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
+          "link": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this article, author Tejas Kumar discusses the failures an LLM judge can hide, the experiments that expose them, and the application changes needed to turn those findings into reliable release checks. By Tejas Kumar",
+          "published": "Wed, 23 Dec 2026 09:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Doch keine Gefahr durch KI und Quantencomputer? Bitcoin-Kurs steigt um 8 Prozent",
+          "link": "https://t3n.de/news/ki-quantencomputer-bitcoin-1779862/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Sorgen um die Sicherheit von Kryptowährungen hatten den Bitcoin-Kurs Anfang Dezember deutlich unter die Marke von 50.000 US-Dollar gedrückt. Jetzt scheint eine Anthropic-Studie Anleger:innen vorerst zu beruhigen. weiterlesen auf t3n.de",
+          "published": "Wed, 23 Dec 2026 09:30:55 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "„Ich habe mir erlaubt, nichts zu tun”: Dieses KI-Tool lehnt all deine Prompts ab – das ist der Grund",
+          "link": "https://t3n.de/news/ki-tool-lehnt-alle-prompts-ab-1779859/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Ein neues KI-Tool geht einen gänzlich anderen Weg als ChatGPT, Claude und Co. Denn &#8222;Claudn&#8217;t&#8220; beantwortet keine einzige Frage von User:innen. Warum das Tool so designt wurde und wer dahintersteckt. weiterlesen auf t3n.de",
+          "published": "Wed, 23 Dec 2026 09:00:18 +0100",
+          "source": "t3n.de - News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Generative KI & LLMs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Nicht nur RAM: Was dein nächstes Smartphone ebenfalls teurer machen könnte",
+        "Massiver Beschwerdeanstieg: Wie Datenschutzbehörden mit der KI-Flut umgehen",
+        "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship"
+      ]
+    },
+    {
+      "id": "regulierung",
+      "name": "EU-Tech-Regulierung",
+      "items": [
+        {
+          "title": "Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work",
+          "link": "https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Viktor Petersson shares strategies for operationalizing Software Bills of Materials (SBOMs) ahead of EU Cyber Resilience Act deadlines. He covers building high-quality SBOMs in CI pipelines through creation, augmentation, enrichment, and Cosign attestation, avoiding monolithic container pitfalls, managing multi-component lifecycles, and scaling distribution using the Transparency Exchange API. By Viktor Petersson",
+          "published": "Wed, 23 Dec 2026 11:00:00 GMT",
+          "source": "InfoQ"
+        }
+      ],
+      "summary": "(1 Beitraege zu EU-Tech-Regulierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "name": "Open Source & Software Supply Chain",
+      "items": [
+        {
+          "title": "Jensen Huang und Nvidia: Nun gibt es eine Notfalllösung - statt fixer Nachfolgeregelung",
+          "link": "https://t3n.de/news/jensen-huang-und-nvidia-nun-gibt-es-eine-notfallloesung-statt-fixer-nachfolgeregelung-1779927/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Nvidia-Chef Jensen Huang ist bekannt dafür, eine Nachfolgeplanung beim Chip-Konzern abzulehnen. Nach den Turbulenzen um den Mitgründer gibt es nun zumindest eine Notfalllösung. weiterlesen auf t3n.de",
+          "published": "Wed, 23 Dec 2026 12:15:55 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Whatsapp: So kannst du Nachrichten bald schneller vorplanen",
+          "link": "https://t3n.de/news/whatsapp-nachrichten-schneller-vorplanen-1779871/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Erst kürzlich führte Whatsapp ein Feature ein, mit dem du Nachrichten vorplanen kannst. Aber da es nicht auf den ersten Blick sichtbar ist, wissen viele nicht davon. Nun bringt Whatsapp einen Shortcut zum zeitversetzten Senden von Chatbotschaften. weiterlesen auf t3n.de",
+          "published": "Wed, 23 Dec 2026 10:30:37 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Sammelkarten, Handtaschen, Elektronik: Wer mit Live-Shopping in Deutschland wirklich Geld verdient",
+          "link": "https://t3n.de/news/live-shopping-deutschland-geld-1779863/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Während der Corona-Pandemie galt Live-Shopping als einer der großen Hoffnungsträger im E-Commerce. Nun gewinnt das Format in Deutschland erneut an Dynamik; es w weiterlesen auf t3n.de",
+          "published": "Wed, 23 Dec 2026 08:30:54 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Genervt von Googles KI-Zusammenfassungen? Diese Erweiterung macht Schluss damit",
+          "link": "https://t3n.de/news/genervt-von-googles-ki-zusammenfassungen-diese-erweiterung-macht-schluss-damit-1779733/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Googles KI-Zusammenfassungen bestimmen mittlerweile die Ergebnisse der Suchmaschine. Doch das lässt sich jetzt mit einem neuen Browser-Addon rückgängig machen. Wie es funktioniert und wer hinter dem Tool steckt. weiterlesen auf t3n.de",
+          "published": "Tue, 22 Dec 2026 15:30:49 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Angriffe auf iPhones: Apple schließt mit iOS 27.3.1 eine bereits ausgenutzte Lücke",
+          "link": "https://t3n.de/news/angriffe-auf-iphones-apple-schliesst-mit-ios-27-3-1-eine-bereits-ausgenutzte-luecke-1779677/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Eine schwere Sicherheitslücke in iOS und iPadOS wurde laut Apple bereits für Exploits genutzt. Der Konzern hat deshalb alle seine Betriebssysteme aktualisiert. Ein bekanntes Problem bleibt aber offen. weiterlesen auf t3n.de",
+          "published": "Tue, 22 Dec 2026 13:00:58 +0100",
+          "source": "t3n.de - News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Open Source & Software Supply Chain im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Jensen Huang und Nvidia: Nun gibt es eine Notfalllösung - statt fixer Nachfolgeregelung",
+        "Whatsapp: So kannst du Nachrichten bald schneller vorplanen",
+        "Sammelkarten, Handtaschen, Elektronik: Wer mit Live-Shopping in Deutschland wirklich Geld verdient"
+      ]
+    }
+  ]
+}
