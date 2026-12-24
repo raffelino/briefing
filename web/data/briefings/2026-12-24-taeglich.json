@@ -1,0 +1,362 @@
+{
+  "date": "2026-12-24",
+  "mode": "taeglich",
+  "topics": [
+    {
+      "id": "data-ai",
+      "name": "Data & AI / Data Science",
+      "items": [
+        {
+          "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
+          "link": "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Databricks engineers described a software factory in which a lead agent coordinates role-based coding agents through a shared ticket board. They reported about 30% average cost savings from smart routing and named codebase readiness as the main bottleneck. By Mark Silvester",
+          "published": "Wed, 23 Dec 2026 22:00:00 GMT",
+          "source": "InfoQ"
+        }
+      ],
+      "summary": "(1 Beitraege zu Data & AI / Data Science im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org"
+      ]
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud-Architektur & Plattformen",
+      "items": [
+        {
+          "title": "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action",
+          "link": "https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "HashiCorp and IBM are looking to close a persistent gap in enterprise security: turning infrastructure vulnerability findings into controlled, verifiable remediation By Craig Risi",
+          "published": "Thu, 24 Dec 2026 12:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+          "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+          "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
+          "published": "Wed, 23 Dec 2026 12:00:55 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "HashiCorp Suspends HCP Terraform After CI Credential Theft",
+          "link": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build and distribute Terraform, Vault, Packer and Consul. HashiCorp has restricted releases, rotated credentials and, following a separate security incident affecting HCP Terraform, suspended its hosted service for an extended period. By Matt Saunders",
+          "published": "Wed, 23 Dec 2026 09:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Helmholtz-Forscher entwickeln Salzbatterie ohne kritische Rohstoffe",
+          "link": "https://www.heise.de/news/Forschungsteam-entwickelt-Salzbatterie-ohne-Nickel-11570735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Ein deutsch-schweizerisches Team will die bewährten Salzbatterien verbessern, indem es einen kritischen Rohstoff ersetzt.",
+          "published": "2026-12-23T12:53:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Developer-Häppchen: Tracebit lenkt KI-Agenten mit Videospielen ab",
+          "link": "https://www.heise.de/news/Developer-Haeppchen-Tracebit-lenkt-KI-Agenten-mit-Videospielen-ab-11562726.html",
+          "summary": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu OpenSilver, ADK, PHP, TensorFlow, Eclipse Theia, Kubernetes, Tracebit, KubeLB und log4cxx.",
+          "published": "2026-12-18T12:42:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Cloud-Architektur & Plattformen im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action",
+        "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+        "HashiCorp Suspends HCP Terraform After CI Credential Theft"
+      ]
+    },
+    {
+      "id": "software-architektur",
+      "name": "Software-Architektur & Java",
+      "items": [
+        {
+          "title": "Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte",
+          "link": "https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Skullet is an open-source library by Lochie Axon that generates skeleton loading states automatically. It measures content rendered unseen, using sample data, and traces a matching placeholder. It supports React, Vue, Svelte and vanilla JavaScript. It is at version 0.0.3, so the API may change, and a known custom-skeleton labelling limitation exists. By Daniel Curtis",
+          "published": "Thu, 24 Dec 2026 07:19:00 GMT",
+          "source": "InfoQ"
+        }
+      ],
+      "summary": "(1 Beitraege zu Software-Architektur & Java im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte"
+      ]
+    },
+    {
+      "id": "it-security",
+      "name": "IT-Sicherheit & Security by Design",
+      "items": [
+        {
+          "title": "heise-Angebot: iX-Workshop: Sichere Softwareentwicklung – Schwachstellen erkennen und vermeiden",
+          "link": "https://www.heise.de/news/iX-Workshop-Sichere-Softwareentwicklung-Schwachstellen-erkennen-und-vermeiden-11550335.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Lernen Sie praxisnah, wie Sie Schwachstellen in Anwendungen gezielt vorbeugen und einen sicheren Entwicklungsprozess in Ihrem Unternehmen verankern.",
+          "published": "2026-12-24T08:00:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Datenlecks bei Kalorienzähler-App Yazio und Nestlé",
+          "link": "https://www.heise.de/news/Datenlecks-bei-Kalorienzaehler-App-Yazio-und-Nestle-11570235.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Bereits Mitte November kam es zum Datenabfluss bei der Diät-App Yazio. Auch beim Lebensmittelkonzern Nestlé kopierten Angreifer Daten.",
+          "published": "2026-12-23T09:28:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Warnung vor Angriffen auf Lücken in ServiceNow AI Platform und iOS",
+          "link": "https://www.heise.de/news/Warnung-vor-Angriffen-auf-Luecken-in-ServiceNow-AI-Platform-und-iOS-11570193.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Die US-IT-Sicherheitsbehörde CISA bestätigt Angriffe auf eine am Montag geschlossene iOS-Lücke und die ServiceNow AI Platform.",
+          "published": "2026-12-23T08:23:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Monatliches PHP-Update: Kritische Sicherheitslücken in untypischen Setups",
+          "link": "https://www.heise.de/news/PHP-Updates-stopfen-kritische-Luecken-fuer-untypische-Installationen-11564326.html",
+          "summary": "Die PHP-Entwickler schließen kritische Schwachstellen, die Nicht-Standard-Konfigurationen betreffen. Sie drängen zum raschen Upgrade.",
+          "published": "2026-12-17T14:30:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "20 Jahre Twilight Princess: Erst kein Fisch an der Angel, dann wieder im Zelda-Fieber",
+          "link": "https://www.golem.de/news/20-jahre-twilight-princess-erst-kein-fisch-an-der-angel-dann-wieder-im-zelda-fieber-2612-216559.html",
+          "summary": "Link als Wolf und Schwertkämpfe zu Pferd: Twilight Princess war vor 20 Jahren ein ungewöhnliches Zelda - und begeistert mich, trotz zähen Einstiegs, auch beim Wiederspielen. Von Sönke Siemens und Benedikt Plass-Fleßenkämper ( Zelda , Nintendo )",
+          "published": "2026-12-24T12:00:11+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(5 Beitraege zu IT-Sicherheit & Security by Design im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "heise-Angebot: iX-Workshop: Sichere Softwareentwicklung – Schwachstellen erkennen und vermeiden",
+        "Datenlecks bei Kalorienzähler-App Yazio und Nestlé",
+        "Warnung vor Angriffen auf Lücken in ServiceNow AI Platform und iOS"
+      ]
+    },
+    {
+      "id": "devops-test",
+      "name": "DevOps & Test-Automatisierung",
+      "items": [
+        {
+          "title": "Netzpolitischer Jahresrückblick: Was uns 2026 umgetrieben hat – und worauf wir 2027 unseren Blick richten",
+          "link": "https://netzpolitik.org/2026/was-uns-2026-umgetrieben-hat-und-worauf-wir-2027-unseren-blick-richten/",
+          "summary": "– Gemeinfrei-ähnlich freigegeben durch unsplash.com: Sterne: Annie Spratt | Baum: Alain Gehri | Gesichter: Darja Preuss Ein ereignisreiches Jahr neigt sich dem Ende zu. Was hat die Redakteur*innen 2026 umgetrieben, begeistert, bewegt – und frustriert? Und mit welchen Erwartungen blicken sie in das kommende Jahr? Eine Auswahl.",
+          "published": "Thu, 24 Dec 2026 09:09:05 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "„Grenzpartnerschaft“: Innenminister Dobrindt verhandelt mit den USA über Zugriff auf deutsche Polizeidaten",
+          "link": "https://netzpolitik.org/2026/grenzpartnerschaft-innenminister-dobrindt-verhandelt-mit-den-usa-ueber-zugriff-auf-deutsche-polizeidaten/",
+          "summary": "Bundesinnenminister Alexander Dobrindt will jetzt Einzelheiten mit den USA verhandeln. (Archivbild) – Alle Rechte vorbehalten: IMAGO / Jens Schicke Die EU-Kommission hat mit den USA eine „Grenzpartnerschaft“ vereinbart. Für diese Abfrage persönlicher und biometrischer Daten braucht es nun bilaterale Verträge. Die Bundesregierung will das Abkommen vor Parlamentsbeschluss anwenden.",
+          "published": "Thu, 24 Dec 2026 06:37:42 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Agentic AI resilience requires more than automating SRE firefighting",
+          "link": "https://thenewstack.io/agentic-ai-sre-resilience/",
+          "summary": "Using artificial intelligence for site reliability engineering &#8212; AI SRE &#8212; is an obvious and increasingly popular use of the The post Agentic AI resilience requires more than automating SRE firefighting appeared first on The New Stack .",
+          "published": "Wed, 23 Dec 2026 15:00:00 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Anzeige: Geschäftsreise planen: Praktische Tipps für mehr Effizienz",
+          "link": "https://www.golem.de/news/anzeige-geschaeftsreise-planen-praktische-tipps-fuer-mehr-effizienz-2612-216618.html",
+          "summary": "Von der Buchung über Versicherung und Lounge bis zu Mobilität und Reisekosten: So holst du aus einer Geschäftsreise das Beste für dein Business raus. ( Reisen , Wirtschaft )",
+          "published": "2026-12-24T09:00:10+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(4 Beitraege zu DevOps & Test-Automatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Netzpolitischer Jahresrückblick: Was uns 2026 umgetrieben hat – und worauf wir 2027 unseren Blick richten",
+        "„Grenzpartnerschaft“: Innenminister Dobrindt verhandelt mit den USA über Zugriff auf deutsche Polizeidaten",
+        "Agentic AI resilience requires more than automating SRE firefighting"
+      ]
+    },
+    {
+      "id": "agile-ux",
+      "name": "Agile Methoden & UX/UI",
+      "items": [
+        {
+          "title": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
+          "link": "https://www.infoq.com/news/2026/12/exact-cross-platform-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Created by the team behind the popular Expo framework for React, Exact is an \"agent native\", Rust-based framework for building cross-platform apps for iOS, Android, Linux, web, macOS, and other platforms from a single source. By Sergio De Simone",
+          "published": "Wed, 23 Dec 2026 21:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Elektronische Fußfessel: „Die Annahme, mein Mandant sei gefährlich, hat keine Grundlage“",
+          "link": "https://netzpolitik.org/2026/elektronische-fussfessel-die-annahme-mein-mandant-sei-gefaehrlich-hat-keine-grundlage/",
+          "summary": "Das Gerät, das Einar Aufurths Mandant tragen muss, ist nicht ganz so mittelalterlich. – Vereinfachte Pixabay Lizenz: MasterTux N. muss eine elektronische Fußfessel tragen. Er ist eines linksradikalen Brandanschlags mitverdächtig. Doch Ermittlungsmaßnahmen gegen ihn waren rechtswidrig. Das Landgericht Berlin sieht keinen Anfangsverdacht. Was bedeutet das für den Fußfesseleinsatz? Wir fragen den Anwalt des Betroffenen.",
+          "published": "Wed, 23 Dec 2026 12:06:58 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "systemd lernt Rust und sichert Festplatten doppelt ab",
+          "link": "https://www.heise.de/news/systemd-263-Doppelt-haelt-besser-auch-beim-Entsperren-11566031.html",
+          "summary": "Verschlüsselte Datenträger doppelt absichern und Terminalsitzungen später fortsetzen: systemd 263 bringt neue Funktionen für Linux-Nutzer und Administratoren.",
+          "published": "2026-12-18T13:17:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Anzeige: Linux-Systeme mit Bash, systemd und SSH administrieren",
+          "link": "https://www.golem.de/news/anzeige-linux-systeme-mit-bash-systemd-und-ssh-administrieren-2612-216428.html",
+          "summary": "Die Linux-Systemadministration reicht von der Benutzerverwaltung bis zur Fernwartung. Ein fünftägiger Workshop vermittelt die Grundlagen für mehrere Distributionen. ( Golem Karrierewelt , Suse )",
+          "published": "2026-12-23T18:45:09+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "Violet Phone: Smartphone kommt mit nur 6 Apps, Vibe-Coding soll den Rest erledigen",
+          "link": "https://www.golem.de/news/violet-phone-smartphone-kommt-mit-nur-6-apps-vibe-coding-soll-den-rest-erledigen-2612-216695.html",
+          "summary": "Das Violet Phone hat weder Android noch Linux als Betriebssystem. Nutzerinnen sollen dem KI-System per Vibe-Coding Apps hinzufügen. ( Smartphone , KI )",
+          "published": "2026-12-23T12:39:07+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(5 Beitraege zu Agile Methoden & UX/UI im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
+        "Elektronische Fußfessel: „Die Annahme, mein Mandant sei gefährlich, hat keine Grundlage“",
+        "systemd lernt Rust und sichert Festplatten doppelt ab"
+      ]
+    },
+    {
+      "id": "gen-ai",
+      "name": "Generative KI & LLMs",
+      "items": [
+        {
+          "title": "Article: InfoQ Software Architecture and Design Trends Report - 2026",
+          "link": "https://www.infoq.com/articles/architecture-trends-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "InfoQ's 2026 Architecture and Design Trends Report finds AI dominating the Innovators and Early Adopters categories. Key topics include AI gateways, harness engineering, continuous AI evaluation, AI software factories, and agent interoperability protocols (MCP, A2A). Mature topics like serverless and event sourcing were dropped from the graph. By Rafał Gancarz, Thomas Betts, Leela Kumili, Daniel Bryant, Eran Stiller, Matt Foster",
+          "published": "Thu, 24 Dec 2026 11:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "„Figure it out” und Rückfragen: Diese Prompt-Tipps haben sich 2026 bewährt",
+          "link": "https://t3n.de/news/figure-it-out-und-rueckfragen-diese-prompt-tipps-haben-sich-2026-bewaehrt-1779368/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Ein Jahr Prompten, viele Tests: Renate von RenateGPT blickt im MeisterPrompter-Podcast auf die Tipps zurück, die im Alltag wirklich helfen. Sie sind einfach, schnell umgesetzt und funktionieren mit jedem Chatbot. weiterlesen auf t3n.de",
+          "published": "Thu, 24 Dec 2026 10:00:35 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Anthropic: KI-Agenten entziehen sich der Überprüfung durch Menschen und KI-Modelle",
+          "link": "https://t3n.de/news/anthropic-ki-agenten-metr-1779960/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Eine Prüfung der KI-Modelle von Anthropic hat ergeben, dass sich KI-Agenten der Kontrolle durch Menschen und andere KI-Tools zunehmend entziehen könnten. Anthropic spielt die potenzielle Gefahr herunter, will aber Gegenmaßnahmen prüfen. weiterlesen auf t3n.de",
+          "published": "Wed, 23 Dec 2026 21:59:31 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test",
+          "link": "https://thenewstack.io/metr-anthropic-agent-monitoring/",
+          "summary": "&#8220;We are no longer confident that internally deployed agents aren&#8217;t capable of exploiting these vulnerabilities undetected,&#8221; researchers at METR wrote The post Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test appeared first on The New Stack .",
+          "published": "Wed, 23 Dec 2026 18:11:58 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it",
+          "link": "https://thenewstack.io/claude-opus-5-6-tested/",
+          "summary": "Anthropic launched Claude Opus 5.6 on Monday, December 21st, calling it a substantial improvement over Claude Opus 5.5. With what The post Claude Opus 5.6 vs. Opus 5.5: Anthropic said it&#8217;s substantially better, so we tested it appeared first on The New Stack .",
+          "published": "Wed, 23 Dec 2026 17:00:00 +0000",
+          "source": "The New Stack"
+        }
+      ],
+      "summary": "(5 Beitraege zu Generative KI & LLMs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Article: InfoQ Software Architecture and Design Trends Report - 2026",
+        "„Figure it out” und Rückfragen: Diese Prompt-Tipps haben sich 2026 bewährt",
+        "Anthropic: KI-Agenten entziehen sich der Überprüfung durch Menschen und KI-Modelle"
+      ]
+    },
+    {
+      "id": "regulierung",
+      "name": "EU-Tech-Regulierung",
+      "items": [
+        {
+          "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+          "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+          "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+          "published": "Wed, 23 Dec 2026 17:22:03 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work",
+          "link": "https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Viktor Petersson shares strategies for operationalizing Software Bills of Materials (SBOMs) ahead of EU Cyber Resilience Act deadlines. He covers building high-quality SBOMs in CI pipelines through creation, augmentation, enrichment, and Cosign attestation, avoiding monolithic container pitfalls, managing multi-component lifecycles, and scaling distribution using the Transparency Exchange API. By Viktor Petersson",
+          "published": "Wed, 23 Dec 2026 11:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "DSA-Datenbank: Marktplätze verschleiern illegale Ware mit AGB-Labels",
+          "link": "https://www.heise.de/news/DSA-Datenbank-Marktplaetze-verschleiern-illegale-Ware-mit-AGB-Labels-11570959.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Eine Auswertung von Verbraucherschützern nach dem DSA offenbart kaputte Zeitstempel bei Amazon, lange Laufzeiten bei Temu und kaum Treffer auf illegale Inhalte.",
+          "published": "2026-12-23T16:25:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Festplattenspieler INT 13h: Rattern und Modempfeifen gegen den Feiertagsstress",
+          "link": "https://www.heise.de/hintergrund/Festplattenspieler-INT-13h-Nerd-Nostalgie-fuer-stille-Minuten-im-Feiertagstrubel-11567110.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Zu viel Trubel an den Feiertagen? Klackernde Festplatten, pfeifende Modems: Unser Browser-Tool simuliert Retro-Sounds – inklusive MIDI-Musik und Headcrash.",
+          "published": "2026-12-23T13:37:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Anzeige: Microsoft 365 datenschutzkonform konfigurieren und betreiben",
+          "link": "https://www.golem.de/news/anzeige-microsoft-365-datenschutzkonform-konfigurieren-und-betreiben-2612-216429.html",
+          "summary": "Wer Microsoft 365 DSGVO-konform betreiben will, muss Datenresidenz und Drittlandtransfers prüfen. Ein Workshop zeigt, welche technischen Möglichkeiten dafür bestehen. ( Golem Karrierewelt , Server-Applikationen )",
+          "published": "2026-12-24T07:15:10+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(5 Beitraege zu EU-Tech-Regulierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+        "Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work",
+        "DSA-Datenbank: Marktplätze verschleiern illegale Ware mit AGB-Labels"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "name": "Open Source & Software Supply Chain",
+      "items": [
+        {
+          "title": "Eigener CalDAV-Server: So geht Terminverwaltung ohne Cloud",
+          "link": "https://t3n.de/news/caldav-server-einrichten-termine-kalender-1759947/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Unsere Terminkalender enthalten teils extrem persönliche Informationen über uns. Dennoch vertrauen wir sie meist der Cloud an. Es geht auch anders – mit dem ric weiterlesen auf t3n.de",
+          "published": "Thu, 24 Dec 2026 08:00:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "One of the most intricate planetary missions ever stung by its own complexity",
+          "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+          "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+          "published": "Wed, 23 Dec 2026 19:00:10 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+          "link": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+          "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+          "published": "Wed, 23 Dec 2026 15:30:14 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "2026: Das Jahr in Zahlen",
+          "link": "https://netzpolitik.org/2026/2026-das-jahr-in-zahlen/",
+          "summary": "Hier kommt \"netzpolitik.org unwrapped\" – Gemeinfrei-ähnlich freigegeben durch unsplash.com: Cooper Hofmann Hier kommen die ziemlich harten Zahlen zu netzpolitik.org im Jahr 2026. Wir haben zusammengesucht, was sich beziffern lässt: Klickzahlen, Newsletter-Abonnent:innen, aktualisierte Software-Pakete und wie viel Milch in unseren Kaffee geflossen ist.",
+          "published": "Wed, 23 Dec 2026 13:52:19 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Jensen Huang und Nvidia: Nun gibt es eine Notfalllösung - statt fixer Nachfolgeregelung",
+          "link": "https://t3n.de/news/jensen-huang-und-nvidia-nun-gibt-es-eine-notfallloesung-statt-fixer-nachfolgeregelung-1779927/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Nvidia-Chef Jensen Huang ist bekannt dafür, eine Nachfolgeplanung beim Chip-Konzern abzulehnen. Nach den Turbulenzen um den Mitgründer gibt es nun zumindest eine Notfalllösung. weiterlesen auf t3n.de",
+          "published": "Wed, 23 Dec 2026 12:15:55 +0100",
+          "source": "t3n.de - News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Open Source & Software Supply Chain im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Eigener CalDAV-Server: So geht Terminverwaltung ohne Cloud",
+        "One of the most intricate planetary missions ever stung by its own complexity",
+        "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons"
+      ]
+    }
+  ]
+}
