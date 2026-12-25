@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-25",
+  "mode": "taeglich",
+  "topics": [
+    {
+      "id": "cloud",
+      "name": "Cloud-Architektur & Plattformen",
+      "items": [
+        {
+          "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
+          "link": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "AWS recently introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL, allowing multiple independent database clusters to be managed as a single group. The feature coordinates upgrades, maintenance, telemetry, and backups, including point-in-time recovery across clusters. By Renato Losio",
+          "published": "Fri, 25 Dec 2026 07:09:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action",
+          "link": "https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "HashiCorp and IBM are looking to close a persistent gap in enterprise security: turning infrastructure vulnerability findings into controlled, verifiable remediation By Craig Risi",
+          "published": "Thu, 24 Dec 2026 12:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Helmholtz-Forscher entwickeln Salzbatterie ohne kritische Rohstoffe",
+          "link": "https://www.heise.de/news/Forschungsteam-entwickelt-Salzbatterie-ohne-Nickel-11570735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Ein deutsch-schweizerisches Team will die bewährten Salzbatterien verbessern, indem es einen kritischen Rohstoff ersetzt.",
+          "published": "2026-12-23T12:53:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Developer-Häppchen: Tracebit lenkt KI-Agenten mit Videospielen ab",
+          "link": "https://www.heise.de/news/Developer-Haeppchen-Tracebit-lenkt-KI-Agenten-mit-Videospielen-ab-11562726.html",
+          "summary": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu OpenSilver, ADK, PHP, TensorFlow, Eclipse Theia, Kubernetes, Tracebit, KubeLB und log4cxx.",
+          "published": "2026-12-18T12:42:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "PwC und Nvidia: Whiskey mit Jensen Huang bringt PwC-Chef Ärger ein",
+          "link": "https://www.golem.de/news/pwc-und-nvidia-whiskey-mit-jensen-huang-bringt-pwc-chef-aerger-ein-2612-216720.html",
+          "summary": "Ein Auftritt von PwC-USA-Chef Griggs mit Nvidia-Gründer Huang wirft Fragen zur Unabhängigkeit der Abschlussprüfung auf. ( Nvidia , Wirtschaft )",
+          "published": "2026-12-24T14:43:01+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(5 Beitraege zu Cloud-Architektur & Plattformen im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
+        "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action",
+        "Helmholtz-Forscher entwickeln Salzbatterie ohne kritische Rohstoffe"
+      ]
+    },
+    {
+      "id": "software-architektur",
+      "name": "Software-Architektur & Java",
+      "items": [
+        {
+          "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+          "link": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, and automated benchmarks that caught a performance regression. Upgrading requires handling breaking changes, and ALP and ColumnWriter remain experimental. By Olimpiu Pop",
+          "published": "Fri, 25 Dec 2026 06:06:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte",
+          "link": "https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Skullet is an open-source library by Lochie Axon that generates skeleton loading states automatically. It measures content rendered unseen, using sample data, and traces a matching placeholder. It supports React, Vue, Svelte and vanilla JavaScript. It is at version 0.0.3, so the API may change, and a known custom-skeleton labelling limitation exists. By Daniel Curtis",
+          "published": "Thu, 24 Dec 2026 07:19:00 GMT",
+          "source": "InfoQ"
+        }
+      ],
+      "summary": "(2 Beitraege zu Software-Architektur & Java im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+        "Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte"
+      ]
+    },
+    {
+      "id": "it-security",
+      "name": "IT-Sicherheit & Security by Design",
+      "items": [
+        {
+          "title": "heise-Angebot: iX-Workshop: Sichere Softwareentwicklung – Schwachstellen erkennen und vermeiden",
+          "link": "https://www.heise.de/news/iX-Workshop-Sichere-Softwareentwicklung-Schwachstellen-erkennen-und-vermeiden-11550335.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Lernen Sie praxisnah, wie Sie Schwachstellen in Anwendungen gezielt vorbeugen und einen sicheren Entwicklungsprozess in Ihrem Unternehmen verankern.",
+          "published": "2026-12-24T08:00:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Monatliches PHP-Update: Kritische Sicherheitslücken in untypischen Setups",
+          "link": "https://www.heise.de/news/PHP-Updates-stopfen-kritische-Luecken-fuer-untypische-Installationen-11564326.html",
+          "summary": "Die PHP-Entwickler schließen kritische Schwachstellen, die Nicht-Standard-Konfigurationen betreffen. Sie drängen zum raschen Upgrade.",
+          "published": "2026-12-17T14:30:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "20 Jahre Twilight Princess: Erst kein Fisch an der Angel, dann wieder im Zelda-Fieber",
+          "link": "https://www.golem.de/news/20-jahre-twilight-princess-erst-kein-fisch-an-der-angel-dann-wieder-im-zelda-fieber-2612-216559.html",
+          "summary": "Link als Wolf und Schwertkämpfe zu Pferd: Twilight Princess war vor 20 Jahren ein ungewöhnliches Zelda - und begeistert mich, trotz zähen Einstiegs, auch beim Wiederspielen. Von Sönke Siemens und Benedikt Plass-Fleßenkämper ( Zelda , Nintendo )",
+          "published": "2026-12-24T12:00:11+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(3 Beitraege zu IT-Sicherheit & Security by Design im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "heise-Angebot: iX-Workshop: Sichere Softwareentwicklung – Schwachstellen erkennen und vermeiden",
+        "Monatliches PHP-Update: Kritische Sicherheitslücken in untypischen Setups",
+        "20 Jahre Twilight Princess: Erst kein Fisch an der Angel, dann wieder im Zelda-Fieber"
+      ]
+    },
+    {
+      "id": "devops-test",
+      "name": "DevOps & Test-Automatisierung",
+      "items": [
+        {
+          "title": "Netzpolitischer Jahresrückblick: Was uns 2026 umgetrieben hat – und worauf wir 2027 unseren Blick richten",
+          "link": "https://netzpolitik.org/2026/was-uns-2026-umgetrieben-hat-und-worauf-wir-2027-unseren-blick-richten/",
+          "summary": "– Gemeinfrei-ähnlich freigegeben durch unsplash.com: Sterne: Annie Spratt | Baum: Alain Gehri | Gesichter: Darja Preuss Ein ereignisreiches Jahr neigt sich dem Ende zu. Was hat die Redakteur*innen 2026 umgetrieben, begeistert, bewegt – und frustriert? Und mit welchen Erwartungen blicken sie in das kommende Jahr? Eine Auswahl.",
+          "published": "Thu, 24 Dec 2026 09:09:05 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "„Grenzpartnerschaft“: Innenminister Dobrindt verhandelt mit den USA über Zugriff auf deutsche Polizeidaten",
+          "link": "https://netzpolitik.org/2026/grenzpartnerschaft-innenminister-dobrindt-verhandelt-mit-den-usa-ueber-zugriff-auf-deutsche-polizeidaten/",
+          "summary": "Bundesinnenminister Alexander Dobrindt will jetzt Einzelheiten mit den USA verhandeln. (Archivbild) – Alle Rechte vorbehalten: IMAGO / Jens Schicke Die EU-Kommission hat mit den USA eine „Grenzpartnerschaft“ vereinbart. Für diese Abfrage persönlicher und biometrischer Daten braucht es nun bilaterale Verträge. Die Bundesregierung will das Abkommen vor Parlamentsbeschluss anwenden.",
+          "published": "Thu, 24 Dec 2026 06:37:42 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Anzeige: Geschäftsreise planen: Praktische Tipps für mehr Effizienz",
+          "link": "https://www.golem.de/news/anzeige-geschaeftsreise-planen-praktische-tipps-fuer-mehr-effizienz-2612-216618.html",
+          "summary": "Von der Buchung über Versicherung und Lounge bis zu Mobilität und Reisekosten: So holst du aus einer Geschäftsreise das Beste für dein Business raus. ( Reisen , Wirtschaft )",
+          "published": "2026-12-24T09:00:10+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(3 Beitraege zu DevOps & Test-Automatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Netzpolitischer Jahresrückblick: Was uns 2026 umgetrieben hat – und worauf wir 2027 unseren Blick richten",
+        "„Grenzpartnerschaft“: Innenminister Dobrindt verhandelt mit den USA über Zugriff auf deutsche Polizeidaten",
+        "Anzeige: Geschäftsreise planen: Praktische Tipps für mehr Effizienz"
+      ]
+    },
+    {
+      "id": "agile-ux",
+      "name": "Agile Methoden & UX/UI",
+      "items": [
+        {
+          "title": "Interview mit Michel Küppers: „Hinter der Forderung nach Bürokratieabbau stehen Verteilungskonflikte“",
+          "link": "https://netzpolitik.org/2026/interview-hinter-der-forderung-nach-buerokratieabbau-stehen-verteilungskonflikte/",
+          "summary": "Die Bürokratie hindert uns am Vorankommen, heißt es oft. Aber stimmt das? – CC-BY 4.0 : https://betterimagesofai.org Weniger Verwaltung ist gut für die Staatskasse, die Wirtschaft und die Bürger:innen? Der Jurist Michel Küppers misstraut diesem politischen Gemeinplatz. Im Gespräch mit netzpolitik.org warnt er vor technokratischen Träumereien und gezielter Entpolitisierung. Seine Alternative: mehr Politik wagen.",
+          "published": "Fri, 25 Dec 2026 08:58:57 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Im Livestream oder vor Ort: 17 spannende Vorträge auf dem Chaos Communication Congress",
+          "link": "https://netzpolitik.org/2026/im-livestream-oder-vor-ort-17-spannende-vortraege-auf-dem-chaos-communication-congress/",
+          "summary": "Szene vom 37C3. – CC-BY-NC 2.0 : Karol Roller, Bearbeitung: netzpolitik.org Studierende stürzen einen Autokraten, Aktivist*innen entlarven einen Spitzel und Betriebsräte bekämpfen KI. Wer nicht zu den Vor-Ort-Besucher*innen gehört, kann viele Vorträge von Europas größtem Hackerkongress online verfolgen. Eine Portion Highlights vom 40C3.",
+          "published": "Fri, 25 Dec 2026 07:08:51 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "systemd lernt Rust und sichert Festplatten doppelt ab",
+          "link": "https://www.heise.de/news/systemd-263-Doppelt-haelt-besser-auch-beim-Entsperren-11566031.html",
+          "summary": "Verschlüsselte Datenträger doppelt absichern und Terminalsitzungen später fortsetzen: systemd 263 bringt neue Funktionen für Linux-Nutzer und Administratoren.",
+          "published": "2026-12-18T13:17:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "(g+) Steam Machine im Test: Valves Steam Machine überzeugt vor allem als Linux-PC",
+          "link": "https://www.golem.de/news/steam-machine-im-test-valves-steam-machine-ueberzeugt-vor-allem-als-linux-pc-2612-216665.html",
+          "summary": "Der Mini-PC mit SteamOS ist leise und sparsam, schafft Spiele in Full HD und WQHD, kostet aber mehr als 1.000 Euro. Ein Test von Marius Quabeck ( Steam Machine , Steam )",
+          "published": "2026-12-25T10:00:07+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "Anzeige: Linux-Systeme mit Bash, systemd und SSH administrieren",
+          "link": "https://www.golem.de/news/anzeige-linux-systeme-mit-bash-systemd-und-ssh-administrieren-2612-216428.html",
+          "summary": "Die Linux-Systemadministration reicht von der Benutzerverwaltung bis zur Fernwartung. Ein fünftägiger Workshop vermittelt die Grundlagen für mehrere Distributionen. ( Golem Karrierewelt , Suse )",
+          "published": "2026-12-23T18:45:09+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(5 Beitraege zu Agile Methoden & UX/UI im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Interview mit Michel Küppers: „Hinter der Forderung nach Bürokratieabbau stehen Verteilungskonflikte“",
+        "Im Livestream oder vor Ort: 17 spannende Vorträge auf dem Chaos Communication Congress",
+        "systemd lernt Rust und sichert Festplatten doppelt ab"
+      ]
+    },
+    {
+      "id": "gen-ai",
+      "name": "Generative KI & LLMs",
+      "items": [
+        {
+          "title": "„Du darfst nicht lügen“: Wie bringen wir der KI bei, was gut und was böse ist?",
+          "link": "https://t3n.de/news/du-darfst-nicht-luegen-wie-bringen-wir-der-ki-bei-was-gut-und-was-boese-ist-1779603/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Große KI-Entwickler treiben viel Aufwand, damit ihre Modelle nicht Amok laufen. Trotzdem hacken ihre Agenten fremde Systeme, sabotieren ihre mögliche Abschaltun weiterlesen auf t3n.de",
+          "published": "Fri, 25 Dec 2026 10:30:55 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Zur Überwachung von KI: OpenAI-CEO Sam Altman schlägt neue Bundesbehörde vor",
+          "link": "https://t3n.de/news/zur-ueberwachung-von-ki-openai-ceo-sam-altman-schlaegt-neue-bundesbehoerde-vor-1779983/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Lange hat sich OpenAI gegen eine staatliche Regulierung der KI-Entwicklung gesträubt. Das hat sich inzwischen geändert. Aber wie ernst meint der ChatGPT-Anbieter seine Sicherheitsbestrebungen wirklich? weiterlesen auf t3n.de",
+          "published": "Fri, 25 Dec 2026 10:12:43 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+          "link": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task datasets, and evaluation harness. By Sergio De Simone",
+          "published": "Thu, 24 Dec 2026 21:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it",
+          "link": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/",
+          "summary": "Moonshot AI&#8217;s Kimi K3.1 Pro passed only three out of 45 trials on Letta&#8217;s FrontierMemory benchmark, with or without access The post Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it appeared first on The New Stack .",
+          "published": "Thu, 24 Dec 2026 20:17:09 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Article: InfoQ Software Architecture and Design Trends Report - 2026",
+          "link": "https://www.infoq.com/articles/architecture-trends-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "InfoQ's 2026 Architecture and Design Trends Report finds AI dominating the Innovators and Early Adopters categories. Key topics include AI gateways, harness engineering, continuous AI evaluation, AI software factories, and agent interoperability protocols (MCP, A2A). Mature topics like serverless and event sourcing were dropped from the graph. By Rafał Gancarz, Thomas Betts, Leela Kumili, Daniel Bryant, Eran Stiller, Matt Foster",
+          "published": "Thu, 24 Dec 2026 11:00:00 GMT",
+          "source": "InfoQ"
+        }
+      ],
+      "summary": "(5 Beitraege zu Generative KI & LLMs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "„Du darfst nicht lügen“: Wie bringen wir der KI bei, was gut und was böse ist?",
+        "Zur Überwachung von KI: OpenAI-CEO Sam Altman schlägt neue Bundesbehörde vor",
+        "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio"
+      ]
+    },
+    {
+      "id": "regulierung",
+      "name": "EU-Tech-Regulierung",
+      "items": [
+        {
+          "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+          "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+          "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+          "published": "Thu, 24 Dec 2026 15:00:23 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Niederlande: Verkaufsverbot für Meta-Brillen, Verarbeitungsverbot für Bilddaten",
+          "link": "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Wegen schwerer DSGVO-Verstöße und Risiken für die Privatsphäre stoppt ein Gericht in Amsterdam den Verkauf von Metas smarten Brillen.",
+          "published": "2026-12-24T15:19:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "DSA-Datenbank: Marktplätze verschleiern illegale Ware mit AGB-Labels",
+          "link": "https://www.heise.de/news/DSA-Datenbank-Marktplaetze-verschleiern-illegale-Ware-mit-AGB-Labels-11570959.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Eine Auswertung von Verbraucherschützern nach dem DSA offenbart kaputte Zeitstempel bei Amazon, lange Laufzeiten bei Temu und kaum Treffer auf illegale Inhalte.",
+          "published": "2026-12-23T16:25:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Festplattenspieler INT 13h: Rattern und Modempfeifen gegen den Feiertagsstress",
+          "link": "https://www.heise.de/hintergrund/Festplattenspieler-INT-13h-Nerd-Nostalgie-fuer-stille-Minuten-im-Feiertagstrubel-11567110.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Zu viel Trubel an den Feiertagen? Klackernde Festplatten, pfeifende Modems: Unser Browser-Tool simuliert Retro-Sounds – inklusive MIDI-Musik und Headcrash.",
+          "published": "2026-12-23T13:37:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Anzeige: Microsoft 365 datenschutzkonform konfigurieren und betreiben",
+          "link": "https://www.golem.de/news/anzeige-microsoft-365-datenschutzkonform-konfigurieren-und-betreiben-2612-216429.html",
+          "summary": "Wer Microsoft 365 DSGVO-konform betreiben will, muss Datenresidenz und Drittlandtransfers prüfen. Ein Workshop zeigt, welche technischen Möglichkeiten dafür bestehen. ( Golem Karrierewelt , Server-Applikationen )",
+          "published": "2026-12-24T07:15:10+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(5 Beitraege zu EU-Tech-Regulierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+        "Niederlande: Verkaufsverbot für Meta-Brillen, Verarbeitungsverbot für Bilddaten",
+        "DSA-Datenbank: Marktplätze verschleiern illegale Ware mit AGB-Labels"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "name": "Open Source & Software Supply Chain",
+      "items": [
+        {
+          "title": "Frustrierende Jobsuche: Laut diesem Startup-Gründer sind etablierte Karriereplattformen ein Teil des Problems",
+          "link": "https://t3n.de/news/frustrierende-jobsuche-laut-diesem-startup-gruender-sind-etablierte-karriereplattformen-ein-teil-des-problems-1779979/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Viele Arbeitsuchende starten mit gedämpften Erwartungen ins neue Jahr. Ihr Frust könnte allerdings nicht nur am derzeit angespannten Arbeitsmarkt liegen – sondern auch an den Jobbörsen, auf denen sie suchen. weiterlesen auf t3n.de",
+          "published": "Fri, 25 Dec 2026 09:35:54 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Google Fotos frisst Cloud-Speicher? Diese Einstellung schont dein Limit",
+          "link": "https://t3n.de/news/google-fotos-speicher-sparen-1749330/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Die Backup-Funktion von Google Fotos ist praktisch. Allerdings wird dein Cloud-Speicher dadurch schneller voll, als dir wahrscheinlich lieb ist. Ein Trick kann dabei helfen, deine Bilder und Videos zu behalten und trotzdem Speicher einzusparen. weiterlesen auf t3n.de",
+          "published": "Fri, 25 Dec 2026 07:20:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Gmail vereinfacht dein Leben: So nutzt du Punkte und Pluszeichen für mehr Kontrolle im Postfach",
+          "link": "https://t3n.de/news/gmail-punkte-pluszeichen-trick-postfach-kontrolle-1746848/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Benötigst du eine neue Gmail-Adresse, aber dir einen neuen Account zu erstellen, ist zu umständlich? Dann gibt es eine praktische Alternative, mit der du in wenigen Handgriffen eine enorme Anzahl an neuen Adressen erstellen kannst. weiterlesen auf t3n.de",
+          "published": "Thu, 24 Dec 2026 14:30:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Eigener CalDAV-Server: So geht Terminverwaltung ohne Cloud",
+          "link": "https://t3n.de/news/caldav-server-einrichten-termine-kalender-1759947/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Unsere Terminkalender enthalten teils extrem persönliche Informationen über uns. Dennoch vertrauen wir sie meist der Cloud an. Es geht auch anders – mit dem ric weiterlesen auf t3n.de",
+          "published": "Thu, 24 Dec 2026 08:00:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "heise-Angebot: iX-Workshop: Keycloak – der fundierte Einstieg in IAM und SSO",
+          "link": "https://www.heise.de/news/iX-Workshop-Keycloak-der-fundierte-Einstieg-in-IAM-und-SSO-11550399.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "SSO und Multifaktor-Authentifizierung – mehr Sicherheit und einfache Zugangsverwaltung mit dem OpenID-Connect-Provider Keycloak.",
+          "published": "2026-12-25T10:00:00+01:00",
+          "source": "heise online News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Open Source & Software Supply Chain im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Frustrierende Jobsuche: Laut diesem Startup-Gründer sind etablierte Karriereplattformen ein Teil des Problems",
+        "Google Fotos frisst Cloud-Speicher? Diese Einstellung schont dein Limit",
+        "Gmail vereinfacht dein Leben: So nutzt du Punkte und Pluszeichen für mehr Kontrolle im Postfach"
+      ]
+    }
+  ]
+}
