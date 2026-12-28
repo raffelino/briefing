@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-28",
+  "mode": "taeglich",
+  "topics": [
+    {
+      "id": "cloud",
+      "name": "Cloud-Architektur & Plattformen",
+      "items": [
+        {
+          "title": "Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification",
+          "link": "https://www.infoq.com/news/2026/12/lean-code-verification/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Levent Alpöge reports using Anthropic's Claude to produce a Lean-verified proof of the Riemann Hypothesis and its generalised form, and released only the machine-checkable formalisation. The case shows how formal verification can check complex AI-assisted work, as in AWS's Cedar. Verification confirms logical validity, not intent or maintainability. By Olimpiu Pop",
+          "published": "Mon, 28 Dec 2026 06:06:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Developer-Häppchen: Tracebit lenkt KI-Agenten mit Videospielen ab",
+          "link": "https://www.heise.de/news/Developer-Haeppchen-Tracebit-lenkt-KI-Agenten-mit-Videospielen-ab-11562726.html",
+          "summary": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu OpenSilver, ADK, PHP, TensorFlow, Eclipse Theia, Kubernetes, Tracebit, KubeLB und log4cxx.",
+          "published": "2026-12-18T12:42:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Eudi-Wallet D-You: Wie sich digitale Identitäten stehlen lassen",
+          "link": "https://www.golem.de/news/eudi-wallet-d-you-wie-sich-digitale-identitaeten-stehlen-lassen-2612-216754.html",
+          "summary": "Die geplante digitale Brieftasche D-You lässt sich auch von Kriminellen übernehmen. Das ist nach Ansicht des CCC ohne großen Aufwand möglich. Ein Bericht von Friedhelm Greis ( EUDI-Wallet , Datenschutz )",
+          "published": "2026-12-28T01:22:05+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "EUDI-Wallet: D-You vorerst \"einfach nur eine teure App\"",
+          "link": "https://www.golem.de/news/eudi-wallet-d-you-vorerst-einfach-nur-eine-teure-app-2612-216750.html",
+          "summary": "In wenigen Tagen startet die deutsche Eudi-Wallet D-You. Doch die digitale Brieftasche ist für wichtige Zwecke nicht nutzbar. Ein Bericht von Friedhelm Greis ( 40C3 , Datenschutz )",
+          "published": "2026-12-27T18:53:02+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "Jailbreak: Neue PS5-Firmware nach nur neun Tagen geknackt",
+          "link": "https://www.golem.de/news/jailbreak-neue-ps5-firmware-nach-nur-neun-tagen-geknackt-2612-216749.html",
+          "summary": "Jailbreaks sind schon immer ein Katz-und-Maus-Spiel gewesen. Sony versucht sie mit mehr Updates zu verhindern - wegen KI mit mäßigem Erfolg. ( Playstation 5 , Sony )",
+          "published": "2026-12-27T15:12:11+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(5 Beitraege zu Cloud-Architektur & Plattformen im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification",
+        "Developer-Häppchen: Tracebit lenkt KI-Agenten mit Videospielen ab",
+        "Eudi-Wallet D-You: Wie sich digitale Identitäten stehlen lassen"
+      ]
+    },
+    {
+      "id": "software-architektur",
+      "name": "Software-Architektur & Java",
+      "items": [
+        {
+          "title": "Article: InfoQ Java Trends Report 2026",
+          "link": "https://www.infoq.com/articles/java-trends-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "This report summarizes how the InfoQ Java editorial team and several Java Champions currently see the adoption of technology and emerging trends within the Java and JVM space in 2026. We focus on Java the language, as well as related languages like Kotlin and Scala, the Java Virtual Machine (JVM), and Java-based frameworks and utilities. By Michael Redlich, Annelore Egger, Adam Bien, Nicolai Parlog, Sharat Chander",
+          "published": "Mon, 28 Dec 2026 11:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Podcast: Java Trends Report 2026 - Discussing Insights with Holly Cummins",
+          "link": "https://www.infoq.com/podcasts/java-trends-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "In this episode, Holly Cummins, Senior Technical Staff Member at IBM, sat down with podcast host Michael Redlich to discuss the key trends in the Java ecosystem for 2026. Topics discussed included the release of Quarkus 4.0, the impact of AI in software development and IT jobs, post-quantum cryptography, Java startup performance, and the evolution of the Java community. By Holly Cummins",
+          "published": "Mon, 28 Dec 2026 11:00:00 GMT",
+          "source": "InfoQ"
+        }
+      ],
+      "summary": "(2 Beitraege zu Software-Architektur & Java im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Article: InfoQ Java Trends Report 2026",
+        "Podcast: Java Trends Report 2026 - Discussing Insights with Holly Cummins"
+      ]
+    },
+    {
+      "id": "it-security",
+      "name": "IT-Sicherheit & Security by Design",
+      "items": [
+        {
+          "title": "Digitale Brieftasche „d‑you“: Von gebrochenen Versprechen und „faktischem Nutzungszwang“",
+          "link": "https://netzpolitik.org/2026/digitale-brieftasche-dyou-von-gebrochenen-versprechen-und-faktischem-nutzungszwang/",
+          "summary": "Die IT-Sicherheitsforscherin Bianca Kastl auf dem 40c3. – CC-BY-NC-SA 4.0 : netzpolitik.org In wenigen Tagen startet bundesweit die digitale Brieftasche „d‑you“. Auf dem Chaos Communication Congress geht die IT-Sicherheitsforscherin Bianca Kastl der Frage nach, welche Versprechen auf Selbstbestimmung und Sicherheit die Wallet umsetzt, welche sie bricht und welche Folgen das für Nutzer:innen hat.",
+          "published": "Sun, 27 Dec 2026 20:01:01 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Monatliches PHP-Update: Kritische Sicherheitslücken in untypischen Setups",
+          "link": "https://www.heise.de/news/PHP-Updates-stopfen-kritische-Luecken-fuer-untypische-Installationen-11564326.html",
+          "summary": "Die PHP-Entwickler schließen kritische Schwachstellen, die Nicht-Standard-Konfigurationen betreffen. Sie drängen zum raschen Upgrade.",
+          "published": "2026-12-17T14:30:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Hackerangriff: Coinbase verliert 80 Millionen Dollar in Kryptowährungen",
+          "link": "https://www.golem.de/news/hackerangriff-coinbase-verliert-80-millionen-dollar-in-kryptowaehrungen-2612-216769.html",
+          "summary": "Unbekannte greifen über eine Schwachstelle auf ein Einzahlungssystem der Kryptowährungsbörse Coinbase und erbeuten Unternehmensgelder. ( Kryptowährung , Sicherheitslücke )",
+          "published": "2026-12-28T12:35:11+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "(g+) Intelligente Robotik: Die nächste KI-Revolution könnte am Fließband stattfinden",
+          "link": "https://www.golem.de/news/intelligente-robotik-die-naechste-ki-revolution-koennte-am-fliessband-stattfinden-2612-216707.html",
+          "summary": "Bei Foxconn verkürzen intelligente Roboter die Montagezeiten, bei Siemens hat KI die Produktivität einer Verpackungslinie mehr als verdoppelt. Wie lernfähige Roboter schon heute die Produktivität steigern. Von The Editorial Board ( KI , Roboter )",
+          "published": "2026-12-27T18:00:08+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(4 Beitraege zu IT-Sicherheit & Security by Design im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Digitale Brieftasche „d‑you“: Von gebrochenen Versprechen und „faktischem Nutzungszwang“",
+        "Monatliches PHP-Update: Kritische Sicherheitslücken in untypischen Setups",
+        "Hackerangriff: Coinbase verliert 80 Millionen Dollar in Kryptowährungen"
+      ]
+    },
+    {
+      "id": "devops-test",
+      "name": "DevOps & Test-Automatisierung",
+      "items": [
+        {
+          "title": "KI bei medizinischen Fragen: Chatbots können richtige Antworten geben – und trotzdem gefährlich werden",
+          "link": "https://t3n.de/news/ki-bei-medizinischen-fragen-chatbots-koennen-richtige-antworten-geben-und-trotzdem-gefaehrlich-werden-1780085/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Laut ihren Anbietern verfügen Chatbots über Sicherheitsvorkehrungen, um medizinische Fehlinformationen zu vermeiden und so die Nutzer:innen zu schützen. Dass diese nicht ausreichen, legt eine neue Studie nahe. weiterlesen auf t3n.de",
+          "published": "Mon, 28 Dec 2026 10:40:04 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Ruby 4.1 beschleunigt parallele Programme und spart Speicher",
+          "link": "https://www.heise.de/news/Ruby-4-1-beschleunigt-parallele-Programme-und-spart-Speicher-11571881.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Mit Ruby 4.1 sollen Programme, die ihre Arbeit auf mehrere Kerne verteilen, deutlich schneller laufen. Der JIT-Compiler ZJIT gilt jetzt als produktionsreif.",
+          "published": "2026-12-26T13:02:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Ruby 4.1 beschleunigt parallele Programme und spart Speicher",
+          "link": "https://www.heise.de/news/Ruby-4-1-beschleunigt-parallele-Programme-und-spart-Speicher-11571881.html",
+          "summary": "Mit Ruby 4.1 sollen Programme, die ihre Arbeit auf mehrere Kerne verteilen, deutlich schneller laufen. Der JIT-Compiler ZJIT gilt jetzt als produktionsreif.",
+          "published": "2026-12-26T12:02:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Energiepolitik: Energiewende ausgebremst, zerredet, verwässert",
+          "link": "https://www.golem.de/news/energiepolitik-energiewende-ausgebremst-zerredet-verwaessert-2612-216501.html",
+          "summary": "Die Bundesregierung hat das Vertrauen in erneuerbare Energien 2026 nicht gestärkt. Rückblick auf ein teils verschenktes Jahr. Ein IMHO von Mario Petzold ( Energiewende , Solarenergie )",
+          "published": "2026-12-28T09:00:03+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "Anzeige: Mit Keycloak Anmeldungen und Zugriffsrechte zentral verwalten",
+          "link": "https://www.golem.de/news/anzeige-mit-keycloak-anmeldungen-und-zugriffsrechte-zentral-verwalten-2612-216430.html",
+          "summary": "Keycloak ermöglicht die zentrale Verwaltung von Identitäten und Zugriffsrechten. Ein dreitägiger Workshop zeigt, wie Administratoren Single Sign-on und MFA einrichten. ( Golem Karrierewelt , Server-Applikationen )",
+          "published": "2026-12-28T07:15:01+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(5 Beitraege zu DevOps & Test-Automatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "KI bei medizinischen Fragen: Chatbots können richtige Antworten geben – und trotzdem gefährlich werden",
+        "Ruby 4.1 beschleunigt parallele Programme und spart Speicher",
+        "Ruby 4.1 beschleunigt parallele Programme und spart Speicher"
+      ]
+    },
+    {
+      "id": "agile-ux",
+      "name": "Agile Methoden & UX/UI",
+      "items": [
+        {
+          "title": "systemd lernt Rust und sichert Festplatten doppelt ab",
+          "link": "https://www.heise.de/news/systemd-263-Doppelt-haelt-besser-auch-beim-Entsperren-11566031.html",
+          "summary": "Verschlüsselte Datenträger doppelt absichern und Terminalsitzungen später fortsetzen: systemd 263 bringt neue Funktionen für Linux-Nutzer und Administratoren.",
+          "published": "2026-12-18T13:17:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Versicherungsschutz fehlt oft: Luxusyachten im Visier von Hackern",
+          "link": "https://www.golem.de/news/versicherungsschutz-fehlt-oft-luxusyachten-im-visier-von-hackern-2612-216738.html",
+          "summary": "Auch auf hoher See sind Luxusyachten nicht vor digitalen Angriffen wie Erpressung, Schadsoftware und manipulierter Navigation sicher. ( Cybercrime , Malware )",
+          "published": "2026-12-27T11:36:10+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "(g+) Digitale Souveränität: Libreoffice überall, Linux fast nirgends",
+          "link": "https://www.golem.de/news/digitale-souveraenitaet-libreoffice-ueberall-linux-fast-nirgends-2612-216696.html",
+          "summary": "183 Fachverfahren brauchen noch Microsoft Office. Warum Schleswig-Holsteins Abschied von Microsoft so schwierig ist und was IT-Verantwortliche aus diesem Umstieg lernen können. Eine Analyse von Steffen Zahn ( Souveränität , Microsoft )",
+          "published": "2026-12-27T10:00:08+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(3 Beitraege zu Agile Methoden & UX/UI im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "systemd lernt Rust und sichert Festplatten doppelt ab",
+        "Versicherungsschutz fehlt oft: Luxusyachten im Visier von Hackern",
+        "(g+) Digitale Souveränität: Libreoffice überall, Linux fast nirgends"
+      ]
+    },
+    {
+      "id": "gen-ai",
+      "name": "Generative KI & LLMs",
+      "items": [
+        {
+          "title": "Gemini: Auch Google verpasst seiner KI zusätzliche Guardrails",
+          "link": "https://t3n.de/news/gemini-google-ki-guardrails-1780078/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Nach Anthropic und OpenAI: Jetzt hat auch Google seinen KI-Modellen freiwillig Sicherheitsrichtlinien auferlegt. Dabei geht es vor allem um Verschlüsselung. weiterlesen auf t3n.de",
+          "published": "Mon, 28 Dec 2026 12:30:53 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Vom Chatfenster zum Workflow: So richtest du deinen ersten Claude-Skill im Job ein",
+          "link": "https://t3n.de/news/claude-skills-erstellen-workflows-automatisieren-job-1759940/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Recherchen nach festen Kriterien auswerten, wiederkehrende Berichte in Form bringen: Was Claude über das Chatfenster hinaus übernimmt – und was der Einstieg voraussetzt. weiterlesen auf t3n.de",
+          "published": "Mon, 28 Dec 2026 09:25:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Multitasking: Warum ein Tag für viele Menschen rechnerisch schon 32 Stunden hat",
+          "link": "https://t3n.de/news/multitasking-32-stunden-tag-1780048/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Netflix schauen, dabei den Instagram-Feed checken und ChatGPT um Rat für eine Formulierung fragen – Multitasking und die parallele Nutzung digitaler Medien haben den Tag von Menschen in den USA rechnerisch auf über 32 Stunden verlängert. weiterlesen auf t3n.de",
+          "published": "Sun, 27 Dec 2026 20:01:48 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Stativ, Blende, ISO: So machst du mit deiner Kamera professionelle Polarlicht-Aufnahmen",
+          "link": "https://t3n.de/news/polarlichter-fotografieren-dslr-einstellungen-1726050/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Wer eine DSLR- oder Systemkamera zu Hause hat, kann damit hervorragende Aufnahmen der Polarlichter knipsen. Wir zeigen euch, welche Einstellungen ihr dabei beachten solltet und welches Equipment eure Aufnahmen zu echten Hinguckern macht. weiterlesen auf t3n.de",
+          "published": "Sun, 27 Dec 2026 15:00:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
+          "link": "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Victor Taelin, a functional programming researcher, presented Bend 2 at the SF Lean Meetup. Bend 2 is a Python-like language with automatic parallelism that compiles straight to native machine code or GPU kernels with minimal engineering effort, e.g., no threads, locks, mutexes, CUDA, Metal abstractions in the code. By Bruno Couriol",
+          "published": "Sun, 27 Dec 2026 11:18:00 GMT",
+          "source": "InfoQ"
+        }
+      ],
+      "summary": "(5 Beitraege zu Generative KI & LLMs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Gemini: Auch Google verpasst seiner KI zusätzliche Guardrails",
+        "Vom Chatfenster zum Workflow: So richtest du deinen ersten Claude-Skill im Job ein",
+        "Multitasking: Warum ein Tag für viele Menschen rechnerisch schon 32 Stunden hat"
+      ]
+    },
+    {
+      "id": "regulierung",
+      "name": "EU-Tech-Regulierung",
+      "items": [
+        {
+          "title": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
+          "link": "https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Uber has developed a way to continuously test whether its production services can survive regional failovers, using live traffic rather than relying solely on large-scale disaster recovery exercises or simulated workloads. By Craig Risi",
+          "published": "Mon, 28 Dec 2026 12:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "40C3: Unsichere eID-Wallets, Router-Bugs und DSGVO-Aushöhlung",
+          "link": "https://www.heise.de/news/40C3-Unsichere-eID-Wallets-Router-Bugs-und-DSGVO-Aushoehlung-11572385.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Auf dem 40C3 zeigen Forscher fatale Lücken in digitalen Identitäten, anfällige Router-Chipsätze und Risiken für den Datenschutz.",
+          "published": "2026-12-28T13:48:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "40C3: Ernüchternde Bestandsaufnahme zu humanoiden Robotern",
+          "link": "https://www.heise.de/news/40C3-Humanoide-Roboter-viel-Hype-geringe-Alltagstauglichkeit-11572445.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Hamburger Forscher dämpfen Erwartungen an zweibeinige Roboter: Zwischen Fußballplatz, Haushalt und Fabrikhalle fehlen noch Daten, Safety und offene Hardware.",
+          "published": "2026-12-28T13:29:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "heise-Angebot: Webinar: Der Q-Tag rückt näher – jetzt quantensicher werden!",
+          "link": "https://www.heise.de/news/Webinar-Der-Q-Tag-rueckt-naeher-jetzt-quantensicher-werden-11565984.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Krypto-Bestandsaufnahme, TLS-Dienste umstellen und Bibliotheken auf Post-Quanten-Verfahren migrieren - unser Webinar zeigt, wie Sie diese Aufgaben angehen.",
+          "published": "2026-12-28T12:00:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "One company says Congress just gave it a green light for deep-sea mining",
+          "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+          "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still [&#8230;]",
+          "published": "2026-12-26T08:00:00-05:00",
+          "source": "The Verge"
+        }
+      ],
+      "summary": "(5 Beitraege zu EU-Tech-Regulierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Uber Automates Production Failover Testing to Strengthen Service Resilience",
+        "40C3: Unsichere eID-Wallets, Router-Bugs und DSGVO-Aushöhlung",
+        "40C3: Ernüchternde Bestandsaufnahme zu humanoiden Robotern"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "name": "Open Source & Software Supply Chain",
+      "items": [
+        {
+          "title": "Autistici/Inventati: „Heute sind wir es, morgen ist es jemand anderes“",
+          "link": "https://netzpolitik.org/2026/autistici-inventati-heute-sind-wir-es-morgen-ist-es-jemand-anderes/",
+          "summary": "Die Sanktionen gegen A/I brachten auch Bedrohungen für andere mit sich. – : Screenshot: media.ccc.de Im September 2026 stellte das italienische Internetkollektiv Autistici/Inventati seinen Betrieb ein – aufgrund von US-Sanktionen und der Einstufung als „Globale Terroristen“. Beides trifft weit mehr Menschen als nur die früheren Betreiber:innen.",
+          "published": "Mon, 28 Dec 2026 12:32:57 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "Digitale EU-Brieftasche: Warum zum Stichtag kein einziger Mitgliedstaat liefern konnte",
+          "link": "https://t3n.de/news/digitale-eu-brieftasche-warum-zum-stichtag-kein-einziger-mitgliedstaat-liefern-konnte-1780103/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Bis zum 24. Dezember 2026 sollte jeder EU-Staat eine digitale Identitäts-Wallet anbieten. Kein Land hat die Frist gehalten. Eine Expertin erklärt, woran das lag. weiterlesen auf t3n.de",
+          "published": "Mon, 28 Dec 2026 13:00:44 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Klimarobuster „Super-Kakao“? Wie Gentechnik mit neuen Methoden bessere Pflanzen wachsen lassen soll",
+          "link": "https://t3n.de/news/klimarobuster-super-kakao-wie-gentechnik-mit-neuen-methoden-bessere-pflanzen-wachsen-lassen-will-1779649/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Der Einsatz von Genscheren soll nicht nur neue medizinische Therapien, tierische Spenderorgane und klimafreundlichere Kühe ermöglichen, sondern auch robuste, kl weiterlesen auf t3n.de",
+          "published": "Mon, 28 Dec 2026 12:00:02 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Hunderte Millionen Fake-Rezensionen blockiert: So räumt Amazon auf dem Marktplatz auf",
+          "link": "https://t3n.de/news/hunderte-millionen-fake-rezensionen-blockiert-so-raeumt-amazon-auf-dem-marktplatz-auf-1780094/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Für Unternehmen sind im Netz nicht nur schlechte Rezensionen schädlich &#8211; sondern auch gefälschte positive Bewertungen. Stimmt die Rezension nicht mit der Realität überein, sind die Kunden vergrätzt. weiterlesen auf t3n.de",
+          "published": "Mon, 28 Dec 2026 11:30:20 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Windows-Wartung automatisieren: So planst du DISM, SFC und Speicherbereinigung ein",
+          "link": "https://t3n.de/news/windows-wartung-automatisieren-dism-sfc-speicherbereinigung-1764734/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Windows bietet zahlreiche Tools, mit denen du Fehler frühzeitig erkennen und aus der Welt schaffen kannst, bevor sie zu einem Problem werden. Welche Werkzeuge sich dafür lohnen und wie oft du sie einsetzen solltest. weiterlesen auf t3n.de",
+          "published": "Mon, 28 Dec 2026 11:00:00 +0100",
+          "source": "t3n.de - News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Open Source & Software Supply Chain im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Autistici/Inventati: „Heute sind wir es, morgen ist es jemand anderes“",
+        "Digitale EU-Brieftasche: Warum zum Stichtag kein einziger Mitgliedstaat liefern konnte",
+        "Klimarobuster „Super-Kakao“? Wie Gentechnik mit neuen Methoden bessere Pflanzen wachsen lassen soll"
+      ]
+    }
+  ]
+}
