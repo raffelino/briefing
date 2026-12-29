@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-29",
+  "mode": "taeglich",
+  "topics": [
+    {
+      "id": "cloud",
+      "name": "Cloud-Architektur & Plattformen",
+      "items": [
+        {
+          "title": "OpenSSH packed more than a year’s worth of changes into 10 weeks — with help from AI",
+          "link": "https://thenewstack.io/openssh-ai-vulnerability-scanner/",
+          "summary": "In the nearly three months since OpenSSH 10.6 came out, the project&#8217;s maintainers say they&#8217;ve committed more changes to the The post OpenSSH packed more than a year’s worth of changes into 10 weeks — with help from AI appeared first on The New Stack .",
+          "published": "Mon, 28 Dec 2026 18:44:24 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Developer-Häppchen: Tracebit lenkt KI-Agenten mit Videospielen ab",
+          "link": "https://www.heise.de/news/Developer-Haeppchen-Tracebit-lenkt-KI-Agenten-mit-Videospielen-ab-11562726.html",
+          "summary": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu OpenSilver, ADK, PHP, TensorFlow, Eclipse Theia, Kubernetes, Tracebit, KubeLB und log4cxx.",
+          "published": "2026-12-18T12:42:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Cloudsouveränität und Migration: Rack & Stack 2027 zeigt praxisnahe Wege aus Cloudabhängigkeiten",
+          "link": "https://www.golem.de/news/cloudsouveraenitaet-und-migration-rack-stack-2027-zeigt-praxisnahe-wege-aus-cloudabhaengigkeiten-2612-216645.html",
+          "summary": "Auf der Golem-Konferenz könnt ihr erfahren, wie Netzwerke, Identitäten und offene Standards einen kontrollierbaren Cloudbetrieb ermöglichen. ( Souveränität , Datenschutz )",
+          "published": "2026-12-29T09:02:07+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "Starlink-Terminals gehackt: Wiener Studenten kassieren 100.000 US-Dollar Prämie",
+          "link": "https://www.golem.de/news/starlink-terminals-gehackt-wiener-studenten-kassieren-100-000-us-dollar-praemie-2612-216783.html",
+          "summary": "Über eine komplexe Exploit-Kette haben sich zwei Wiener Studenten Zugang zu Starlink-Terminals verschafft. Ein Bericht von Friedhelm Greis ( Starlink , Malware )",
+          "published": "2026-12-28T19:11:04+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "6G-Technik ISAC: Der Mobilfunkmast als Auge des Mordor",
+          "link": "https://www.golem.de/news/6g-technik-isac-der-mobilfunkmast-als-auge-des-mordor-2612-216777.html",
+          "summary": "Der neue Mobilfunkstandard 6G kann Radartechnik zur Ortung von Objekten und Menschen nutzen. Das könnte eine bislang ungeahnte Überwachung ermöglichen. Ein Bericht von Friedhelm Greis ( 6G , Datenschutz )",
+          "published": "2026-12-28T16:17:09+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(5 Beitraege zu Cloud-Architektur & Plattformen im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "OpenSSH packed more than a year’s worth of changes into 10 weeks — with help from AI",
+        "Developer-Häppchen: Tracebit lenkt KI-Agenten mit Videospielen ab",
+        "Cloudsouveränität und Migration: Rack & Stack 2027 zeigt praxisnahe Wege aus Cloudabhängigkeiten"
+      ]
+    },
+    {
+      "id": "software-architektur",
+      "name": "Software-Architektur & Java",
+      "items": [
+        {
+          "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
+          "link": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Lightpanda 1.0, a headless browser engine written in Zig, ends two years of beta. It runs JavaScript against an in-memory DOM and works with Puppeteer, Playwright and Selenium. Vendor benchmarks show faster crawls and lower memory use than headless Chrome, but protocol support is incomplete, so teams should test their own workloads. By Daniel Curtis",
+          "published": "Tue, 29 Dec 2026 06:03:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
+          "link": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "This week's Java roundup for December 21st, 2026, features news highlighting: TomEE JakartaEE API 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the first release candidate of Jakarta Agentic AI 1.0; milestone releases of GlassFish 9.0 and Eclipse Jersey 5.0; Quakus support for Bazel; and introducing jHive, a neural network and LLM project. By Michael Redlich",
+          "published": "Mon, 28 Dec 2026 19:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Article: InfoQ Java Trends Report 2026",
+          "link": "https://www.infoq.com/articles/java-trends-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "This report summarizes how the InfoQ Java editorial team and several Java Champions currently see the adoption of technology and emerging trends within the Java and JVM space in 2026. We focus on Java the language, as well as related languages like Kotlin and Scala, the Java Virtual Machine (JVM), and Java-based frameworks and utilities. By Michael Redlich, Annelore Egger, Adam Bien, Nicolai Parlog, Sharat Chander",
+          "published": "Mon, 28 Dec 2026 11:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Podcast: Java Trends Report 2026 - Discussing Insights with Holly Cummins",
+          "link": "https://www.infoq.com/podcasts/java-trends-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "In this episode, Holly Cummins, Senior Technical Staff Member at IBM, sat down with podcast host Michael Redlich to discuss the key trends in the Java ecosystem for 2026. Topics discussed included the release of Quarkus 4.0, the impact of AI in software development and IT jobs, post-quantum cryptography, Java startup performance, and the evolution of the Java community. By Holly Cummins",
+          "published": "Mon, 28 Dec 2026 11:00:00 GMT",
+          "source": "InfoQ"
+        }
+      ],
+      "summary": "(4 Beitraege zu Software-Architektur & Java im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
+        "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
+        "Article: InfoQ Java Trends Report 2026"
+      ]
+    },
+    {
+      "id": "it-security",
+      "name": "IT-Sicherheit & Security by Design",
+      "items": [
+        {
+          "title": "Big scientific publisher down for five days due to cybersecurity incident",
+          "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+          "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+          "published": "Mon, 28 Dec 2026 15:13:05 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "The biggest barrier to agentic AI will be security data, not intelligence",
+          "link": "https://thenewstack.io/agentic-ai-security-data/",
+          "summary": "For cybersecurity teams building an agentic SOC, Hydrolix Field CISO Matteo Rebeschini says success in 2027 depends on what AI agents can access, not how sophisticated their models are. The post The biggest barrier to agentic AI will be security data, not intelligence appeared first on The New Stack .",
+          "published": "Mon, 28 Dec 2026 14:32:00 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "40C3: Schwachstellen bei d-you – Interview mit Martin Tschirsich",
+          "link": "https://www.heise.de/news/40C3-Schwachstellen-bei-d-you-Interview-mit-Martin-Tschirsich-11572796.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Auf dem 40C3 sprachen wir mit Sicherheitsforscher Martin Tschirsich darüber, wie es möglich ist, fremde digitale Identitäten in der „d-you“-Wallet zu kapern.",
+          "published": "2026-12-29T12:27:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "heise-Angebot: c’t-Workshop: Cybersicherheit im Mittelstand richtig priorisieren",
+          "link": "https://www.heise.de/news/c-t-Workshop-Cybersicherheit-im-Mittelstand-richtig-priorisieren-11559708.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "KNIS-2, Ransomware, Zero Trust: Der c't-Workshop zeigt KMU, welche Sicherheitsmaßnahmen zuerst zählen und wie daraus eine tragfähige Roadmap entsteht.",
+          "published": "2026-12-29T12:00:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Datenleck beim 40C3: Mailinglisten-Archive veröffentlicht",
+          "link": "https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Die Daten stammen von E-Mail-Verteilern der Congress-Orga. Offenbar ursächlich: eine Sicherheitslücke in der webbasierten Archivsoftware.",
+          "published": "2026-12-28T19:39:00+01:00",
+          "source": "heise online News"
+        }
+      ],
+      "summary": "(5 Beitraege zu IT-Sicherheit & Security by Design im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Big scientific publisher down for five days due to cybersecurity incident",
+        "The biggest barrier to agentic AI will be security data, not intelligence",
+        "40C3: Schwachstellen bei d-you – Interview mit Martin Tschirsich"
+      ]
+    },
+    {
+      "id": "devops-test",
+      "name": "DevOps & Test-Automatisierung",
+      "items": [
+        {
+          "title": "KI bei medizinischen Fragen: Chatbots können richtige Antworten geben – und trotzdem gefährlich werden",
+          "link": "https://t3n.de/news/ki-bei-medizinischen-fragen-chatbots-koennen-richtige-antworten-geben-und-trotzdem-gefaehrlich-werden-1780085/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Laut ihren Anbietern verfügen Chatbots über Sicherheitsvorkehrungen, um medizinische Fehlinformationen zu vermeiden und so die Nutzer:innen zu schützen. Dass diese nicht ausreichen, legt eine neue Studie nahe. weiterlesen auf t3n.de",
+          "published": "Mon, 28 Dec 2026 10:40:04 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Ruby 4.1 beschleunigt parallele Programme und spart Speicher",
+          "link": "https://www.heise.de/news/Ruby-4-1-beschleunigt-parallele-Programme-und-spart-Speicher-11571881.html",
+          "summary": "Mit Ruby 4.1 sollen Programme, die ihre Arbeit auf mehrere Kerne verteilen, deutlich schneller laufen. Der JIT-Compiler ZJIT gilt jetzt als produktionsreif.",
+          "published": "2026-12-26T12:02:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(2 Beitraege zu DevOps & Test-Automatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "KI bei medizinischen Fragen: Chatbots können richtige Antworten geben – und trotzdem gefährlich werden",
+        "Ruby 4.1 beschleunigt parallele Programme und spart Speicher"
+      ]
+    },
+    {
+      "id": "agile-ux",
+      "name": "Agile Methoden & UX/UI",
+      "items": [
+        {
+          "title": "systemd lernt Rust und sichert Festplatten doppelt ab",
+          "link": "https://www.heise.de/news/systemd-263-Doppelt-haelt-besser-auch-beim-Entsperren-11566031.html",
+          "summary": "Verschlüsselte Datenträger doppelt absichern und Terminalsitzungen später fortsetzen: systemd 263 bringt neue Funktionen für Linux-Nutzer und Administratoren.",
+          "published": "2026-12-18T13:17:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Anzeige: Mit Ansible die Verwaltung von Linux-Systemen automatisieren",
+          "link": "https://www.golem.de/news/anzeige-mit-ansible-die-verwaltung-von-linux-systemen-automatisieren-2612-216431.html",
+          "summary": "Mit Ansible lassen sich Linux-Systeme zentral verwalten und Anwendungen automatisiert bereitstellen. Ein viertägiger Workshop vermittelt den Einsatz von Playbooks und Rollen. ( Golem Karrierewelt , Server-Applikationen )",
+          "published": "2026-12-28T18:45:02+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(2 Beitraege zu Agile Methoden & UX/UI im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "systemd lernt Rust und sichert Festplatten doppelt ab",
+        "Anzeige: Mit Ansible die Verwaltung von Linux-Systemen automatisieren"
+      ]
+    },
+    {
+      "id": "gen-ai",
+      "name": "Generative KI & LLMs",
+      "items": [
+        {
+          "title": "Anthropic hatte Trojaner in Claude versteckt: So siehst du, ob du betroffen warst",
+          "link": "https://t3n.de/news/anthropic-hatte-trojaner-in-claude-versteckt-so-siehst-du-ob-du-betroffen-warst-1780173/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Laut Angaben von Anthropic lief das Programm auf rund zehn Prozent aller Free-, Pro-, Max- und Ultra-Konten. Ob das auch für den eigenen Account gilt, können Nutzer:innen jetzt mithilfe eines Tools prüfen. weiterlesen auf t3n.de",
+          "published": "Tue, 29 Dec 2026 12:00:16 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
+          "link": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-augmented generation. It details graph-aware crawling, ADF conversion, link rewriting, and incremental synchronization, followed by SQLite-based chunking and hybrid retrieval. An MCP integration exposes traceable search results to AI clients. By Gabor Koos",
+          "published": "Tue, 29 Dec 2026 11:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Mängel bei Datenschutz und Transparenz: Verbraucherzentrale mahnt Meta wegen KI-Agent Muse ab",
+          "link": "https://t3n.de/news/maengel-bei-datenschutz-und-transparenz-verbraucherzentrale-mahnt-meta-wegen-ki-agent-muse-ab-1780156/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Wer Muse nutzen möchte, sollte genau prüfen, welche Dienste verbunden und welche Informationen geteilt werden. Denn Meta hat in den Nutzungsbedingungen zahlreiche fragwürdige Klauseln versteckt. weiterlesen auf t3n.de",
+          "published": "Tue, 29 Dec 2026 11:01:39 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Mistral AI: Hacker knacken Vibe-Sandboxes – das müssen Nutzer jetzt wissen",
+          "link": "https://t3n.de/news/angriff-sandboxes-kunden-mistral-sicherheitsvorfall-1780144/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Angriff auf die europäische Vorzeige-KI-Firma: Hacker:innen hatten Zugriff auf Sandboxes von User:innen des KI-Assistenten Vibe von Mistral. Welche Gruppen von Nutzer:innen betroffen sind und was sie jetzt tun sollten. weiterlesen auf t3n.de",
+          "published": "Tue, 29 Dec 2026 09:36:48 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight.",
+          "link": "https://thenewstack.io/claude-generated-ci-checks/",
+          "summary": "Claude Code creator Boris Cherny prompted Claude to review a project&#8217;s entire bug history and to write CI checks that The post Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight. appeared first on The New Stack .",
+          "published": "Mon, 28 Dec 2026 22:18:29 +0000",
+          "source": "The New Stack"
+        }
+      ],
+      "summary": "(5 Beitraege zu Generative KI & LLMs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Anthropic hatte Trojaner in Claude versteckt: So siehst du, ob du betroffen warst",
+        "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
+        "Mängel bei Datenschutz und Transparenz: Verbraucherzentrale mahnt Meta wegen KI-Agent Muse ab"
+      ]
+    },
+    {
+      "id": "regulierung",
+      "name": "EU-Tech-Regulierung",
+      "items": [
+        {
+          "title": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
+          "link": "https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Uber has developed a way to continuously test whether its production services can survive regional failovers, using live traffic rather than relying solely on large-scale disaster recovery exercises or simulated workloads. By Craig Risi",
+          "published": "Mon, 28 Dec 2026 12:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "40C3: Unsichere eID-Wallets, Router-Bugs und DSGVO-Aushöhlung",
+          "link": "https://www.heise.de/news/40C3-Unsichere-eID-Wallets-Router-Bugs-und-DSGVO-Aushoehlung-11572385.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Auf dem 40C3 zeigen Forscher fatale Lücken in digitalen Identitäten, anfällige Router-Chipsätze und Risiken für den Datenschutz.",
+          "published": "2026-12-28T13:48:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "40C3: Ernüchternde Bestandsaufnahme zu humanoiden Robotern",
+          "link": "https://www.heise.de/news/40C3-Humanoide-Roboter-viel-Hype-geringe-Alltagstauglichkeit-11572445.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Hamburger Forscher dämpfen Erwartungen an zweibeinige Roboter: Zwischen Fußballplatz, Haushalt und Fabrikhalle fehlen noch Daten, Safety und offene Hardware.",
+          "published": "2026-12-28T13:29:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "heise-Angebot: Webinar: Der Q-Tag rückt näher – jetzt quantensicher werden!",
+          "link": "https://www.heise.de/news/Webinar-Der-Q-Tag-rueckt-naeher-jetzt-quantensicher-werden-11565984.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Krypto-Bestandsaufnahme, TLS-Dienste umstellen und Bibliotheken auf Post-Quanten-Verfahren migrieren - unser Webinar zeigt, wie Sie diese Aufgaben angehen.",
+          "published": "2026-12-28T12:00:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "A guide to Congress’ big plans for Big Tech",
+          "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+          "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech [&#8230;]",
+          "published": "2026-12-29T08:00:00-05:00",
+          "source": "The Verge"
+        }
+      ],
+      "summary": "(5 Beitraege zu EU-Tech-Regulierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Uber Automates Production Failover Testing to Strengthen Service Resilience",
+        "40C3: Unsichere eID-Wallets, Router-Bugs und DSGVO-Aushöhlung",
+        "40C3: Ernüchternde Bestandsaufnahme zu humanoiden Robotern"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "name": "Open Source & Software Supply Chain",
+      "items": [
+        {
+          "title": "Nur noch 3 deutsche Firmen schaffen es in die Top 100 der wertvollsten Unternehmen",
+          "link": "https://t3n.de/news/nur-noch-3-deutsche-firmen-schaffen-es-in-die-top-100-der-wertvollsten-unternehmen-1780136/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Fast zwei Drittel der 100 wertvollsten Konzerne haben ihren Sitz in den USA, Vertreter aus Europa in der Rangliste werden weniger. Welche deutschen Unternehmen können noch mithalten? weiterlesen auf t3n.de",
+          "published": "Tue, 29 Dec 2026 08:30:30 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Standortwahl für Tech-Unternehmen: Diese 5 Kriterien helfen bei der Entscheidung",
+          "link": "https://t3n.de/news/standortwahl-fuer-tech-unternehmen-diese-5-kriterien-helfen-bei-der-entscheidung-1779775/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Steht die Wahl für einen neuen Standort des Unternehmens an, spielen verschiedene Faktoren mit ein. Unsere Gastautorin liefert fünf Kriterien für Gründer:innen und Tech-Verantwortliche, Standorte für ihr Unternehmen zu vergleichen. weiterlesen auf t3n.de",
+          "published": "Tue, 29 Dec 2026 08:00:20 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Diktieren statt tippen: Diese kostenlosen KI-Tools machen es möglich",
+          "link": "https://t3n.de/news/diktieren-ki-apps-gratis-1773040/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Dank moderner KI-Modelle hat die Spracherkennung in den letzten Jahren massive Fortschritte gemacht. Wir stellen euch drei Open-Source-Tools vor, mit denen ihr weiterlesen auf t3n.de",
+          "published": "Tue, 29 Dec 2026 07:00:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Raus aus der US-Cloud: Wie ihr mit Joplin eure Notizen selbst verwaltet",
+          "link": "https://t3n.de/news/joplin-notizen-open-source-1733030/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Unseren Notiz-Apps teilen wir bisweilen extrem persönliche Informationen mit. Dabei vertrauen viele Menschen den Cloud-Anbietern dahinter eigentlich nicht. Wir weiterlesen auf t3n.de",
+          "published": "Mon, 28 Dec 2026 18:00:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures",
+          "link": "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Grab redesigned its Merchant Data Service to contain cache failures using admission control, workload isolation, circuit breakers, traffic controls, and client-side caching to protect critical reads and limit cascading failures. By Leela Kumili",
+          "published": "Mon, 28 Dec 2026 14:08:00 GMT",
+          "source": "InfoQ"
+        }
+      ],
+      "summary": "(5 Beitraege zu Open Source & Software Supply Chain im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Nur noch 3 deutsche Firmen schaffen es in die Top 100 der wertvollsten Unternehmen",
+        "Standortwahl für Tech-Unternehmen: Diese 5 Kriterien helfen bei der Entscheidung",
+        "Diktieren statt tippen: Diese kostenlosen KI-Tools machen es möglich"
+      ]
+    }
+  ]
+}
