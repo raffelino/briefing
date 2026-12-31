@@ -1,0 +1,344 @@
+{
+  "date": "2026-12-31",
+  "mode": "taeglich",
+  "topics": [
+    {
+      "id": "bpm",
+      "name": "BPM & Prozessautomatisierung",
+      "items": [
+        {
+          "title": "Trump signs ban on prediction market gambling involving war and death",
+          "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the [&#8230;]",
+          "published": "2026-12-30T13:25:25-05:00",
+          "source": "The Verge"
+        }
+      ],
+      "summary": "(1 Beitraege zu BPM & Prozessautomatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Trump signs ban on prediction market gambling involving war and death"
+      ]
+    },
+    {
+      "id": "data-ai",
+      "name": "Data & AI / Data Science",
+      "items": [
+        {
+          "title": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
+          "link": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Uber completed a three-year migration of its 750 petabytes, on-premises Hadoop-based data lake to Google Cloud Platform, maintaining uninterrupted production operations throughout the process. A key factor in its success was operating the data lake as a hybrid environment spanning on-premises and cloud infrastructure. By Sergio De Simone",
+          "published": "Wed, 30 Dec 2026 17:00:00 GMT",
+          "source": "InfoQ"
+        }
+      ],
+      "summary": "(1 Beitraege zu Data & AI / Data Science im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production"
+      ]
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud-Architektur & Plattformen",
+      "items": [
+        {
+          "title": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign Against LiteLLM Gateways and MCP Servers",
+          "link": "https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Symantec reported \"Mooncrack,\" a campaign against LiteLLM proxies and MCP tool interfaces, observed on one honeypot from a single IP. The actor attempted credential spraying, SSRF to AWS metadata, and SQL injection. No payloads executed or credentials left. Recommended controls include removing admin endpoints from public access, enforcing IMDSv2, and restricting egress. By Olimpiu Pop",
+          "published": "Thu, 31 Dec 2026 07:07:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license.",
+          "link": "https://thenewstack.io/telegram-tinyasr-apache-license/",
+          "summary": "In early December, Kamoliddin Ashurov, a developer building an AI desktop assistant called Momiq, offered Telegram&#8217;s speech recognition library maintainer The post A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license. appeared first on The New Stack .",
+          "published": "Wed, 30 Dec 2026 17:18:12 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Gratis-App für Jobsuchende: Bewerbungen, Termine und Absagen in einem Tool",
+          "link": "https://t3n.de/news/jobsuche-bewerbungen-gratis-app-1780216/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Verschickte Bewerbungen, Termine für Vorstellungsgespräche, Absagen: Über all das behaltet ihr mit dem kostenlosen Programm Two Weeks den Überblick. Wir haben das Programm für euch angeschaut. weiterlesen auf t3n.de",
+          "published": "Wed, 30 Dec 2026 12:00:37 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "heise-Angebot: iX-Workshop: GitOps mit ArgoCD – Kubernetes-Deployments effizient automatisieren",
+          "link": "https://www.heise.de/news/iX-Workshop-GitOps-mit-ArgoCD-Kubernetes-Deployments-effizient-automatisieren-11550517.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Lernen Sie, wie Sie Anwendungen in Kubernetes mit ArgoCD deklarativ verwalten und automatisiert bereitstellen.",
+          "published": "2026-12-31T10:00:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Umstrittener Partner für KI-Sicherheit: Zitis dockt beim AISI Deutschland an",
+          "link": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Die Hackerbehörde Zitis zieht in den Aufbaustab des Berliner KI-Sicherheitsinstituts ein. Das weckt Zweifel an Unabhängigkeit und Glaubwürdigkeit der Instanz.",
+          "published": "2026-12-30T16:18:00+01:00",
+          "source": "heise online News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Cloud-Architektur & Plattformen im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign Against LiteLLM Gateways and MCP Servers",
+        "A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license.",
+        "Gratis-App für Jobsuchende: Bewerbungen, Termine und Absagen in einem Tool"
+      ]
+    },
+    {
+      "id": "software-architektur",
+      "name": "Software-Architektur & Java",
+      "items": [
+        {
+          "title": "Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup",
+          "link": "https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Parcel 3 alpha, released in November 2026, rewrites the bundler in Rust as a single native binary without Node.js. The project reports much faster cold builds and lower memory use than Parcel 2. It supports native plugins and a QuickJS runtime for JavaScript plugins. Scope hoisting and some features are removed or missing. A December benchmark showed mixed results. By Daniel Curtis",
+          "published": "Wed, 30 Dec 2026 07:52:00 GMT",
+          "source": "InfoQ"
+        }
+      ],
+      "summary": "(1 Beitraege zu Software-Architektur & Java im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup"
+      ]
+    },
+    {
+      "id": "it-security",
+      "name": "IT-Sicherheit & Security by Design",
+      "items": [
+        {
+          "title": "Monatliches PHP-Update: Kritische Sicherheitslücken in untypischen Setups",
+          "link": "https://www.heise.de/news/PHP-Updates-stopfen-kritische-Luecken-fuer-untypische-Installationen-11564326.html",
+          "summary": "Die PHP-Entwickler schließen kritische Schwachstellen, die Nicht-Standard-Konfigurationen betreffen. Sie drängen zum raschen Upgrade.",
+          "published": "2026-12-17T14:30:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "(g+) Security: KI beschleunigt die Schwachstellensuche und setzt Admins unter Druck",
+          "link": "https://www.golem.de/news/security-ki-beschleunigt-die-schwachstellensuche-und-setzt-admins-unter-druck-2612-216828.html",
+          "summary": "KI hat in einem Labor mit 40 virtuellen Routern bei der Fehlersuche geholfen. Admins können schon vor dem nächsten Patch handeln - wir erklären, wie. Ein Ratgebertext von Steffen Zahn ( Router-Lücke , PHP )",
+          "published": "2026-12-31T13:30:10+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "Anzeige: Microsoft 365 nach dem Zero-Trust-Prinzip absichern",
+          "link": "https://www.golem.de/news/anzeige-microsoft-365-nach-dem-zero-trust-prinzip-absichern-2612-216808.html",
+          "summary": "Zero Trust in Microsoft 365 verbindet Zugriffskontrollen mit dem Schutz sensibler Daten. Ein Online-Workshop zeigt, wie sich diese Maßnahmen umsetzen lassen. ( Golem Karrierewelt , Server-Applikationen )",
+          "published": "2026-12-31T07:15:09+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "Anzeige: Sicherheitsbefunde mit KI auswerten und dokumentieren",
+          "link": "https://www.golem.de/news/anzeige-sicherheitsbefunde-mit-ki-auswerten-und-dokumentieren-2612-216806.html",
+          "summary": "KI in der IT-Sicherheit kann helfen, Befunde zu strukturieren. Ein Online-Workshop zeigt, wie Teams Ergebnisse prüfen und Empfehlungen daraus ableiten. ( Golem Karrierewelt , Server-Applikationen )",
+          "published": "2026-12-30T18:45:08+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "Anzeige: Ein lokales KI-Labor für IT und Cybersecurity einrichten",
+          "link": "https://www.golem.de/news/anzeige-ein-lokales-ki-labor-fuer-it-und-cybersecurity-einrichten-2612-216803.html",
+          "summary": "Ein lokales KI-Labor braucht passende Hardware und Modelle. Ein Online-Workshop zeigt die Einrichtung mit Ollama und Open WebUI. ( Golem Karrierewelt , Server-Applikationen )",
+          "published": "2026-12-29T18:45:04+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(5 Beitraege zu IT-Sicherheit & Security by Design im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Monatliches PHP-Update: Kritische Sicherheitslücken in untypischen Setups",
+        "(g+) Security: KI beschleunigt die Schwachstellensuche und setzt Admins unter Druck",
+        "Anzeige: Microsoft 365 nach dem Zero-Trust-Prinzip absichern"
+      ]
+    },
+    {
+      "id": "devops-test",
+      "name": "DevOps & Test-Automatisierung",
+      "items": [
+        {
+          "title": "Diese Karte zeigt, in welchem Land du dich mit deinem Ersparten jetzt zur Ruhe setzen könntest",
+          "link": "https://t3n.de/news/diese-karte-zeigt-in-welchem-land-du-dich-mit-deinem-ersparten-jetzt-zur-ruhe-setzen-koenntest-1780212/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Das Leben in Deutschland ist deutlich teurer geworden. Zudem sind die Zweifel an der gesetzlichen Rente groß. In welchen Ländern die Ersparnisse lebenslang ausreichen könnten, zeigt eine interaktive Karte. weiterlesen auf t3n.de",
+          "published": "Wed, 30 Dec 2026 14:00:03 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Ruby 4.1 beschleunigt parallele Programme und spart Speicher",
+          "link": "https://www.heise.de/news/Ruby-4-1-beschleunigt-parallele-Programme-und-spart-Speicher-11571881.html",
+          "summary": "Mit Ruby 4.1 sollen Programme, die ihre Arbeit auf mehrere Kerne verteilen, deutlich schneller laufen. Der JIT-Compiler ZJIT gilt jetzt als produktionsreif.",
+          "published": "2026-12-26T12:02:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(2 Beitraege zu DevOps & Test-Automatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Diese Karte zeigt, in welchem Land du dich mit deinem Ersparten jetzt zur Ruhe setzen könntest",
+        "Ruby 4.1 beschleunigt parallele Programme und spart Speicher"
+      ]
+    },
+    {
+      "id": "agile-ux",
+      "name": "Agile Methoden & UX/UI",
+      "items": [
+        {
+          "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+          "link": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Linux desktops. By Craig Risi",
+          "published": "Thu, 31 Dec 2026 12:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Nuxt 4.7 Ships with Experimental Nitro v3 Support, WebMCP for AI Agents, and Major Performance Gains",
+          "link": "https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Nuxt 4.7 adds experimental Nitro v3 support, enabled by installing the nitro package, along with experimental WebMCP tools for in-browser AI agents and Standard Schema validation for runtime config. It changes route rule matching, improves SSR speed and reduces server output size, and patches three security issues, including a _payload.json leak. Vue ^3.5.46 is now required. By Daniel Curtis",
+          "published": "Thu, 31 Dec 2026 07:06:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Anhörung von fünf KI-CEOs im US-Kongress im Februar",
+          "link": "https://www.heise.de/news/Anhoerung-von-fuenf-KI-CEOs-im-US-Kongress-im-Februar-11573541.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Im US-Kongress steht im Februar eine Mega-Anhörung mit KI-Bossen an. Die Demokraten wollen über Regeln für Künstliche Intelligenz reden.",
+          "published": "2026-12-30T14:34:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "systemd lernt Rust und sichert Festplatten doppelt ab",
+          "link": "https://www.heise.de/news/systemd-263-Doppelt-haelt-besser-auch-beim-Entsperren-11566031.html",
+          "summary": "Verschlüsselte Datenträger doppelt absichern und Terminalsitzungen später fortsetzen: systemd 263 bringt neue Funktionen für Linux-Nutzer und Administratoren.",
+          "published": "2026-12-18T13:17:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(4 Beitraege zu Agile Methoden & UX/UI im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+        "Nuxt 4.7 Ships with Experimental Nitro v3 Support, WebMCP for AI Agents, and Major Performance Gains",
+        "Anhörung von fünf KI-CEOs im US-Kongress im Februar"
+      ]
+    },
+    {
+      "id": "gen-ai",
+      "name": "Generative KI & LLMs",
+      "items": [
+        {
+          "title": "Ziele für 2027 planen: Wie ein KI-Interview aus Vorsätzen einen Tagesplan macht",
+          "link": "https://t3n.de/news/ziele-fuer-2027-planen-wie-ein-ki-interview-aus-vorsaetzen-einen-tagesplan-macht-1779358/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Gute Vorsätze verlieren oft schon nach wenigen Wochen an Schwung. Renate von renate.gpt setzt auf einen Prompt, der deine Ziele für 2027 per KI-Interview schärft und in kleine Tagesaufgaben übersetzt. Die Vorlage gibt es im Podcast t3n MeisterPrompter. weiterlesen auf t3n.de",
+          "published": "Thu, 31 Dec 2026 10:00:11 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Fast richtige Überlebenstipps: Warum diese Katastrophen-KI einige Schwächen hat",
+          "link": "https://t3n.de/news/survival-llm-katastrophen-ki-1773996/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Survival LLM ist ein lokales KI-Modell, das euch im Katastrophenfall mit möglicherweise überlebenswichtigen Informationen versorgt. Warum das in der Praxis weni weiterlesen auf t3n.de",
+          "published": "Thu, 31 Dec 2026 07:00:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents",
+          "link": "https://thenewstack.io/github-stars-ai-agents/",
+          "summary": "2026 was a momentous year for open source software, with the rise of AI agents fundamentally changing how software is The post 244,000 stars, just 28 commits: GitHub&#8217;s 10 hottest projects of 2026 are all about AI agents appeared first on The New Stack .",
+          "published": "Thu, 31 Dec 2026 00:16:29 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm.",
+          "link": "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/",
+          "summary": "Nearly six months after ByteDance merged a security fix on GitHub, the latest versions of two MCP servers bundled with The post ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm. appeared first on The New Stack .",
+          "published": "Wed, 30 Dec 2026 20:16:11 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Code-Diebstahl bei Google: Warum der Konzern bei Gemini 4 die entscheidende Frage offenlässt",
+          "link": "https://t3n.de/news/google-gemini-4-code-diebstahl-1780261/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Erst im November erklärte Google in einem Bericht, wie er seine KI-Modelle vor Diebstahl schützt. Wenige Wochen später musste das Unternehmen wegen eines Vorfalls die Behörden einschalten. weiterlesen auf t3n.de",
+          "published": "Wed, 30 Dec 2026 21:14:34 +0100",
+          "source": "t3n.de - News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Generative KI & LLMs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Ziele für 2027 planen: Wie ein KI-Interview aus Vorsätzen einen Tagesplan macht",
+        "Fast richtige Überlebenstipps: Warum diese Katastrophen-KI einige Schwächen hat",
+        "244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents"
+      ]
+    },
+    {
+      "id": "regulierung",
+      "name": "EU-Tech-Regulierung",
+      "items": [
+        {
+          "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+          "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+          "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, [&#8230;]",
+          "published": "2026-12-30T06:00:48-05:00",
+          "source": "The Verge"
+        }
+      ],
+      "summary": "(1 Beitraege zu EU-Tech-Regulierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Google pulls yet another Pixel AI feature that it hyped at launch"
+      ]
+    },
+    {
+      "id": "platform-eng",
+      "name": "Platform Engineering / IDPs",
+      "items": [
+        {
+          "title": "Article: Building a Self-Service Performance Testing Platform",
+          "link": "https://www.infoq.com/articles/performance-testing-platform-self-service/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "A performance engineering team for a high-load messaging backend moved from five manual test runs per quarter to more than 200 automated runs. The team stabilized environments, automated reporting and deployment, stored baselines, and added AI-assisted analysis that matched manual review in over eighty percent of runs. They recommend prioritizing stability and reproducibility. By Raisa Lipatova",
+          "published": "Thu, 31 Dec 2026 09:00:00 GMT",
+          "source": "InfoQ"
+        }
+      ],
+      "summary": "(1 Beitraege zu Platform Engineering / IDPs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Article: Building a Self-Service Performance Testing Platform"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "name": "Open Source & Software Supply Chain",
+      "items": [
+        {
+          "title": "Schulstreiks: Schüler*innen gegen Wehrpflicht",
+          "link": "https://netzpolitik.org/2026/schulstreiks-schuelerinnen-gegen-wehrpflicht/",
+          "summary": "Der Schüler Valentin sprach auf dem 40. Chaos Communication Congress vom Protest gegen die Wehrpflicht. – CC-BY 4.0 : 40c3 Junge Menschen wehren sich gegen eine mögliche Wehrpflicht. Auf dem 40. Chaos Communication Congress erzählte der 18-jährige Valentin, wie sich Schüler*innen dazu in Schulstreiks organisieren und mit welchen Repressionen sie zu kämpfen haben.",
+          "published": "Thu, 31 Dec 2026 10:42:48 +0000",
+          "source": "netzpolitik.org"
+        },
+        {
+          "title": "KI glänzt bei Mathe- und Physiklösungen: Warum der wahre Prüfstein eigentlich die Biologie ist",
+          "link": "https://t3n.de/news/ki-glaenzt-bei-mathe-und-physikloesungen-warum-der-wahre-pruefstein-eigentlich-die-biologie-ist-1779707/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Google Deepmind hat mit Alphagenome ein KI-Werkzeug für Medizin und Genforschung entwickelt. Die Software zeigt die Möglichkeiten, aber auch die Grenzen von KI weiterlesen auf t3n.de",
+          "published": "Thu, 31 Dec 2026 08:30:10 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Morgenbriefing statt Meeting: So organisiert ein Chef sein Team mit einem KI-gestützten Wissenssystem",
+          "link": "https://t3n.de/news/morgenbriefing-statt-meeting-1771451/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Führungskräfte setzen auf das Second Brain, ein KI-gestütztes Wissenssystem, um sich die Arbeitsorganisation zu erleichtern. Gleichzeitig kann ein solches Syste weiterlesen auf t3n.de",
+          "published": "Wed, 30 Dec 2026 20:30:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Glasfaser statt DSL: Welcher Internetanschluss sich wirklich lohnt – und welcher Tarif zu viel kostet",
+          "link": "https://t3n.de/news/welcher-internetanschluss-fuer-dich-1749792/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Von DSL bis Starlink gibt es zahlreiche Mittel und Wege, um dich mit dem Internet zu verbinden. Doch welcher Anschluss ist für deine Zwecke am besten geeignet? weiterlesen auf t3n.de",
+          "published": "Wed, 30 Dec 2026 18:00:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Illegale Fischerei: Wie Basstölpel mit Mikrofonen „unsichtbare“ Schiffe aufspüren",
+          "link": "https://t3n.de/news/mikrofon-seevoegel-schiffe-verraten-1775590/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Mit Mikrofonen ausgestattete Seevögel identifizieren Schiffe, die ihre Ortungstechnologie abgeschaltet haben, um möglicherweise illegale Fischerei zu verschleiern. weiterlesen auf t3n.de",
+          "published": "Wed, 30 Dec 2026 16:30:00 +0100",
+          "source": "t3n.de - News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Open Source & Software Supply Chain im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Schulstreiks: Schüler*innen gegen Wehrpflicht",
+        "KI glänzt bei Mathe- und Physiklösungen: Warum der wahre Prüfstein eigentlich die Biologie ist",
+        "Morgenbriefing statt Meeting: So organisiert ein Chef sein Team mit einem KI-gestützten Wissenssystem"
+      ]
+    }
+  ]
+}
