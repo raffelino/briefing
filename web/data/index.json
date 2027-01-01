@@ -1,5 +1,11 @@
 [
   {
+    "date": "2027-01-01",
+    "mode": "taeglich",
+    "file": "2027-01-01-taeglich.json",
+    "topic_count": 8
+  },
+  {
     "date": "2026-12-31",
     "mode": "taeglich",
     "file": "2026-12-31-taeglich.json",

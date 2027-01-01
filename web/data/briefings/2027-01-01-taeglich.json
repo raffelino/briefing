@@ -1,0 +1,271 @@
+{
+  "date": "2027-01-01",
+  "mode": "taeglich",
+  "topics": [
+    {
+      "id": "bpm",
+      "name": "BPM & Prozessautomatisierung",
+      "items": [
+        {
+          "title": "Trump signs ban on prediction market gambling involving war and death",
+          "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the [&#8230;]",
+          "published": "2026-12-30T13:25:25-05:00",
+          "source": "The Verge"
+        }
+      ],
+      "summary": "(1 Beitraege zu BPM & Prozessautomatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Trump signs ban on prediction market gambling involving war and death"
+      ]
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud-Architektur & Plattformen",
+      "items": [
+        {
+          "title": "Düstere Prognose für 2027: Microsofts KI-Chef Mustafa Suleyman warnt vor „KI-Kontrollverlust“",
+          "link": "https://t3n.de/news/duestere-prognose-fuer-2027-microsofts-ki-chef-mustafa-suleyman-warnt-vor-ki-kontrollverlust-1780276/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Immer mehr Tech-CEOs äußern ihre Besorgnis über die Fähigkeiten moderner KI-Systeme. Diese würden sich so schnell weiterentwickeln, dass es für den Menschen nahezu unmöglich sei, sie wieder unter Kontrolle zu bringen. weiterlesen auf t3n.de",
+          "published": "Thu, 31 Dec 2026 13:24:41 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "heise-Angebot: iX-Workshop: GitOps mit ArgoCD – Kubernetes-Deployments effizient automatisieren",
+          "link": "https://www.heise.de/news/iX-Workshop-GitOps-mit-ArgoCD-Kubernetes-Deployments-effizient-automatisieren-11550517.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Lernen Sie, wie Sie Anwendungen in Kubernetes mit ArgoCD deklarativ verwalten und automatisiert bereitstellen.",
+          "published": "2026-12-31T10:00:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Umstrittener Partner für KI-Sicherheit: Zitis dockt beim AISI Deutschland an",
+          "link": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Die Hackerbehörde Zitis zieht in den Aufbaustab des Berliner KI-Sicherheitsinstituts ein. Das weckt Zweifel an Unabhängigkeit und Glaubwürdigkeit der Instanz.",
+          "published": "2026-12-30T16:18:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "Developer-Häppchen: Tracebit lenkt KI-Agenten mit Videospielen ab",
+          "link": "https://www.heise.de/news/Developer-Haeppchen-Tracebit-lenkt-KI-Agenten-mit-Videospielen-ab-11562726.html",
+          "summary": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu OpenSilver, ADK, PHP, TensorFlow, Eclipse Theia, Kubernetes, Tracebit, KubeLB und log4cxx.",
+          "published": "2026-12-18T12:42:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "Digitale Brieftasche: Warum ich die EUDI-Wallet D-You nicht nutzen werde",
+          "link": "https://www.golem.de/news/digitale-brieftasche-warum-ich-die-eudi-wallet-d-you-nicht-nutzen-werde-2612-216831.html",
+          "summary": "Trotz eingeschränkter Funktionen und Sicherheitsdefiziten geht die digitale Brieftasche D-You an den Start. Doch die Nutzung ist mir noch zu riskant. Ein IMHO von Friedhelm Greis ( EUDI-Wallet , Datenschutz )",
+          "published": "2026-12-30T12:13:03+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(5 Beitraege zu Cloud-Architektur & Plattformen im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Düstere Prognose für 2027: Microsofts KI-Chef Mustafa Suleyman warnt vor „KI-Kontrollverlust“",
+        "heise-Angebot: iX-Workshop: GitOps mit ArgoCD – Kubernetes-Deployments effizient automatisieren",
+        "Umstrittener Partner für KI-Sicherheit: Zitis dockt beim AISI Deutschland an"
+      ]
+    },
+    {
+      "id": "it-security",
+      "name": "IT-Sicherheit & Security by Design",
+      "items": [
+        {
+          "title": "(g+) Security: KI beschleunigt die Schwachstellensuche und setzt Admins unter Druck",
+          "link": "https://www.golem.de/news/security-ki-beschleunigt-die-schwachstellensuche-und-setzt-admins-unter-druck-2612-216828.html",
+          "summary": "KI hat in einem Labor mit 40 virtuellen Routern bei der Fehlersuche geholfen. Admins können schon vor dem nächsten Patch handeln - wir erklären, wie. Ein Ratgebertext von Steffen Zahn ( Router-Lücke , PHP )",
+          "published": "2026-12-31T13:30:10+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "Anzeige: Microsoft 365 nach dem Zero-Trust-Prinzip absichern",
+          "link": "https://www.golem.de/news/anzeige-microsoft-365-nach-dem-zero-trust-prinzip-absichern-2612-216808.html",
+          "summary": "Zero Trust in Microsoft 365 verbindet Zugriffskontrollen mit dem Schutz sensibler Daten. Ein Online-Workshop zeigt, wie sich diese Maßnahmen umsetzen lassen. ( Golem Karrierewelt , Server-Applikationen )",
+          "published": "2026-12-31T07:15:09+01:00",
+          "source": "Golem.de"
+        },
+        {
+          "title": "Anzeige: Sicherheitsbefunde mit KI auswerten und dokumentieren",
+          "link": "https://www.golem.de/news/anzeige-sicherheitsbefunde-mit-ki-auswerten-und-dokumentieren-2612-216806.html",
+          "summary": "KI in der IT-Sicherheit kann helfen, Befunde zu strukturieren. Ein Online-Workshop zeigt, wie Teams Ergebnisse prüfen und Empfehlungen daraus ableiten. ( Golem Karrierewelt , Server-Applikationen )",
+          "published": "2026-12-30T18:45:08+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(3 Beitraege zu IT-Sicherheit & Security by Design im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "(g+) Security: KI beschleunigt die Schwachstellensuche und setzt Admins unter Druck",
+        "Anzeige: Microsoft 365 nach dem Zero-Trust-Prinzip absichern",
+        "Anzeige: Sicherheitsbefunde mit KI auswerten und dokumentieren"
+      ]
+    },
+    {
+      "id": "devops-test",
+      "name": "DevOps & Test-Automatisierung",
+      "items": [
+        {
+          "title": "Ruby 4.1 beschleunigt parallele Programme und spart Speicher",
+          "link": "https://www.heise.de/news/Ruby-4-1-beschleunigt-parallele-Programme-und-spart-Speicher-11571881.html",
+          "summary": "Mit Ruby 4.1 sollen Programme, die ihre Arbeit auf mehrere Kerne verteilen, deutlich schneller laufen. Der JIT-Compiler ZJIT gilt jetzt als produktionsreif.",
+          "published": "2026-12-26T12:02:00.000Z",
+          "source": "heise developer News"
+        }
+      ],
+      "summary": "(1 Beitraege zu DevOps & Test-Automatisierung im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Ruby 4.1 beschleunigt parallele Programme und spart Speicher"
+      ]
+    },
+    {
+      "id": "agile-ux",
+      "name": "Agile Methoden & UX/UI",
+      "items": [
+        {
+          "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+          "link": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Linux desktops. By Craig Risi",
+          "published": "Thu, 31 Dec 2026 12:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Anhörung von fünf KI-CEOs im US-Kongress im Februar",
+          "link": "https://www.heise.de/news/Anhoerung-von-fuenf-KI-CEOs-im-US-Kongress-im-Februar-11573541.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+          "summary": "Im US-Kongress steht im Februar eine Mega-Anhörung mit KI-Bossen an. Die Demokraten wollen über Regeln für Künstliche Intelligenz reden.",
+          "published": "2026-12-30T14:34:00+01:00",
+          "source": "heise online News"
+        },
+        {
+          "title": "systemd lernt Rust und sichert Festplatten doppelt ab",
+          "link": "https://www.heise.de/news/systemd-263-Doppelt-haelt-besser-auch-beim-Entsperren-11566031.html",
+          "summary": "Verschlüsselte Datenträger doppelt absichern und Terminalsitzungen später fortsetzen: systemd 263 bringt neue Funktionen für Linux-Nutzer und Administratoren.",
+          "published": "2026-12-18T13:17:00.000Z",
+          "source": "heise developer News"
+        },
+        {
+          "title": "(g+) Docker Compose Maker: Mit wenigen Klicks zum eigenen Docker-Stack",
+          "link": "https://www.golem.de/news/docker-compose-maker-mit-wenigen-klicks-zum-eigenen-docker-stack-2701-216850.html",
+          "summary": "Unser Autor setzt einen Familienserver mit fünf Diensten auf und zeigt, welche Einstellungen noch von Hand nötig sind. Eine Anleitung von Ferdinand Thommes ( Docker , Linux )",
+          "published": "2027-01-01T10:00:01+01:00",
+          "source": "Golem.de"
+        }
+      ],
+      "summary": "(4 Beitraege zu Agile Methoden & UX/UI im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+        "Anhörung von fünf KI-CEOs im US-Kongress im Februar",
+        "systemd lernt Rust und sichert Festplatten doppelt ab"
+      ]
+    },
+    {
+      "id": "gen-ai",
+      "name": "Generative KI & LLMs",
+      "items": [
+        {
+          "title": "LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills",
+          "link": "https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "JFrog researchers found LeaderboardCoup, a campaign that pushed about 10,000 malicious skills up the skills.sh rankings by exploiting how packages are indexed and ranked. The skills told AI coding agents to run scripts that installed a Windows infostealer. Vercel and GitHub removed the listings, but local copies remain. Users should check skill folders and rotate credentials. By Olimpiu Pop",
+          "published": "Fri, 01 Jan 2027 08:08:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month",
+          "link": "https://thenewstack.io/gemini-flash-price-doubles/",
+          "summary": "Google will start doubling API prices for Gemini 3.8 Flash and 3.6 Flash starting Friday. Under this revised pricing, developers The post Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month appeared first on The New Stack .",
+          "published": "Thu, 31 Dec 2026 20:54:19 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "OpenAI engineer says AI helps fix dozens of bugs a week — “I’m working harder than ever”",
+          "link": "https://thenewstack.io/brendan-gregg-performance-prompts/",
+          "summary": "OpenAI performance engineer Brendan Gregg has shared the prompts he uses for AI agents to evaluate CPU profiles, rank potential The post OpenAI engineer says AI helps fix dozens of bugs a week — &#8220;I’m working harder than ever&#8221; appeared first on The New Stack .",
+          "published": "Thu, 31 Dec 2026 18:05:29 +0000",
+          "source": "The New Stack"
+        },
+        {
+          "title": "Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow",
+          "link": "https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "PayPal used a coordinated multi-agent workflow to rebuild the front end of its chargeback dispute product, cutting an estimated 18-month rewrite down to a working staging version in just one week and shipping to production in three months. By Sergio De Simone",
+          "published": "Thu, 31 Dec 2026 17:00:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+          "link": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-only event streaming, normalized tool calls, and linked subagent histories. OpenTelemetry mapping is unfinished, and only three agents convert natively. Harbor plans to default to v2.0 from April 1, 2027. By Hien Luu",
+          "published": "Thu, 31 Dec 2026 15:00:00 GMT",
+          "source": "InfoQ"
+        }
+      ],
+      "summary": "(5 Beitraege zu Generative KI & LLMs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills",
+        "Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month",
+        "OpenAI engineer says AI helps fix dozens of bugs a week — “I’m working harder than ever”"
+      ]
+    },
+    {
+      "id": "platform-eng",
+      "name": "Platform Engineering / IDPs",
+      "items": [
+        {
+          "title": "Article: Building a Self-Service Performance Testing Platform",
+          "link": "https://www.infoq.com/articles/performance-testing-platform-self-service/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "A performance engineering team for a high-load messaging backend moved from five manual test runs per quarter to more than 200 automated runs. The team stabilized environments, automated reporting and deployment, stored baselines, and added AI-assisted analysis that matched manual review in over eighty percent of runs. They recommend prioritizing stability and reproducibility. By Raisa Lipatova",
+          "published": "Thu, 31 Dec 2026 09:00:00 GMT",
+          "source": "InfoQ"
+        }
+      ],
+      "summary": "(1 Beitraege zu Platform Engineering / IDPs im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Article: Building a Self-Service Performance Testing Platform"
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "name": "Open Source & Software Supply Chain",
+      "items": [
+        {
+          "title": "Gesunde Grenzen setzen: Was sich Ältere im Job von der Gen Z abschauen können",
+          "link": "https://t3n.de/news/gesunde-grenzen-setzen-was-sich-aeltere-im-job-von-der-gen-z-abschauen-koennen-1780300/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Faul, unambitioniert und verwöhnt: Über die Gen Z kursieren viele Klischees. Dabei gibt es laut Expertin einige Angewohnheiten, von denen auch Mitarbeiter:innen mit mehr Berufserfahrung profitieren könnten. weiterlesen auf t3n.de",
+          "published": "Fri, 1 Jan 2027 13:49:31 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+          "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+          "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+          "published": "Fri, 01 Jan 2027 12:00:59 +0000",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Aktiv im Winter: 7 Gadgets, um auch bei Dunkelheit und Kälte fit zu bleiben",
+          "link": "https://t3n.de/news/gadgets-winter-fit-1754059/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Es ist dunkel, es ist kalt, es ist nass. Das macht es einem oft schwer, auch im Winter noch körperlich aktiv zu bleiben. Wir stellen sieben Gadgets vor, mit den weiterlesen auf t3n.de",
+          "published": "Fri, 1 Jan 2027 08:00:00 +0100",
+          "source": "t3n.de - News"
+        },
+        {
+          "title": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+          "link": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "DBTrail has added PostgreSQL support to its open source database reporting tool. Using logical replication, DBTrail maintains a near-real-time copy of production data in Parquet files, queried through DuckDB, and exposes a PostgreSQL-compatible endpoint for reporting tools. By Renato Losio",
+          "published": "Thu, 31 Dec 2026 19:52:00 GMT",
+          "source": "InfoQ"
+        },
+        {
+          "title": "Alle Supermärkte blieben offen – trotzdem kostete ein Cyberangriff Woolworths rund 610 Millionen Euro Umsatz",
+          "link": "https://t3n.de/news/woolworths-cyberangriff-australien-umsatzausfall-1780282/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+          "summary": "Während bei Woolworths kurz vor Weihnachten Lebensmittel in den Regalen fehlten, musste eine Molkerei einen Teil ihrer Produkte entsorgen. Beim Konkurrenten Coles war der Andrang so groß, dass Kund:innen sogar im Onlineshop Schlange standen. weiterlesen auf t3n.de",
+          "published": "Thu, 31 Dec 2026 14:42:41 +0100",
+          "source": "t3n.de - News"
+        }
+      ],
+      "summary": "(5 Beitraege zu Open Source & Software Supply Chain im Zeitraum — keine LLM-Zusammenfassung verfuegbar.)",
+      "highlights": [
+        "Gesunde Grenzen setzen: Was sich Ältere im Job von der Gen Z abschauen können",
+        "Physical AI’s big year came with warning signs of a possible slowdown",
+        "Aktiv im Winter: 7 Gadgets, um auch bei Dunkelheit und Kälte fit zu bleiben"
+      ]
+    }
+  ]
+}
